@@ -107,7 +107,8 @@ h3.comp {
 h3.comp small { font-size: .7rem; font-weight: 500; letter-spacing: 0; text-transform: none; color: var(--suave); }
 
 /* ---------- Lista de equipos (filas compactas) ---------- */
-.equipos { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.equipos { list-style: none; margin: 0; padding: 0; }
+.equipos li + li { border-top: 1px solid color-mix(in srgb, var(--comp, var(--borde)) 14%, transparent); }
 .equipos li { min-width: 0; }
 .equipo {
   --c: var(--morado);
@@ -115,10 +116,9 @@ h3.comp small { font-size: .7rem; font-weight: 500; letter-spacing: 0; text-tran
   padding: .3rem .45rem;
   border-radius: 8px;
   text-decoration: none; color: inherit;
-  background: var(--tarjeta);
   transition: background .15s;
 }
-.equipo:hover { background: color-mix(in srgb, var(--c) 9%, var(--tarjeta)); }
+.equipo:hover { background: color-mix(in srgb, var(--comp, var(--morado)) 8%, transparent); }
 .equipo img { width: 22px; height: 22px; flex: none; }
 .e-texto { display: flex; flex-direction: column; min-width: 0; flex: 1; }
 .e-nombre { font-weight: 650; font-size: .87rem; line-height: 1.2; }
@@ -130,7 +130,7 @@ h3.comp small { font-size: .7rem; font-weight: 500; letter-spacing: 0; text-tran
 }
 .e-pos {
   flex: none; font-weight: 750; color: var(--texto); font-variant-numeric: tabular-nums;
-  background: var(--tarjeta); border: 1px solid var(--borde);
+  background: transparent; border: 1px solid color-mix(in srgb, var(--comp, var(--borde)) 25%, transparent);
   border-radius: 8px; padding: .12rem .4rem; font-size: .85rem; text-align: center; min-width: 2.7rem;
 }
 .e-pos small { font-weight: 500; color: var(--suave); font-size: .68rem; }
