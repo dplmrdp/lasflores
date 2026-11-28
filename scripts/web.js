@@ -172,14 +172,14 @@ ${suscribir}`;
   return pagina(`${eq.nombre} · ${NOMBRE_CAT[eq.categoria] || ""}`, cuerpo, "../");
 }
 
-function filaIndice(eq) {
+function filaIndice(eq, etiqueta) {
   const pos = posicion(eq);
   const prox = eq.proximos?.[0];
   const r = prox && rival(prox, eq.nombre);
   const linea = prox ? `${fechaLarga(prox)} · ${r.casa ? "vs" : "en"} ${r.rival}` : "Sin partidos programados";
   return `<li><a class="equipo" href="equipos/${eq.slug}.html">
   <img src="${icono(eq.nombre)}" alt="">
-  <span class="e-texto"><span class="e-nombre">${esc(eq.nombre)}</span><span class="e-prox">${esc(linea)}</span></span>
+  <span class="e-texto"><span class="e-nombre">${esc(eq.nombre)}${etiqueta ? ` <span class="e-etiqueta">${esc(etiqueta)}</span>` : ""}</span><span class="e-prox">${esc(linea)}</span></span>
   ${pos ? `<span class="e-pos" title="Posición en la clasificación">${esc(pos.pos)}º<small>/${pos.de}</small></span>` : ""}
 </a></li>`;
 }
@@ -189,7 +189,10 @@ function paginaIndice(datos) {
   const secciones = ORDEN.filter(c => todos.some(e => e.categoria === c)).map(c => {
     const bloque = (fuente, titulo) => {
       const lista = todos.filter(e => e.categoria === c && e.fuente === fuente).sort((a, b) => a.nombre.localeCompare(b.nombre, "es"));
-      return lista.length ? `<h3>${titulo}</h3><ul class="equipos">${lista.map(filaIndice).join("")}</ul>` : "";
+      // Si dos equipos se llaman igual (p. ej. 1ª y 2ª División), se indica la competición.
+      const repetido = e => lista.filter(o => norm(o.nombre) === norm(e.nombre)).length > 1;
+      const etiqueta = e => repetido(e) ? e.competicion.split(" · ")[0].toLowerCase().replace(/^\p{L}/u, l => l.toUpperCase()) : "";
+      return lista.length ? `<h3>${titulo}</h3><ul class="equipos">${lista.map(e => filaIndice(e, etiqueta(e))).join("")}</ul>` : "";
     };
     return `<section class="tarjeta categoria"><h2>${NOMBRE_CAT[c]}</h2>${bloque("federado", "Federado")}${bloque("imd", "IMD")}</section>`;
   }).join("\n");

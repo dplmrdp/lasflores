@@ -54,6 +54,7 @@ h2 + h3 { margin-top: 0; }
 .equipo img { width: 34px; height: 34px; flex: none; }
 .e-texto { display: flex; flex-direction: column; min-width: 0; flex: 1; }
 .e-nombre { font-weight: 600; }
+.e-etiqueta { display: block; font-weight: 400; font-size: .8rem; color: var(--morado); }
 .e-prox { font-size: .85rem; color: var(--suave); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .e-pos {
   flex: none; font-weight: 700; color: var(--morado);
