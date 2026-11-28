@@ -36,7 +36,7 @@ function fechaActualizado(iso) {
 }
 
 // Color del icono: primero los nombres de config.json ("colores"), luego el color del propio nombre.
-let COLORES = {}, DIRECCIONES = {}, TEMA = "";
+let COLORES = {}, DIRECCIONES = {}, TEMA = "", VERSION_CSS = "";
 const HEX = { morado: "#6600cc", amarillo: "#cccc33", purpura: "#cc00ff", albero: "#cccc99", granate: "#8c1c3a",
   verde: "#1f9a4b", naranja: "#f07c1a", turquesa: "#12a7b3", rojo: "#d62f3a", rosa: "#e64f9d", gris: "#7a7f87", azul: "#3366cc" };
 const v2 = () => TEMA === "v2";
@@ -152,7 +152,7 @@ function pagina(titulo, cuerpo, raiz = "") {
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(titulo)}</title>
 <link rel="icon" href="${raiz}calendarios/icons/flores.svg">
-<link rel="stylesheet" href="${raiz}style${v2() ? "-v2" : ""}.css">${v2() ? `
+<link rel="stylesheet" href="${raiz}style${v2() ? "-v2" : ""}.css?v=${VERSION_CSS}">${v2() ? `
 <meta name="theme-color" content="#5b2a86">` : ""}
 </head>
 <body>
@@ -303,6 +303,8 @@ function construirWeb(destino, raiz, datos, cfg, opciones = {}) {
   fs.cpSync(path.join(raiz, "calendarios", "icons"), path.join(dirCal, "icons"), { recursive: true });
   const hoja = TEMA === "v2" ? "style-v2.css" : "style.css";
   fs.copyFileSync(path.join(raiz, hoja), path.join(destino, hoja));
+  // Versión de la hoja de estilos en el enlace, para que los navegadores no usen una copia antigua.
+  VERSION_CSS = require("crypto").createHash("sha1").update(fs.readFileSync(path.join(raiz, hoja))).digest("hex").slice(0, 8);
   const equipos = [...(datos.imd?.equipos || []), ...(datos.federado?.equipos || [])];
 
   const paginas = new Set(), calendarios = new Set();
