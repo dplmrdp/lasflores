@@ -109,6 +109,7 @@ async function recogerFederado(http, cfg, log = console.log, previo = null) {
 
       for (const { nombre, sec, partidos } of elegidas.values()) {
         const p = separarPartidos(partidos, nombre, hoy);
+        p.proximos.forEach(x => { x._comp = id; x._clave = sec.clave; });
         const etiqueta = [sec.grupo, sec.fase].filter(Boolean).join(" · ");
         log(`  ${nombre} · ${titulo} · ${etiqueta}: ${sec.clasificacion.filas.length} equipos, ${p.proximos.length} próximos`);
         out.push({
@@ -126,8 +127,80 @@ async function recogerFederado(http, cfg, log = console.log, previo = null) {
       out.push(...(previo?.equipos || []).filter(eq => eq.idCompeticion === id || eq.slug.startsWith(`fed_${id}_`)));
     }
   }
+  let pabellones = previo?.pabellones || {}, gruposIds = previo?.gruposIds || {};
+  if (!incompleto) {
+    try {
+      ({ pabellones, gruposIds } = await completarPabellones(http, out, pabellones, gruposIds, cfg, log));
+    } catch (e) {
+      if (e.name !== "Bloqueado") throw e;
+      log(`  ⚠ pabellones: ${e.message} (se completarán en la próxima ejecución)`);
+    }
+  }
+  // Pabellones ya conocidos (también para los equipos que conservan datos anteriores).
+  for (const eq of out) for (const x of eq.proximos || []) {
+    const k = clavePartido(x);
+    if (pabellones[k]) x.lugar = pabellones[k];
+    delete x._comp; delete x._clave;
+  }
   log(`Federado: ${out.length} equipos${incompleto ? " (algunos con datos anteriores)" : ""}`);
-  return { equipos: out, incompleto };
+  return { equipos: out, incompleto, pabellones, gruposIds };
+}
+
+// Las páginas de impresión solo dan la localidad. El pabellón está en la vista normal del calendario,
+// que va por jornada y grupo (y necesita los números de grupo y fase, que se sacan de la portada de
+// la competición). Solo se consulta para los próximos partidos con fecha en los próximos días, y cada
+// pabellón se recuerda: solo se vuelve a pedir si cambian la fecha o la hora del partido.
+function clavePartido(x) {
+  return [x._comp ?? "", L.norm(x.local), L.norm(x.visitante), x.jornada, x.fecha, x.hora].join("|");
+}
+
+async function completarPabellones(http, equipos, pabellones, gruposIds, cfg, log) {
+  const hoy = hoyISO();
+  const limite = new Date(Date.parse(hoy) + (cfg.diasPabellon ?? 10) * 864e5).toISOString().slice(0, 10);
+  const pendientes = [];
+  for (const eq of equipos) for (const x of eq.proximos || []) {
+    if (!x._comp || !x.fecha || x.fecha < hoy || x.fecha > limite) continue;
+    if (!pabellones[clavePartido(x)]) pendientes.push(x);
+  }
+  // Mantener solo los pabellones de partidos que siguen pendientes o futuros (que no crezca sin fin).
+  const vigentes = {};
+  for (const [k, v] of Object.entries(pabellones)) if ((k.split("|")[4] || "") >= hoy) vigentes[k] = v;
+  pabellones = vigentes;
+  if (!pendientes.length) return { pabellones, gruposIds };
+
+  // Números de grupo y fase de cada sección (portada de la competición, se renueva cada semana).
+  const comps = [...new Set(pendientes.map(x => x._comp))];
+  for (const id of comps) {
+    const c = gruposIds[id];
+    if (c && Date.now() - Date.parse(c.fecha) < 7 * 864e5) continue;
+    const portada = await http.get(`${FAV_BASE}&id=${id}`);
+    const mapa = {};
+    const pares = L.favGruposFases(portada);
+    for (const g of pares) mapa[L.norm(L.favNombreFase(portada, g.grupo, g.fase))] = g;
+    if (pares.length === 1) mapa["*"] = pares[0];
+    gruposIds[id] = { fecha: new Date().toISOString(), mapa };
+  }
+
+  // Una petición por grupo y jornada: trae todos los partidos de esa jornada con su pabellón.
+  const peticiones = new Map();
+  for (const x of pendientes) {
+    const mapa = gruposIds[x._comp]?.mapa || {};
+    const g = mapa[x._clave] || mapa["*"];
+    if (!g) continue;
+    const url = `${FAV_BASE}&id=${x._comp}&vista=calendario&grupo=${g.grupo}&fase=${g.fase}&jornada=${x.jornada}`;
+    if (!peticiones.has(url)) peticiones.set(url, x._comp);
+  }
+  let nuevos = 0;
+  for (const [url, comp] of peticiones) {
+    for (const m of L.favPartidos(await http.get(url))) {
+      if (!m.lugar) continue;
+      const k = clavePartido({ ...m, _comp: comp });
+      if (!pabellones[k]) nuevos++;
+      pabellones[k] = m.lugar;
+    }
+  }
+  log(`  pabellones: ${peticiones.size} consultas, ${nuevos} nuevos`);
+  return { pabellones, gruposIds };
 }
 
 const fuentes = { recogerImd, recogerFederado, categoriaDe };

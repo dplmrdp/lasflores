@@ -96,6 +96,76 @@ function imdClasificacion(html) {
   return { cabecera: cab, filas };
 }
 
+// ------------------------------------------------------------------ favoley.net · vista normal (por jornadas)
+
+function favTitulo(html) {
+  const m = String(html).match(/<title>([^<]*)<\/title>/i);
+  return m ? text(m[1]).replace(/^Federaci[oó]n Andaluza de Voleibol\s*-\s*/i, "") : "";
+}
+
+// Todos los pares grupo/fase con clasificación que enlaza la página de una competición.
+function favGruposFases(html) {
+  const set = new Set();
+  for (const m of String(html).matchAll(/vista=clasificacion&(?:amp;)?grupo=(\d+)&(?:amp;)?fase=(\d+)/g)) set.add(m[1] + "/" + m[2]);
+  return [...set].map(s => { const [grupo, fase] = s.split("/"); return { grupo: +grupo, fase: +fase }; });
+}
+
+// Nombre del grupo/fase activo (p. ej. "LIGA ORO · LIGA REGULAR GRUPO C").
+function favNombreFase(html, grupo, fase) {
+  const h = String(html);
+  // Cada grupo es un botón <strong>GRUPO</strong><small>FASE</small> seguido del desplegable de sus fases.
+  const re = /<strong>([^<]*)<\/strong>\s*<small>([^<]*)<\/small>[\s\S]*?portal-comp-fases-dropdown([\s\S]*?)<\/div>/g;
+  for (const m of h.matchAll(re)) {
+    if (new RegExp(`grupo=${grupo}&(?:amp;)?fase=${fase}\\b`).test(m[3])) {
+      const fases = [...m[3].matchAll(/fase=(\d+)"[^>]*>([\s\S]*?)<\/a>/g)];
+      const f = fases.find(x => +x[1] === fase);
+      const nombreFase = f ? text(f[2]).replace(/^leaderboard\s*/i, "") : text(m[2]);
+      return [text(m[1]), nombreFase].filter(Boolean).join(" · ");
+    }
+  }
+  return "";
+}
+
+function favClasificacion(html) {
+  const t = String(html).match(/<table[^>]*portal-clasificacion-tabla[\s\S]*?<\/table>/i);
+  if (!t) return null;
+  const rs = rows(t[0]);
+  return { cabecera: rs[0], filas: rs.slice(1).filter(r => r.length > 2) };
+}
+
+// Jornadas del desplegable: [{n, texto, actual}]
+function favJornadas(html) {
+  const sel = String(html).match(/<select[^>]*portalJornadaSelect[\s\S]*?<\/select>/i);
+  if (!sel) return [];
+  return [...sel[0].matchAll(/<option[^>]*value="[^"]*jornada=(\d+)"([^>]*)>([^<]*)/g)]
+    .map(m => ({ n: +m[1], actual: /selected/i.test(m[2]), texto: text(m[3]) }));
+}
+
+function favPartidos(html) {
+  const out = [];
+  for (const m of String(html).matchAll(/<button[^>]*js-portal-match-open[^>]*>([\s\S]*?)<\/button>/g)) {
+    const b = m[1];
+    const jor = (b.match(/<strong>\s*Jornada\s*(\d+)/i) || [])[1];
+    const estado = text((b.match(/<em[^>]*>([\s\S]*?)<\/em>/) || [])[1]);
+    const prog = b.match(/portal-comp-partido-programacion">([\s\S]*?)<\/span>\s*<span class="portal-comp-partido-equipo/);
+    let fecha = "", hora = "", lugar = "";
+    if (prog) {
+      const f = prog[1].match(/(\d{2})-(\d{2})-(\d{4})(?:\s*·\s*(\d{1,2}):(\d{2}))?/);
+      if (f) { fecha = `${f[3]}-${f[2]}-${f[1]}`; hora = f[4] ? `${f[4].padStart(2, "0")}:${f[5]}` : ""; }
+      lugar = text((prog[1].match(/<small>([\s\S]*?)<\/small>/) || [])[1]);
+    }
+    const eq = [...b.matchAll(/portal-comp-partido-equipo">[\s\S]*?<b>([\s\S]*?)<\/b>\s*<strong>([\s\S]*?)<\/strong>/g)]
+      .map(x => ({ nombre: text(x[1]), sets: text(x[2]).replace(/^[–-]$/, "") }));
+    if (eq.length < 2) continue;
+    out.push({
+      jornada: jor ? +jor : null, estado, fecha, hora, lugar,
+      local: eq[0].nombre, visitante: eq[1].nombre,
+      resultado: eq[0].sets !== "" && eq[1].sets !== "" ? `${eq[0].sets}-${eq[1].sets}` : ""
+    });
+  }
+  return out;
+}
+
 // ------------------------------------------------------------------ favoley.net · páginas de impresión
 // competicion_imprimir.php?id_competicion=N&modo=clasificacion|calendario trae TODOS los grupos de la
 // competición en una sola página: <h2>GRUPO</h2> <h3>Clasificación · FASE</h3> tabla / jornadas.
@@ -153,5 +223,6 @@ function favImpCalendarios(html) {
 }
 
 const lib = { decode, text, rows, norm, slug, imdCompeticiones, imdEquipos, imdPartidos, imdClasificacion,
+  favTitulo, favGruposFases, favNombreFase, favClasificacion, favJornadas, favPartidos,
   favImpSecciones, favImpTitulo, favImpClasificaciones, favImpCalendarios };
 if (typeof module !== "undefined") module.exports = lib;

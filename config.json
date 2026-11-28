@@ -9,6 +9,7 @@
     "filtro": "LAS FLORES",
     "horasMinimas": 6,
     "pausaSegundos": 5,
+    "diasPabellon": 10,
     "competiciones": [
       "https://favoley.net/publico/seccion.php?seccion=competicion&id=1274",
       "https://favoley.net/publico/seccion.php?seccion=competicion&id=1260",
