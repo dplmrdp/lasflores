@@ -5,7 +5,8 @@
 
 const L = typeof module !== "undefined" ? require("./lib.js") : window.__lib;
 
-const IMD_URL = "https://imd.sevilla.org/apps/jjddmm_resultados/resultados.php";
+const IMD_PAGINA = "https://imd.sevilla.org/apps/jjddmm_resultados/";
+const IMD_URL = IMD_PAGINA + "resultados.php";
 const FAV_BASE = "https://favoley.net/publico/seccion.php?seccion=competicion";
 
 const hoyISO = () => new Date(Date.now() + 3600e3).toISOString().slice(0, 10); // aprox. hora de Madrid
@@ -30,16 +31,18 @@ function separarPartidos(partidos, nombre, hoy) {
 
 async function recogerImd(http, cfg, log = console.log) {
   const base = { opc: 2, provisional: 1, com: "", dis: "", busqueda: "", idequipo: "", jor: "" };
-  const inicio = await http.post(IMD_URL, base);
-  const com = cfg.competicion || L.imdCompeticiones(inicio)[0];
-  if (!com) throw new Error("IMD: no encuentro la lista de competiciones");
+  // Como un navegador: primero la página (da la cookie de sesión) y luego las consultas.
+  const pagina = await http.get(IMD_PAGINA);
+  let com = cfg.competicion || L.imdCompeticiones(pagina)[0];
+  if (!com) com = L.imdCompeticiones(await http.post(IMD_URL, base))[0];
+  if (!com) throw new Error("no encuentro la lista de temporadas del IMD");
   log(`IMD: competición ${com}`);
 
   const lista = L.imdEquipos(await http.post(IMD_URL, { ...base, com, busqueda: cfg.busqueda }));
   const pref = L.norm(cfg.prefijo || cfg.busqueda);
   const equipos = lista.filter(e => L.norm(e.nombre).startsWith(pref) && /VOLEI/i.test(e.deporte));
   log(`IMD: ${equipos.length} equipos (${lista.length} resultados de la búsqueda)`);
-  if (!equipos.length) throw new Error(`IMD: la búsqueda "${cfg.busqueda}" no devuelve equipos de voleibol`);
+  if (!equipos.length) throw new Error(`la búsqueda "${cfg.busqueda}" no devuelve equipos de voleibol`);
 
   const hoy = hoyISO();
   const out = [];

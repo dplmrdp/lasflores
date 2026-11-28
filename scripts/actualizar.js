@@ -20,10 +20,12 @@ const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 const dormir = ms => new Promise(r => setTimeout(r, ms));
 
 class Bloqueado extends Error {}
+let ultimaRespuesta = null; // para diagnóstico si algo falla
 
 // Cliente HTTP con pausa mínima entre peticiones al mismo servidor.
 function crearHttp(pausaMs) {
   let ultima = 0;
+  const cookies = new Map(); // nombre → valor (sesión del servidor, como haría un navegador)
   async function pedir(url, opciones = {}) {
     const espera = ultima + pausaMs - Date.now();
     if (espera > 0) await dormir(espera);
@@ -33,12 +35,25 @@ function crearHttp(pausaMs) {
       try {
         const r = await fetch(url, {
           ...opciones,
-          headers: { "User-Agent": UA, "Accept-Language": "es-ES,es;q=0.9", ...(opciones.headers || {}) },
+          headers: {
+            "User-Agent": UA, "Accept-Language": "es-ES,es;q=0.9",
+            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+            ...(cookies.size ? { Cookie: [...cookies].map(([k, v]) => `${k}=${v}`).join("; ") } : {}),
+            ...(opciones.headers || {})
+          },
           signal: AbortSignal.timeout(30000)
         });
+        for (const c of r.headers.getSetCookie?.() || []) {
+          const [kv] = c.split(";"); const i = kv.indexOf("=");
+          if (i > 0) cookies.set(kv.slice(0, i).trim(), kv.slice(i + 1).trim());
+        }
         const html = await r.text();
+        ultimaRespuesta = { url, estado: r.status, html };
         if (/Verificaci[oó]n de acceso/i.test(html.slice(0, 600))) {
           throw new Bloqueado("la web ha activado su verificación anti-consultas; se reintentará en la próxima ejecución");
+        }
+        if (/The requested URL was rejected/i.test(html.slice(0, 2000))) {
+          throw new Error(`el servidor ha rechazado la petición (cortafuegos) en ${url}`);
         }
         if (!r.ok) throw new Error(`HTTP ${r.status} en ${url}`);
         return html;
@@ -54,7 +69,12 @@ function crearHttp(pausaMs) {
     get: url => pedir(url),
     post: (url, campos) => pedir(url, {
       method: "POST",
-      headers: { "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8" },
+      headers: {
+        "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+        "X-Requested-With": "XMLHttpRequest",
+        "Origin": new URL(url).origin,
+        "Referer": new URL(".", url).href
+      },
       body: new URLSearchParams(campos).toString()
     })
   };
@@ -63,6 +83,17 @@ function crearHttp(pausaMs) {
 function log(m) {
   const linea = `[${new Date().toLocaleString("es-ES")}] ${m}`;
   console.log(linea);
+}
+
+// Guarda la última respuesta recibida en data/diagnostico_<fuente>.html (no se sube a GitHub).
+function volcar(fuente) {
+  if (!ultimaRespuesta) return;
+  try {
+    const f = path.join(RAIZ, "data", `diagnostico_${fuente}.html`);
+    fs.mkdirSync(path.dirname(f), { recursive: true });
+    fs.writeFileSync(f, `<!-- ${ultimaRespuesta.url} · HTTP ${ultimaRespuesta.estado} -->\n${ultimaRespuesta.html}`);
+    log(`   (última respuesta guardada en data/diagnostico_${fuente}.html)`);
+  } catch {}
 }
 
 (async () => {
@@ -78,6 +109,7 @@ function log(m) {
     } catch (e) {
       errores++;
       log(`❌ IMD: ${e.message}. Se mantienen los datos anteriores.`);
+      volcar("imd");
     }
 
     // Federado: como mucho cada N horas, con pausas largas para no saturar favoley.net.
@@ -90,6 +122,7 @@ function log(m) {
       } catch (e) {
         errores++;
         log(`❌ Federado: ${e.message}. Se mantienen los datos anteriores.`);
+        volcar("federado");
       }
     } else {
       log(`Federado: actualizado hace menos de ${horas} h, no se descarga.`);

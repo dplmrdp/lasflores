@@ -38,7 +38,7 @@ function slug(s) {
 
 // Opciones de competición (temporadas) que ofrece la página.
 function imdCompeticiones(html) {
-  return [...String(html).matchAll(/<option[^>]*value='([^']+)'/gi)].map(m => decode(m[1]))
+  return [...String(html).matchAll(/<option[^>]*value=(?:'([^']+)'|"([^"]+)")/gi)].map(m => decode(m[1] || m[2]))
     .filter(v => /JUEGOS DEPORTIVOS/i.test(v));
 }
 
