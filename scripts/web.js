@@ -272,7 +272,8 @@ function paginaIndice(datos) {
       // Si dos equipos se llaman igual (p. ej. 1ª y 2ª División), se indica la competición.
       const repetido = e => lista.filter(o => norm(o.nombre) === norm(e.nombre)).length > 1;
       const etiqueta = e => repetido(e) ? e.competicion.split(" · ")[0].toLowerCase().replace(/^\p{L}/u, l => l.toUpperCase()) : "";
-      return lista.length ? `<h3>${titulo}</h3><ul class="equipos">${lista.map(e => filaIndice(e, etiqueta(e))).join("")}</ul>` : "";
+      const sub = fuente === "imd" ? "Juegos Deportivos Municipales" : "Federación Andaluza";
+      return lista.length ? `<div class="bloque bloque-${fuente}"><h3 class="comp comp-${fuente}">${titulo}${v2() ? ` <small>${sub}</small>` : ""}</h3><ul class="equipos">${lista.map(e => filaIndice(e, etiqueta(e))).join("")}</ul></div>` : "";
     };
     return `<section class="tarjeta categoria" id="${c.toLowerCase()}"><h2>${NOMBRE_CAT[c]}</h2>${bloque("federado", "Federado")}${bloque("imd", "IMD")}</section>`;
   }).join("\n");

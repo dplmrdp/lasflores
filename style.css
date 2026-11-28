@@ -26,7 +26,7 @@ a { color: var(--morado); }
 h1 { margin: 0; font-size: 1.5rem; }
 h2 { margin: 0 0 .75rem; font-size: 1.1rem; }
 h3 { margin: 1rem 0 .4rem; font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: var(--suave); }
-h2 + h3 { margin-top: 0; }
+h2 + h3, h2 + .bloque > h3 { margin-top: 0; }
 
 .meta { margin: .25rem 0 0; color: var(--suave); font-size: .9rem; }
 .vacio { color: var(--suave); margin: 0; }
