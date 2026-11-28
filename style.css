@@ -99,6 +99,7 @@ h2 + h3 { margin-top: 0; }
 .boton.secundario { background: var(--morado-claro); color: var(--morado); }
 button.boton { border: 0; font: inherit; font-weight: 600; font-size: .92rem; cursor: pointer; }
 .ayuda { margin-top: .9rem; font-size: .9rem; }
+.ayuda + .ayuda { margin-top: .5rem; }
 .ayuda summary { cursor: pointer; color: var(--morado); font-weight: 600; }
 .ayuda ol { padding-left: 1.2rem; margin: .6rem 0; }
 .ayuda li { margin-bottom: .4rem; }
