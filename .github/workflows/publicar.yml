@@ -33,11 +33,8 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  publicar:
+  generar:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -69,5 +66,14 @@ jobs:
         with:
           path: _site
 
+  # Publicar en un trabajo aparte (recomendado por GitHub): evita que el despliegue busque el
+  # paquete de la web antes de que esté disponible.
+  publicar:
+    needs: generar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - id: deploy
         uses: actions/deploy-pages@v4
