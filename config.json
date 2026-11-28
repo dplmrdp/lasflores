@@ -9,22 +9,15 @@
     "filtro": "LAS FLORES",
     "horasMinimas": 6,
     "pausaSegundos": 5,
-    "diasRedescubrir": 7,
     "competiciones": [
       "https://favoley.net/publico/seccion.php?seccion=competicion&id=1274",
       "https://favoley.net/publico/seccion.php?seccion=competicion&id=1260",
-      "https://favoley.net/publico/seccion.php?seccion=competicion&id=1260&vista=clasificacion&grupo=154&fase=229",
       "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300",
-      "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=clasificacion&grupo=24&fase=68",
-      "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=clasificacion&grupo=118&fase=162",
       "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306",
-      "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=clasificacion&grupo=51&fase=55",
-      "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=clasificacion&grupo=52&fase=57",
       "https://favoley.net/publico/seccion.php?seccion=competicion&id=1329",
       "https://favoley.net/publico/seccion.php?seccion=competicion&id=1338",
       "https://favoley.net/publico/seccion.php?seccion=competicion&id=1",
-      "https://favoley.net/publico/seccion.php?seccion=competicion&id=1366",
-      "https://favoley.net/publico/seccion.php?seccion=competicion&id=1366&vista=clasificacion&grupo=122&fase=169"
+      "https://favoley.net/publico/seccion.php?seccion=competicion&id=1366"
     ]
   }
 }

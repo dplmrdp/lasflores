@@ -15,8 +15,8 @@ los datos se descargan **desde el PC**: `actualizar.cmd` descarga los datos, reg
 GitHub, y GitHub Pages la publica. Una tarea programada de Windows lo lanza al iniciar sesión y a las 8,
 12, 16 y 20 h; si el PC estaba apagado, se ejecuta al encenderlo.
 
-Para no saturar favoley.net, el federado se descarga como mucho cada 6 horas y con pausas entre
-peticiones. Si alguna web falla o activa su verificación anti-consultas, se conservan los datos
+Para no saturar favoley.net se usan sus páginas de impresión: dos peticiones por competición
+(clasificaciones y calendario de todos los grupos), como mucho cada 6 horas y con pausas entre ellas. Si alguna web falla o activa su verificación anti-consultas, se conservan los datos
 anteriores y se vuelve a intentar en la siguiente ejecución.
 
 ## Puesta en marcha (una sola vez)
@@ -46,9 +46,8 @@ Todo está en `config.json`:
 
 - `imd.busqueda` / `imd.prefijo`: texto con el que se buscan los equipos en el IMD (ahora `LFS`).
   `imd.competicion` vacío = la temporada más reciente.
-- `federado.competiciones`: enlaces de favoley.net. Un enlace a la competición entera (`...&id=1300`)
-  busca todos sus grupos donde aparece `federado.filtro` (`LAS FLORES`). Un enlace con `grupo` y `fase`
-  añade ese grupo concreto aunque el club no aparezca todavía en su clasificación.
+- `federado.competiciones`: un enlace de favoley.net por competición (`...&id=1300`). Se muestran
+  todos los grupos de esa competición en los que aparece `federado.filtro` (`LAS FLORES`).
 
 ## Archivos
 
