@@ -13,7 +13,7 @@ Web: https://dplmrdp.github.io/lasflores/
 | Qué | Dónde se ejecuta | Cuándo |
 |---|---|---|
 | **IMD** → `data/imd.json` | En el PC (`actualizar.cmd`), porque el IMD solo responde a conexiones desde España | Al iniciar sesión y a las 8, 12, 16 y 20 h (o al encender el PC si se pasó la hora) |
-| **Federado** → `data/federado.json` | En GitHub (`.github/workflows/publicar.yml`) | 4 veces al día, aunque el PC esté apagado |
+| **Federado** → `data/federado.json` | En GitHub (`.github/workflows/publicar.yml`) | A las 8, 13 y 18 h (en verano, 9, 14 y 19 h), aunque el PC esté apagado |
 | **Web** (GitHub Pages) | En GitHub, con los dos archivos de datos | Cada vez que llegan datos nuevos del IMD o del federado |
 
 Para no saturar favoley.net se usa su página de impresión (`modo=todo`): una petición por competición

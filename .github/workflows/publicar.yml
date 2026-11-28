@@ -1,11 +1,12 @@
 # Descarga el federado (favoley.net sí responde desde GitHub) y publica la web en GitHub Pages.
-# - Programado: 4 veces al día descarga el federado y publica.
+# - Programado: 3 veces al día (8, 13 y 18 h en invierno) descarga el federado y publica.
 # - Al subir datos del IMD desde el PC (data/imd.json) o cambiar el código: solo publica.
 name: Federado y web
 
 on:
   schedule:
-    - cron: "17 5,11,15,19 * * *"   # ~6:17, 12:17, 16:17 y 20:17 en invierno (hora de Madrid)
+    # GitHub usa hora UTC: 7, 12 y 17 UTC = 8, 13 y 18 h en invierno (9, 14 y 19 h en verano).
+    - cron: "0 7,12,17 * * *"
   push:
     branches: [main]
     paths:
