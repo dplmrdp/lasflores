@@ -1,0 +1,20 @@
+name: diag imd
+on:
+  push:
+    branches: [diag2]
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - name: tests
+        run: |
+          U=https://imd.sevilla.org/apps/jjddmm_resultados/resultados.php
+          D='opc=2&provisional=1&com=&dis=&busqueda=lfs&idequipo=&jor='
+          t(){ echo "=== $1"; shift; curl -sS -m 25 -o /tmp/o -w "code=%{http_code} size=%{size_download} ip=%{remote_ip}\n" "$@" ; grep -o "LFS [A-Z ]*" /tmp/o | sort -u | head -3; }
+          echo "A:"; dig +short imd.sevilla.org A; echo "AAAA:"; dig +short imd.sevilla.org AAAA
+          t "https ipv4" -4 -d "$D" $U || true
+          t "https ipv6" -6 -d "$D" $U || true
+          t "http" -d "$D" http://imd.sevilla.org/apps/jjddmm_resultados/resultados.php || true
+          t "old proxy" -x http://51.178.73.63:8080 -d "$D" $U || true
+          t "www.sevilla.org control" https://www.sevilla.org/ || true
+          echo "=== runner ip"; curl -sS -m 10 https://ipinfo.io/json || true
