@@ -5,8 +5,9 @@ Web: https://dplmrdp.github.io/lasflores/
 - **IMD (Juegos Deportivos Municipales):** próximos partidos, resultados, clasificación y un calendario
   `.ics` por equipo para suscribirse desde el móvil. Se recogen automáticamente todos los equipos de
   voleibol cuyo nombre empieza por `LFS` en la temporada actual del IMD.
-- **Federado (favoley.net):** próximos partidos, últimos resultados y clasificación de las competiciones
-  listadas en `config.json`.
+- **Federado (favoley.net):** próximos partidos (con pabellón), últimos resultados, clasificación, enlaces al
+  calendario oficial y un calendario `.ics` por equipo. Los partidos sin fecha aparecen en el fin de semana
+  de su jornada (sábado a domingo) hasta que la federación les pone día y hora.
 
 ## Cómo funciona
 
@@ -50,6 +51,9 @@ Todo está en `config.json`:
   `imd.competicion` vacío = la temporada más reciente.
 - `federado.competiciones`: un enlace de favoley.net por competición (`...&id=1300`). Se muestran
   todos los grupos de esa competición en los que aparece `federado.filtro` (`LAS FLORES`).
+
+- `colores`: color del icono de cada equipo (por ejemplo `"TORRE DEL ORO": "morado"`). Colores disponibles:
+  `morado`, `amarillo`, `purpura`, `albero`, `granate`, `verde`, `naranja`, `turquesa`, `rojo`, `rosa`, `gris`, `azul`.
 
 ## Archivos
 

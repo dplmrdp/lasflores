@@ -72,7 +72,8 @@ h2 + h3 { margin-top: 0; }
 .partidos { list-style: none; margin: 0; padding: 0; }
 .partido { padding: .55rem 0; }
 .partido + .partido { border-top: 1px solid var(--borde); }
-.p-fecha { font-weight: 600; font-size: .95rem; text-transform: capitalize; }
+.p-fecha { font-weight: 600; font-size: .95rem; }
+.p-fecha::first-letter { text-transform: uppercase; }
 .p-jor { margin-left: .5rem; font-weight: 400; font-size: .75rem; color: var(--suave); background: var(--fondo); border-radius: 6px; padding: .05rem .35rem; }
 .p-rival { margin-top: .1rem; }
 .p-lugar-tipo { color: var(--suave); font-size: .85rem; }

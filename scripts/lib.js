@@ -199,21 +199,34 @@ function favImpClasificaciones(html) {
   }).filter(Boolean);
 }
 
+// "27-11-2026 - 29-11-2026" → fin de semana de la jornada: { desde: sábado, hasta: domingo }
+// (si el intervalo no incluye sábado ni domingo, el propio intervalo).
+function findeDe(rango) {
+  const f = [...String(rango || "").matchAll(/(\d{2})-(\d{2})-(\d{4})/g)].map(m => `${m[3]}-${m[2]}-${m[1]}`);
+  if (!f.length) return null;
+  const ini = f[0], fin = f[f.length - 1];
+  const dias = [];
+  for (let t = Date.parse(ini + "T12:00:00Z"); t <= Date.parse(fin + "T12:00:00Z") && dias.length < 15; t += 864e5) dias.push(new Date(t));
+  const finSemana = dias.filter(d => d.getUTCDay() === 6 || d.getUTCDay() === 0).map(d => d.toISOString().slice(0, 10));
+  return finSemana.length ? { desde: finSemana[0], hasta: finSemana[finSemana.length - 1] } : { desde: ini, hasta: fin };
+}
+
 function favImpCalendarios(html) {
   return favImpSecciones(html).map(s => {
     const partidos = [];
     let jornada = null;
-    const re = /cal-print-round">\s*<span>\s*Jornada\s*(\d+)|cal-print-match">\s*<div>([^<]*)<\/div>\s*<div class="cal-print-teams">\s*<span>([\s\S]*?)<\/span>\s*<span class="cal-print-result">([^<]*)<\/span>\s*<span>([\s\S]*?)<\/span>\s*<\/div>\s*<div class="cal-print-location">([^<]*)<\/div>/g;
+    let finde = null;
+    const re = /cal-print-round">\s*<span>\s*Jornada\s*(\d+)\s*<\/span>\s*(?:<span class="cal-print-round-dates">([^<]*)<\/span>)?|cal-print-match">\s*<div>([^<]*)<\/div>\s*<div class="cal-print-teams">\s*<span>([\s\S]*?)<\/span>\s*<span class="cal-print-result">([^<]*)<\/span>\s*<span>([\s\S]*?)<\/span>\s*<\/div>\s*<div class="cal-print-location">([^<]*)<\/div>/g;
     for (const m of s.html.matchAll(re)) {
-      if (m[1]) { jornada = +m[1]; continue; }
-      const f = m[2].match(/(\d{2})-(\d{2})-(\d{4})(?:\s*·\s*(\d{1,2}):(\d{2}))?/);
-      const r = text(m[4]).match(/(\d+)\s*-\s*(\d+)/);
-      const lugar = text(m[6]);
+      if (m[1]) { jornada = +m[1]; finde = findeDe(m[2]); continue; }
+      const f = m[3].match(/(\d{2})-(\d{2})-(\d{4})(?:\s*·\s*(\d{1,2}):(\d{2}))?/);
+      const r = text(m[5]).match(/(\d+)\s*-\s*(\d+)/);
+      const lugar = text(m[7]);
       partidos.push({
-        jornada,
+        jornada, finde,
         fecha: f ? `${f[3]}-${f[2]}-${f[1]}` : "",
         hora: f && f[4] ? `${f[4].padStart(2, "0")}:${f[5]}` : "",
-        local: text(m[3]), visitante: text(m[5]),
+        local: text(m[4]), visitante: text(m[6]),
         resultado: r ? `${r[1]}-${r[2]}` : "",
         lugar: /^sin localidad$/i.test(lugar) ? "" : lugar
       });
@@ -224,5 +237,5 @@ function favImpCalendarios(html) {
 
 const lib = { decode, text, rows, norm, slug, imdCompeticiones, imdEquipos, imdPartidos, imdClasificacion,
   favTitulo, favGruposFases, favNombreFase, favClasificacion, favJornadas, favPartidos,
-  favImpSecciones, favImpTitulo, favImpClasificaciones, favImpCalendarios };
+  favImpSecciones, favImpTitulo, favImpClasificaciones, favImpCalendarios, findeDe };
 if (typeof module !== "undefined") module.exports = lib;

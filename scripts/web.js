@@ -13,11 +13,21 @@ const MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "o
 
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
+function diaCorto(iso, conMes = true) {
+  const [y, m, d] = iso.split("-").map(Number);
+  return `${DIAS[new Date(Date.UTC(y, m - 1, d)).getUTCDay()]} ${d}${conMes ? " " + MESES[m - 1] : ""}`;
+}
+
 function fechaLarga(p) {
+  if (!p.fecha && p.finde) {
+    // Sin fecha concreta: el fin de semana de su jornada.
+    const { desde, hasta } = p.finde;
+    if (desde === hasta) return `${diaCorto(desde)} · hora por confirmar`;
+    const mismoMes = desde.slice(0, 7) === hasta.slice(0, 7);
+    return `Fin de semana ${diaCorto(desde, !mismoMes)}–${diaCorto(hasta)} · por confirmar`;
+  }
   if (!p.fecha) return "Fecha por confirmar";
-  const [y, m, d] = p.fecha.split("-").map(Number);
-  const dia = DIAS[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
-  return `${dia} ${d} ${MESES[m - 1]}${p.hora && p.hora !== "00:00" ? " · " + p.hora : ""}`;
+  return `${diaCorto(p.fecha)}${p.hora && p.hora !== "00:00" ? " · " + p.hora : ""}`;
 }
 
 function fechaActualizado(iso) {
@@ -25,11 +35,13 @@ function fechaActualizado(iso) {
   return new Date(iso).toLocaleString("es-ES", { timeZone: "Europe/Madrid", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
 }
 
+// Color del icono: primero los nombres de config.json ("colores"), luego el color del propio nombre.
+let COLORES = {};
 function icono(nombre) {
   const n = norm(nombre);
-  for (const [k, f] of [["MORADO", "morado"], ["AMARILLO", "amarillo"], ["PURPURA", "purpura"], ["ALBERO", "albero"]])
-    if (n.includes(k)) return `calendarios/icons/flores-${f}.svg`;
-  return "calendarios/icons/flores.svg";
+  const conf = Object.entries(COLORES).find(([k]) => n.includes(norm(k)));
+  const color = conf ? conf[1] : ["MORADO", "AMARILLO", "PURPURA", "ALBERO"].find(k => n.includes(k))?.toLowerCase();
+  return color && color !== "azul" ? `calendarios/icons/flores-${color}.svg` : "calendarios/icons/flores.svg";
 }
 
 function rival(p, nombre) {
@@ -70,26 +82,34 @@ const VTIMEZONE = [
   "BEGIN:STANDARD", "TZOFFSETFROM:+0200", "TZOFFSETTO:+0100", "TZNAME:CET", "DTSTART:19701025T030000", "RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU", "END:STANDARD",
   "END:VTIMEZONE"];
 
+const diaSiguiente = iso => new Date(Date.parse(iso + "T12:00:00Z") + 864e5).toISOString().slice(0, 10).replace(/-/g, "");
+
 function ics(eq) {
   const ahora = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d+Z$/, "Z");
-  const L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Las Flores//Calendarios IMD//ES", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
-    `X-WR-CALNAME:${icsTexto(eq.nombre + " (IMD)")}`, "X-WR-TIMEZONE:Europe/Madrid", ...VTIMEZONE];
+  const etiqueta = eq.fuente === "imd" ? "IMD" : "Federado";
+  const L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Las Flores//Calendarios//ES", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
+    `X-WR-CALNAME:${icsTexto(`${eq.nombre} (${etiqueta}${eq.fuente === "federado" ? " " + (NOMBRE_CAT[eq.categoria] || "") : ""})`)}`,
+    "X-WR-TIMEZONE:Europe/Madrid", "REFRESH-INTERVAL;VALUE=DURATION:PT6H", ...VTIMEZONE];
   for (const p of eq.partidos || []) {
-    if (!p.fecha) continue;
-    const d = p.fecha.replace(/-/g, "");
-    const uid = `imd-${eq.id}-j${p.jornada}-${norm(p.local + "-" + p.visitante).replace(/[^A-Z0-9]+/g, "")}@lasflores`;
+    if (!p.fecha && !p.finde) continue;
+    // UID estable (no depende de la fecha): al ponerle fecha a un partido, se actualiza el mismo evento.
+    const uid = `${eq.fuente}-${eq.id || eq.slug}-j${p.jornada}-${norm(p.local + "-" + p.visitante).replace(/[^A-Z0-9]+/g, "")}@lasflores`;
     L.push("BEGIN:VEVENT", `UID:${uid}`, `DTSTAMP:${ahora}`);
-    if (p.hora && p.hora !== "00:00") {
+    if (!p.fecha) {
+      // Sin fecha concreta: evento de día completo durante el fin de semana de la jornada.
+      L.push(`DTSTART;VALUE=DATE:${p.finde.desde.replace(/-/g, "")}`, `DTEND;VALUE=DATE:${diaSiguiente(p.finde.hasta)}`, "TRANSP:TRANSPARENT");
+    } else if (p.hora && p.hora !== "00:00") {
+      const d = p.fecha.replace(/-/g, "");
       const [h, m] = p.hora.split(":").map(Number);
       const fin = Math.min(h * 60 + m + 90, 23 * 60 + 59); // sin pasar de medianoche
       L.push(`DTSTART;TZID=Europe/Madrid:${d}T${p.hora.replace(":", "")}00`,
         `DTEND;TZID=Europe/Madrid:${d}T${String(Math.floor(fin / 60) % 24).padStart(2, "0")}${String(fin % 60).padStart(2, "0")}00`);
     } else {
-      const sig = new Date(Date.parse(p.fecha + "T12:00:00Z") + 864e5).toISOString().slice(0, 10).replace(/-/g, "");
-      L.push(`DTSTART;VALUE=DATE:${d}`, `DTEND;VALUE=DATE:${sig}`);
+      L.push(`DTSTART;VALUE=DATE:${p.fecha.replace(/-/g, "")}`, `DTEND;VALUE=DATE:${diaSiguiente(p.fecha)}`);
     }
-    const desc = [`Jornada ${p.jornada ?? "?"}`, p.resultado && `Resultado: ${p.resultado}`, p.obs && `Obs.: ${p.obs}`].filter(Boolean).join("\n");
-    L.push(`SUMMARY:${icsTexto(`🏐 ${p.local} vs ${p.visitante}${p.resultado ? ` (${p.resultado})` : ""}`)}`,
+    const desc = [`${eq.competicion}`, `Jornada ${p.jornada ?? "?"}`, !p.fecha && "Fecha y hora por confirmar",
+      p.resultado && `Resultado: ${p.resultado}`, p.obs && `Obs.: ${p.obs}`].filter(Boolean).join("\n");
+    L.push(`SUMMARY:${icsTexto(`🏐 ${p.local} vs ${p.visitante}${p.resultado ? ` (${p.resultado})` : !p.fecha ? " (por confirmar)" : ""}`)}`,
       `LOCATION:${icsTexto(p.lugar || "Por confirmar")}`, `DESCRIPTION:${icsTexto(desc)}`, "END:VEVENT");
   }
   L.push("END:VCALENDAR");
@@ -148,7 +168,7 @@ function tablaClasificacion(eq) {
 function paginaEquipo(eq, cfg) {
   const fuente = eq.fuente === "imd" ? "IMD · Juegos Deportivos Municipales" : "Federado";
   let suscribir = "";
-  if (eq.fuente === "imd") {
+  if (eq.partidos?.length) {
     const url = new URL(`calendarios/${eq.slug}.ics`, cfg.web).href;
     const webcal = url.replace(/^https?:/, "webcal:");
     suscribir = `<section class="tarjeta">
@@ -165,9 +185,11 @@ function paginaEquipo(eq, cfg) {
   <img src="../${icono(eq.nombre)}" alt="">
   <div><h1>${esc(eq.nombre)}</h1><p class="meta">${esc(fuente)}<br>${esc(eq.competicion)}</p></div>
 </header>
-<section class="tarjeta"><h2>Próximos partidos</h2>${listaPartidos(eq.proximos, eq.nombre, false)}</section>
+<section class="tarjeta"><h2>Próximos partidos</h2>${listaPartidos(eq.proximos, eq.nombre, false)}${eq.enlaceCalendario ? `<p class="fuente"><a href="${esc(eq.enlaceCalendario)}" target="_blank" rel="noopener">Calendario oficial completo ↗</a></p>` : ""}</section>
 <section class="tarjeta"><h2>Últimos resultados</h2>${listaPartidos(eq.ultimos, eq.nombre, true)}</section>
-<section class="tarjeta"><h2>Clasificación</h2>${tablaClasificacion(eq)}<p class="fuente"><a href="${esc(eq.enlace)}" target="_blank" rel="noopener">Ver en la web oficial ↗</a></p></section>
+<section class="tarjeta"><h2>Clasificación</h2>${tablaClasificacion(eq)}<p class="fuente">
+  <a href="${esc(eq.enlace)}" target="_blank" rel="noopener">Clasificación oficial ↗</a>${eq.enlaceCalendario ? ` · <a href="${esc(eq.enlaceCalendario)}" target="_blank" rel="noopener">Calendario oficial ↗</a>` : ""}
+</p></section>
 ${suscribir}`;
   return pagina(`${eq.nombre} · ${NOMBRE_CAT[eq.categoria] || ""}`, cuerpo, "../");
 }
@@ -210,6 +232,7 @@ ${secciones || `<p class="vacio">Todavía no hay datos.</p>`}
 
 // Genera la web completa en `destino` (se vacía antes), copiando style.css e iconos desde `raiz`.
 function construirWeb(destino, raiz, datos, cfg) {
+  COLORES = cfg.colores || {};
   fs.rmSync(destino, { recursive: true, force: true });
   const dirEq = path.join(destino, "equipos"), dirCal = path.join(destino, "calendarios");
   fs.mkdirSync(dirEq, { recursive: true });
@@ -221,7 +244,7 @@ function construirWeb(destino, raiz, datos, cfg) {
   for (const eq of equipos) {
     fs.writeFileSync(path.join(dirEq, eq.slug + ".html"), paginaEquipo(eq, cfg));
     paginas.add(eq.slug + ".html");
-    if (eq.fuente === "imd") {
+    if (eq.partidos?.length) {
       fs.writeFileSync(path.join(dirCal, eq.slug + ".ics"), ics(eq));
       calendarios.add(eq.slug + ".ics");
     }

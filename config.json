@@ -1,5 +1,15 @@
 {
   "web": "https://dplmrdp.github.io/lasflores/",
+  "colores": {
+    "TORRE DEL ORO": "morado",
+    "LA GIRALDA": "amarillo",
+    "PUENTE DE TRIANA": "purpura",
+    "REAL ALCAZAR": "albero",
+    "ARCHIVO DE INDIAS": "granate",
+    "ARCO DE LA MACARENA": "verde",
+    "LA ALAMEDA": "naranja",
+    "PLAZA ESPAÑA": "turquesa"
+  },
   "imd": {
     "busqueda": "LFS",
     "prefijo": "LFS ",
