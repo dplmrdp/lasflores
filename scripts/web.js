@@ -177,8 +177,26 @@ function paginaEquipo(eq, cfg) {
   <div class="botones">
     <a class="boton" href="${esc(webcal)}">📅 Suscribirse (iPhone / Outlook)</a>
     <a class="boton secundario" href="https://calendar.google.com/calendar/render?cid=${encodeURIComponent(webcal)}">Añadir a Google Calendar</a>
+    <button class="boton secundario" type="button" data-copiar="${esc(url)}">🔗 Copiar enlace</button>
   </div>
-</section>`;
+  <details class="ayuda">
+    <summary>¿Cómo se añade en Android?</summary>
+    <ol>
+      <li>Pulsa <b>Añadir a Google Calendar</b>. Si se abre la web de Google Calendar y pregunta si quieres añadirlo, pulsa <b>Añadir</b> y ya está.</li>
+      <li>Si en su lugar se abre la app o da error: pulsa <b>Copiar enlace</b>, entra en <b>calendar.google.com</b> desde Chrome, activa en el menú ⋮ la <b>Versión para ordenador</b> y ve a <b>Otros calendarios → + → Desde URL</b>. Pega el enlace y pulsa <b>Añadir calendario</b>.</li>
+      <li>En la app Google Calendar: <b>menú ☰ → Ajustes</b>, toca el calendario nuevo y activa <b>Sincronizar</b>.</li>
+    </ol>
+    <p>Google actualiza estos calendarios cada pocas horas. Un cambio de última hora puede tardar en aparecer en el calendario; en esta web se ve en cuanto se publica.</p>
+  </details>
+</section>
+<script>
+document.querySelectorAll("[data-copiar]").forEach(b => b.addEventListener("click", async () => {
+  const t = b.textContent;
+  try { await navigator.clipboard.writeText(b.dataset.copiar); b.textContent = "✓ Enlace copiado"; }
+  catch { prompt("Copia este enlace:", b.dataset.copiar); }
+  setTimeout(() => { b.textContent = t; }, 2500);
+}));
+</script>`;
   }
   const cuerpo = `<a class="volver" href="../index.html">← Todos los equipos</a>
 <header class="cabecera-equipo">

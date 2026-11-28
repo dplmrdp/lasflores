@@ -97,6 +97,12 @@ h2 + h3 { margin-top: 0; }
   background: var(--morado); color: #fff; text-decoration: none; font-weight: 600; font-size: .92rem;
 }
 .boton.secundario { background: var(--morado-claro); color: var(--morado); }
+button.boton { border: 0; font: inherit; font-weight: 600; font-size: .92rem; cursor: pointer; }
+.ayuda { margin-top: .9rem; font-size: .9rem; }
+.ayuda summary { cursor: pointer; color: var(--morado); font-weight: 600; }
+.ayuda ol { padding-left: 1.2rem; margin: .6rem 0; }
+.ayuda li { margin-bottom: .4rem; }
+.ayuda p { color: var(--suave); margin: 0; }
 
 footer { margin-top: 1.5rem; text-align: center; color: var(--suave); font-size: .78rem; }
 
