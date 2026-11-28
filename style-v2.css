@@ -112,10 +112,9 @@ h3.comp small { font-size: .7rem; font-weight: 500; letter-spacing: 0; text-tran
 .equipo {
   --c: var(--morado);
   display: flex; align-items: center; gap: .6rem;
-  padding: .3rem .45rem .3rem .4rem;
+  padding: .3rem .45rem;
   border-radius: 8px;
   text-decoration: none; color: inherit;
-  border-left: 3px solid var(--c);
   background: var(--tarjeta);
   transition: background .15s;
 }
