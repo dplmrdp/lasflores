@@ -1,0 +1,72 @@
+# Descarga el federado (favoley.net sí responde desde GitHub) y publica la web en GitHub Pages.
+# - Programado: 4 veces al día descarga el federado y publica.
+# - Al subir datos del IMD desde el PC (data/imd.json) o cambiar el código: solo publica.
+name: Federado y web
+
+on:
+  schedule:
+    - cron: "17 5,11,15,19 * * *"   # ~6:17, 12:17, 16:17 y 20:17 en invierno (hora de Madrid)
+  push:
+    branches: [main]
+    paths:
+      - "data/imd.json"
+      - "scripts/**"
+      - "config.json"
+      - "style.css"
+      - "calendarios/icons/**"
+      - ".github/workflows/publicar.yml"
+  workflow_dispatch:
+    inputs:
+      federado:
+        description: "Descargar también el federado"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Descargar federado
+        id: federado
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.federado)
+        continue-on-error: true
+        run: node scripts/actualizar.js --federado
+
+      - name: Guardar datos del federado
+        if: steps.federado.conclusion == 'success' || steps.federado.outcome == 'failure'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/federado.json
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -q -m "Federado: datos actualizados"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1
+
+      - name: Generar web
+        run: node scripts/actualizar.js --web _site
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - id: deploy
+        uses: actions/deploy-pages@v4

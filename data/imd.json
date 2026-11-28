@@ -1,0 +1,3366 @@
+{
+ "actualizado": "2026-11-28T10:17:27.332Z",
+ "competicion": "XLII JUEGOS DEPORTIVOS MUNICIPALES 2026-2027",
+ "equipos": [
+  {
+   "fuente": "imd",
+   "id": "3EAEBF0F-FD91-4FDB-BAB3-A6823699371E",
+   "nombre": "LFS ARCHIVO DE INDIAS",
+   "categoria": "CADETE",
+   "competicion": "CADETE FEMENINO · Grupo M-03",
+   "distrito": "MACARENA - NORTE",
+   "slug": "imd_cadete_femenino_lfs_archivo_de_indias",
+   "clasificacion": {
+    "cabecera": [
+     "Pos.",
+     "Equipo",
+     "PJ",
+     "PG",
+     "PE",
+     "PP",
+     "PNP",
+     "JF",
+     "JC",
+     "TF",
+     "TC",
+     "Puntos"
+    ],
+    "filas": [
+     [
+      "1",
+      "COLEGIO SANTA ANA",
+      "4",
+      "3",
+      "0",
+      "1",
+      "0",
+      "9",
+      "3",
+      "262",
+      "207",
+      "7"
+     ],
+     [
+      "2",
+      "CD ARBOLEDA CELESTE",
+      "4",
+      "3",
+      "1",
+      "0",
+      "0",
+      "8",
+      "1",
+      "222",
+      "99",
+      "6"
+     ],
+     [
+      "3",
+      "CV ALJAVOLEY MVC AMARILLO",
+      "4",
+      "2",
+      "0",
+      "2",
+      "0",
+      "6",
+      "6",
+      "226",
+      "239",
+      "6"
+     ],
+     [
+      "4",
+      "CD SALESIANOS TRINIDAD AZUL",
+      "4",
+      "2",
+      "1",
+      "1",
+      "0",
+      "6",
+      "3",
+      "206",
+      "166",
+      "5"
+     ],
+     [
+      "5",
+      "GOLDEN TEAM",
+      "4",
+      "2",
+      "1",
+      "1",
+      "0",
+      "6",
+      "3",
+      "183",
+      "175",
+      "5"
+     ],
+     [
+      "6",
+      "LFS ARCHIVO DE INDIAS",
+      "4",
+      "1",
+      "1",
+      "2",
+      "0",
+      "2",
+      "7",
+      "141",
+      "217",
+      "4"
+     ],
+     [
+      "7",
+      "LA FÁBRICA VARA DE REY",
+      "4",
+      "0",
+      "1",
+      "3",
+      "0",
+      "1",
+      "8",
+      "157",
+      "218",
+      "3"
+     ],
+     [
+      "8",
+      "CD ADRIANO C",
+      "4",
+      "0",
+      "1",
+      "3",
+      "0",
+      "1",
+      "8",
+      "146",
+      "222",
+      "3"
+     ]
+    ]
+   },
+   "partidos": [
+    {
+     "jornada": 1,
+     "fecha": "2026-11-06",
+     "hora": "17:00",
+     "local": "CD ARBOLEDA CELESTE",
+     "visitante": "LFS ARCHIVO DE INDIAS",
+     "resultado": "3-0",
+     "lugar": "COLEGIO ARBOLEDA VB - P3-AVENIDA REINA VICTORIA, 2",
+     "obs": "CC 1"
+    },
+    {
+     "jornada": 2,
+     "fecha": "2026-11-14",
+     "hora": "12:00",
+     "local": "LFS ARCHIVO DE INDIAS",
+     "visitante": "CV ALJAVOLEY MVC AMARILLO",
+     "resultado": "0-3",
+     "lugar": "CD SAN JERONIMO PABELLON VB-1-C/ MEDINA GALNARES, 4",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 3,
+     "fecha": "2026-11-20",
+     "hora": "18:00",
+     "local": "CD ADRIANO C",
+     "visitante": "LFS ARCHIVO DE INDIAS",
+     "resultado": "1-2",
+     "lugar": "CEIP FRANCISCA ROMERO VB-1 EXT.-calle El Real de la Jara número 48, 41008 Sevilla",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 4,
+     "fecha": "2026-12-01",
+     "hora": "18:30",
+     "local": "LFS ARCHIVO DE INDIAS",
+     "visitante": "CD SALESIANOS TRINIDAD AZUL",
+     "resultado": "",
+     "lugar": "COLEGIO SALESIANOS SANTISIMA TRINIDAD VB-C/ MARIA AUXILIADORA, Nº 18",
+     "obs": "CC 3"
+    },
+    {
+     "jornada": 5,
+     "fecha": "2026-12-12",
+     "hora": "09:00",
+     "local": "LFS ARCHIVO DE INDIAS",
+     "visitante": "GOLDEN TEAM",
+     "resultado": "",
+     "lugar": "CD SAN JERONIMO PABELLON VB-1-C/ MEDINA GALNARES, 4",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 6,
+     "fecha": "2026-12-18",
+     "hora": "17:00",
+     "local": "COLEGIO SANTA ANA",
+     "visitante": "LFS ARCHIVO DE INDIAS",
+     "resultado": "",
+     "lugar": "COLEGIO SANTA ANA-PEDRO PEREZ FERNANDEZ. 19-21",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 7,
+     "fecha": "2027-01-09",
+     "hora": "10:30",
+     "local": "LFS ARCHIVO DE INDIAS",
+     "visitante": "LA FÁBRICA VARA DE REY",
+     "resultado": "",
+     "lugar": "CD SAN JERONIMO PABELLON VB-2-C/ MEDINA Y GALNARES, 4",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 8,
+     "fecha": "2027-01-16",
+     "hora": "10:30",
+     "local": "LFS ARCHIVO DE INDIAS",
+     "visitante": "CD ARBOLEDA CELESTE",
+     "resultado": "",
+     "lugar": "CD SAN JERONIMO PABELLON VB-2-C/ MEDINA Y GALNARES, 4",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 9,
+     "fecha": "2027-01-23",
+     "hora": "12:00",
+     "local": "CV ALJAVOLEY MVC AMARILLO",
+     "visitante": "LFS ARCHIVO DE INDIAS",
+     "resultado": "",
+     "lugar": "CD SAN JERONIMO PABELLON VB-2-C/ MEDINA Y GALNARES, 4",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 10,
+     "fecha": "2027-02-06",
+     "hora": "09:00",
+     "local": "LFS ARCHIVO DE INDIAS",
+     "visitante": "CD ADRIANO C",
+     "resultado": "",
+     "lugar": "CD SAN JERONIMO PABELLON VB-1-C/ MEDINA GALNARES, 4",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 11,
+     "fecha": "2027-02-13",
+     "hora": "11:00",
+     "local": "CD SALESIANOS TRINIDAD AZUL",
+     "visitante": "LFS ARCHIVO DE INDIAS",
+     "resultado": "",
+     "lugar": "COLEGIO SALESIANOS SANTISIMA TRINIDAD VB-C/ MARIA AUXILIADORA, Nº 18",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 12,
+     "fecha": "2027-02-20",
+     "hora": "15:15",
+     "local": "GOLDEN TEAM",
+     "visitante": "LFS ARCHIVO DE INDIAS",
+     "resultado": "",
+     "lugar": "CD. SAN PABLO - PISTA SÓTANO FS/VB-C/ DOCTOR LAFFONT SOTO S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 13,
+     "fecha": "2027-03-06",
+     "hora": "10:30",
+     "local": "LFS ARCHIVO DE INDIAS",
+     "visitante": "COLEGIO SANTA ANA",
+     "resultado": "",
+     "lugar": "CD SAN JERONIMO PABELLON VB-2-C/ MEDINA Y GALNARES, 4",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 14,
+     "fecha": "2027-03-13",
+     "hora": "09:30",
+     "local": "LA FÁBRICA VARA DE REY",
+     "visitante": "LFS ARCHIVO DE INDIAS",
+     "resultado": "",
+     "lugar": "CD. MAR DEL PLATA.PISTA-3-CALLE MAR DEL PLATA S/N",
+     "obs": "SABADO"
+    }
+   ],
+   "proximos": [
+    {
+     "jornada": 4,
+     "fecha": "2026-12-01",
+     "hora": "18:30",
+     "local": "LFS ARCHIVO DE INDIAS",
+     "visitante": "CD SALESIANOS TRINIDAD AZUL",
+     "resultado": "",
+     "lugar": "COLEGIO SALESIANOS SANTISIMA TRINIDAD VB-C/ MARIA AUXILIADORA, Nº 18",
+     "obs": "CC 3"
+    },
+    {
+     "jornada": 5,
+     "fecha": "2026-12-12",
+     "hora": "09:00",
+     "local": "LFS ARCHIVO DE INDIAS",
+     "visitante": "GOLDEN TEAM",
+     "resultado": "",
+     "lugar": "CD SAN JERONIMO PABELLON VB-1-C/ MEDINA GALNARES, 4",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 6,
+     "fecha": "2026-12-18",
+     "hora": "17:00",
+     "local": "COLEGIO SANTA ANA",
+     "visitante": "LFS ARCHIVO DE INDIAS",
+     "resultado": "",
+     "lugar": "COLEGIO SANTA ANA-PEDRO PEREZ FERNANDEZ. 19-21",
+     "obs": "VIERNES"
+    }
+   ],
+   "ultimos": [
+    {
+     "jornada": 3,
+     "fecha": "2026-11-20",
+     "hora": "18:00",
+     "local": "CD ADRIANO C",
+     "visitante": "LFS ARCHIVO DE INDIAS",
+     "resultado": "1-2",
+     "lugar": "CEIP FRANCISCA ROMERO VB-1 EXT.-calle El Real de la Jara número 48, 41008 Sevilla",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 2,
+     "fecha": "2026-11-14",
+     "hora": "12:00",
+     "local": "LFS ARCHIVO DE INDIAS",
+     "visitante": "CV ALJAVOLEY MVC AMARILLO",
+     "resultado": "0-3",
+     "lugar": "CD SAN JERONIMO PABELLON VB-1-C/ MEDINA GALNARES, 4",
+     "obs": "SABADO"
+    }
+   ],
+   "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/"
+  },
+  {
+   "fuente": "imd",
+   "id": "A257970B-9956-416D-9B44-2D2A833149F9",
+   "nombre": "LFS ARCO DE LA MACARENA",
+   "categoria": "JUVENIL",
+   "competicion": "JUVENIL FEMENINO · Grupo M-03",
+   "distrito": "MACARENA - NORTE",
+   "slug": "imd_juvenil_femenino_lfs_arco_de_la_macarena",
+   "clasificacion": {
+    "cabecera": [
+     "Pos.",
+     "Equipo",
+     "PJ",
+     "PG",
+     "PE",
+     "PP",
+     "PNP",
+     "JF",
+     "JC",
+     "TF",
+     "TC",
+     "Puntos"
+    ],
+    "filas": [
+     [
+      "1",
+      "CD COLEGIO CLARET",
+      "3",
+      "3",
+      "0",
+      "0",
+      "0",
+      "9",
+      "1",
+      "207",
+      "156",
+      "6"
+     ],
+     [
+      "2",
+      "C.D.MARISTAS SEVILLA",
+      "3",
+      "2",
+      "0",
+      "1",
+      "0",
+      "6",
+      "3",
+      "158",
+      "128",
+      "5"
+     ],
+     [
+      "3",
+      "LFS ARCO DE LA MACARENA",
+      "3",
+      "2",
+      "0",
+      "1",
+      "0",
+      "7",
+      "3",
+      "195",
+      "152",
+      "5"
+     ],
+     [
+      "4",
+      "COLEGIO SANTA ANA A",
+      "3",
+      "2",
+      "0",
+      "1",
+      "0",
+      "6",
+      "5",
+      "194",
+      "197",
+      "5"
+     ],
+     [
+      "5",
+      "CD RECRESPORT",
+      "3",
+      "2",
+      "0",
+      "1",
+      "0",
+      "6",
+      "3",
+      "168",
+      "134",
+      "5"
+     ],
+     [
+      "6",
+      "CV ALJAVOLEY MVC AZUL",
+      "3",
+      "1",
+      "0",
+      "2",
+      "0",
+      "3",
+      "6",
+      "147",
+      "157",
+      "4"
+     ],
+     [
+      "7",
+      "CD ARBOLEDA BLUE",
+      "3",
+      "0",
+      "0",
+      "3",
+      "0",
+      "2",
+      "9",
+      "147",
+      "221",
+      "3"
+     ],
+     [
+      "8",
+      "PALESTRA B C.V.",
+      "3",
+      "0",
+      "0",
+      "3",
+      "0",
+      "0",
+      "9",
+      "118",
+      "189",
+      "3"
+     ]
+    ]
+   },
+   "partidos": [
+    {
+     "jornada": 1,
+     "fecha": "2026-11-07",
+     "hora": "13:00",
+     "local": "LFS ARCO DE LA MACARENA",
+     "visitante": "CV ALJAVOLEY MVC AZUL",
+     "resultado": "3-0",
+     "lugar": "CD. PINO MONTANO VB-5-AVDA CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 2,
+     "fecha": "2026-11-14",
+     "hora": "13:00",
+     "local": "C.D.MARISTAS SEVILLA",
+     "visitante": "LFS ARCO DE LA MACARENA",
+     "resultado": "0-3",
+     "lugar": "COLEGIO MARISTAS PABELLÓN-C/ PARAISO 8",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 3,
+     "fecha": "2026-11-21",
+     "hora": "11:00",
+     "local": "LFS ARCO DE LA MACARENA",
+     "visitante": "CD COLEGIO CLARET",
+     "resultado": "1-3",
+     "lugar": "CD. PINO MONTANO VB-5-AVDA CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 4,
+     "fecha": "2026-11-28",
+     "hora": "10:30",
+     "local": "COLEGIO SANTA ANA A",
+     "visitante": "LFS ARCO DE LA MACARENA",
+     "resultado": "",
+     "lugar": "COLEGIO SANTA ANA-PEDRO PEREZ FERNANDEZ. 19-21",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 5,
+     "fecha": "2026-12-12",
+     "hora": "11:00",
+     "local": "LFS ARCO DE LA MACARENA",
+     "visitante": "CD ARBOLEDA BLUE",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-5-AVDA CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 6,
+     "fecha": "2026-12-19",
+     "hora": "11:00",
+     "local": "LFS ARCO DE LA MACARENA",
+     "visitante": "CD RECRESPORT",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-5-AVDA CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 7,
+     "fecha": "2027-01-09",
+     "hora": "10:00",
+     "local": "PALESTRA B C.V.",
+     "visitante": "LFS ARCO DE LA MACARENA",
+     "resultado": "",
+     "lugar": "COMP.EDUCATIVO PINO MONTANO-ALCALDE MANUEL DEL VALLE, S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 8,
+     "fecha": "2027-01-16",
+     "hora": "13:30",
+     "local": "CV ALJAVOLEY MVC AZUL",
+     "visitante": "LFS ARCO DE LA MACARENA",
+     "resultado": "",
+     "lugar": "CD SAN JERONIMO PABELLON VB-2-C/ MEDINA Y GALNARES, 4",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 9,
+     "fecha": "2027-01-23",
+     "hora": "11:00",
+     "local": "LFS ARCO DE LA MACARENA",
+     "visitante": "C.D.MARISTAS SEVILLA",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-5-AVDA CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 10,
+     "fecha": "2027-02-05",
+     "hora": "17:30",
+     "local": "CD COLEGIO CLARET",
+     "visitante": "LFS ARCO DE LA MACARENA",
+     "resultado": "",
+     "lugar": "COLEGIO CLARET - BALONCESTO-C/ MONZON, S/N",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 11,
+     "fecha": "2027-02-13",
+     "hora": "11:00",
+     "local": "LFS ARCO DE LA MACARENA",
+     "visitante": "COLEGIO SANTA ANA A",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-5-AVDA CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 12,
+     "fecha": "2027-02-19",
+     "hora": "20:00",
+     "local": "CD ARBOLEDA BLUE",
+     "visitante": "LFS ARCO DE LA MACARENA",
+     "resultado": "",
+     "lugar": "COLEGIO ARBOLEDA VB - P1-AVENIDA REINA VICTORIA, 2",
+     "obs": "CC 3"
+    },
+    {
+     "jornada": 13,
+     "fecha": "2027-03-06",
+     "hora": "11:30",
+     "local": "CD RECRESPORT",
+     "visitante": "LFS ARCO DE LA MACARENA",
+     "resultado": "",
+     "lugar": "COLEGIO SAFA FRESAS PISTA 2 BC/VB-CALLE FRESAS",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 14,
+     "fecha": "2027-03-13",
+     "hora": "11:00",
+     "local": "LFS ARCO DE LA MACARENA",
+     "visitante": "PALESTRA B C.V.",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-5-AVDA CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    }
+   ],
+   "proximos": [
+    {
+     "jornada": 4,
+     "fecha": "2026-11-28",
+     "hora": "10:30",
+     "local": "COLEGIO SANTA ANA A",
+     "visitante": "LFS ARCO DE LA MACARENA",
+     "resultado": "",
+     "lugar": "COLEGIO SANTA ANA-PEDRO PEREZ FERNANDEZ. 19-21",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 5,
+     "fecha": "2026-12-12",
+     "hora": "11:00",
+     "local": "LFS ARCO DE LA MACARENA",
+     "visitante": "CD ARBOLEDA BLUE",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-5-AVDA CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 6,
+     "fecha": "2026-12-19",
+     "hora": "11:00",
+     "local": "LFS ARCO DE LA MACARENA",
+     "visitante": "CD RECRESPORT",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-5-AVDA CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    }
+   ],
+   "ultimos": [
+    {
+     "jornada": 3,
+     "fecha": "2026-11-21",
+     "hora": "11:00",
+     "local": "LFS ARCO DE LA MACARENA",
+     "visitante": "CD COLEGIO CLARET",
+     "resultado": "1-3",
+     "lugar": "CD. PINO MONTANO VB-5-AVDA CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 2,
+     "fecha": "2026-11-14",
+     "hora": "13:00",
+     "local": "C.D.MARISTAS SEVILLA",
+     "visitante": "LFS ARCO DE LA MACARENA",
+     "resultado": "0-3",
+     "lugar": "COLEGIO MARISTAS PABELLÓN-C/ PARAISO 8",
+     "obs": "SABADO"
+    }
+   ],
+   "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/"
+  },
+  {
+   "fuente": "imd",
+   "id": "A116AC8C-F299-4D69-8CAB-B356363D0492",
+   "nombre": "LFS LA ALAMEDA",
+   "categoria": "INFANTIL",
+   "competicion": "INFANTIL FEMENINO · Grupo M-03",
+   "distrito": "MACARENA - NORTE",
+   "slug": "imd_infantil_femenino_lfs_la_alameda",
+   "clasificacion": {
+    "cabecera": [
+     "Pos.",
+     "Equipo",
+     "PJ",
+     "PG",
+     "PE",
+     "PP",
+     "PNP",
+     "JF",
+     "JC",
+     "TF",
+     "TC",
+     "Puntos"
+    ],
+    "filas": [
+     [
+      "1",
+      "CV ROCHELAMBERT",
+      "4",
+      "4",
+      "0",
+      "0",
+      "0",
+      "12",
+      "0",
+      "300",
+      "134",
+      "8"
+     ],
+     [
+      "2",
+      "C.D. SANEL AZUL",
+      "4",
+      "3",
+      "0",
+      "1",
+      "0",
+      "8",
+      "3",
+      "273",
+      "201",
+      "7"
+     ],
+     [
+      "3",
+      "CD RECRESPORT C",
+      "4",
+      "3",
+      "1",
+      "0",
+      "0",
+      "6",
+      "3",
+      "207",
+      "175",
+      "6"
+     ],
+     [
+      "4",
+      "CV ALJAVOLEY MVC AZUL",
+      "4",
+      "2",
+      "1",
+      "1",
+      "0",
+      "5",
+      "4",
+      "190",
+      "180",
+      "5"
+     ],
+     [
+      "5",
+      "CD SALESIANOS TRINIDAD ROJO",
+      "4",
+      "1",
+      "1",
+      "2",
+      "0",
+      "2",
+      "7",
+      "154",
+      "196",
+      "4"
+     ],
+     [
+      "6",
+      "LFS LA ALAMEDA",
+      "4",
+      "1",
+      "1",
+      "2",
+      "0",
+      "3",
+      "5",
+      "171",
+      "200",
+      "4"
+     ],
+     [
+      "7",
+      "C.D. SANTA AURELIA FISIONEXT",
+      "4",
+      "0",
+      "0",
+      "4",
+      "0",
+      "3",
+      "9",
+      "227",
+      "290",
+      "4"
+     ],
+     [
+      "8",
+      "COLEGIO SAGRADO CORAZON Y",
+      "4",
+      "0",
+      "0",
+      "4",
+      "0",
+      "2",
+      "10",
+      "145",
+      "291",
+      "4"
+     ]
+    ]
+   },
+   "partidos": [
+    {
+     "jornada": 1,
+     "fecha": "2026-11-07",
+     "hora": "10:30",
+     "local": "LFS LA ALAMEDA",
+     "visitante": "C.D. SANTA AURELIA FISIONEXT",
+     "resultado": "2-1",
+     "lugar": "CD SAN JERONIMO PABELLON VB-1-C/ MEDINA GALNARES, 4",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 2,
+     "fecha": "2026-11-14",
+     "hora": "10:00",
+     "local": "CD RECRESPORT C",
+     "visitante": "LFS LA ALAMEDA",
+     "resultado": "2-1",
+     "lugar": "COLEGIO SAFA FRESAS PISTA 2 BC/VB-CALLE FRESAS",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 3,
+     "fecha": "2026-11-21",
+     "hora": "10:30",
+     "local": "LFS LA ALAMEDA",
+     "visitante": "C.D. SANEL AZUL",
+     "resultado": "0-2",
+     "lugar": "CD SAN JERONIMO PABELLON VB-1-C/ MEDINA GALNARES, 4",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 4,
+     "fecha": "2026-11-28",
+     "hora": "10:30",
+     "local": "CV ALJAVOLEY MVC AZUL",
+     "visitante": "LFS LA ALAMEDA",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-7-AVD CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 5,
+     "fecha": "2026-12-12",
+     "hora": "10:30",
+     "local": "LFS LA ALAMEDA",
+     "visitante": "CV ROCHELAMBERT",
+     "resultado": "",
+     "lugar": "CD SAN JERONIMO PABELLON VB-1-C/ MEDINA GALNARES, 4",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 6,
+     "fecha": "2026-12-19",
+     "hora": "13:30",
+     "local": "COLEGIO SAGRADO CORAZON Y",
+     "visitante": "LFS LA ALAMEDA",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-7-AVD CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 7,
+     "fecha": "2027-01-09",
+     "hora": "10:30",
+     "local": "LFS LA ALAMEDA",
+     "visitante": "CD SALESIANOS TRINIDAD ROJO",
+     "resultado": "",
+     "lugar": "CD SAN JERONIMO PABELLON VB-1-C/ MEDINA GALNARES, 4",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 8,
+     "fecha": "2027-01-16",
+     "hora": "10:00",
+     "local": "C.D. SANTA AURELIA FISIONEXT",
+     "visitante": "LFS LA ALAMEDA",
+     "resultado": "",
+     "lugar": "CCD. SANTA AURELIA-C/ SATSUMA S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 9,
+     "fecha": "2027-01-23",
+     "hora": "10:30",
+     "local": "LFS LA ALAMEDA",
+     "visitante": "CD RECRESPORT C",
+     "resultado": "",
+     "lugar": "CD SAN JERONIMO PABELLON VB-1-C/ MEDINA GALNARES, 4",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 10,
+     "fecha": "2027-02-06",
+     "hora": "09:30",
+     "local": "C.D. SANEL AZUL",
+     "visitante": "LFS LA ALAMEDA",
+     "resultado": "",
+     "lugar": "COL.SALESIANAS MªAUXILIADORA DE NER-C/ SANTA MARIA MAZARELLO, 1",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 11,
+     "fecha": "2027-02-13",
+     "hora": "10:30",
+     "local": "LFS LA ALAMEDA",
+     "visitante": "CV ALJAVOLEY MVC AZUL",
+     "resultado": "",
+     "lugar": "CD SAN JERONIMO PABELLON VB-1-C/ MEDINA GALNARES, 4",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 12,
+     "fecha": "2027-02-19",
+     "hora": "17:30",
+     "local": "CV ROCHELAMBERT",
+     "visitante": "LFS LA ALAMEDA",
+     "resultado": "",
+     "lugar": "CD. ROCHELAMBERT PABELLON VB/BC-AVENIDA DOÑA FRANCISQUITA S/N",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 13,
+     "fecha": "2027-03-06",
+     "hora": "10:30",
+     "local": "LFS LA ALAMEDA",
+     "visitante": "COLEGIO SAGRADO CORAZON Y",
+     "resultado": "",
+     "lugar": "CD SAN JERONIMO PABELLON VB-1-C/ MEDINA GALNARES, 4",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 14,
+     "fecha": "2027-03-13",
+     "hora": "09:30",
+     "local": "CD SALESIANOS TRINIDAD ROJO",
+     "visitante": "LFS LA ALAMEDA",
+     "resultado": "",
+     "lugar": "COLEGIO SALESIANOS SANTISIMA TRINIDAD VB-C/ MARIA AUXILIADORA, Nº 18",
+     "obs": "SABADO"
+    }
+   ],
+   "proximos": [
+    {
+     "jornada": 4,
+     "fecha": "2026-11-28",
+     "hora": "10:30",
+     "local": "CV ALJAVOLEY MVC AZUL",
+     "visitante": "LFS LA ALAMEDA",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-7-AVD CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 5,
+     "fecha": "2026-12-12",
+     "hora": "10:30",
+     "local": "LFS LA ALAMEDA",
+     "visitante": "CV ROCHELAMBERT",
+     "resultado": "",
+     "lugar": "CD SAN JERONIMO PABELLON VB-1-C/ MEDINA GALNARES, 4",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 6,
+     "fecha": "2026-12-19",
+     "hora": "13:30",
+     "local": "COLEGIO SAGRADO CORAZON Y",
+     "visitante": "LFS LA ALAMEDA",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-7-AVD CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    }
+   ],
+   "ultimos": [
+    {
+     "jornada": 3,
+     "fecha": "2026-11-21",
+     "hora": "10:30",
+     "local": "LFS LA ALAMEDA",
+     "visitante": "C.D. SANEL AZUL",
+     "resultado": "0-2",
+     "lugar": "CD SAN JERONIMO PABELLON VB-1-C/ MEDINA GALNARES, 4",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 2,
+     "fecha": "2026-11-14",
+     "hora": "10:00",
+     "local": "CD RECRESPORT C",
+     "visitante": "LFS LA ALAMEDA",
+     "resultado": "2-1",
+     "lugar": "COLEGIO SAFA FRESAS PISTA 2 BC/VB-CALLE FRESAS",
+     "obs": "SABADO"
+    }
+   ],
+   "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/"
+  },
+  {
+   "fuente": "imd",
+   "id": "9FE43B64-283A-4D6F-9E91-1FAC4B494DB7",
+   "nombre": "LFS LA GIRALDA",
+   "categoria": "JUVENIL",
+   "competicion": "JUVENIL FEMENINO · Grupo M-04",
+   "distrito": "MACARENA - NORTE",
+   "slug": "imd_juvenil_femenino_lfs_la_giralda",
+   "clasificacion": {
+    "cabecera": [
+     "Pos.",
+     "Equipo",
+     "PJ",
+     "PG",
+     "PE",
+     "PP",
+     "PNP",
+     "JF",
+     "JC",
+     "TF",
+     "TC",
+     "Puntos"
+    ],
+    "filas": [
+     [
+      "1",
+      "JVSEVILLA-SAMU",
+      "4",
+      "3",
+      "1",
+      "0",
+      "0",
+      "9",
+      "0",
+      "189",
+      "95",
+      "6"
+     ],
+     [
+      "2",
+      "CD RECRESPORT B",
+      "4",
+      "3",
+      "1",
+      "0",
+      "0",
+      "9",
+      "2",
+      "205",
+      "150",
+      "6"
+     ],
+     [
+      "3",
+      "SITTING VOLLEY SEVILLA",
+      "4",
+      "2",
+      "1",
+      "1",
+      "0",
+      "6",
+      "5",
+      "196",
+      "185",
+      "5"
+     ],
+     [
+      "4",
+      "GOLDEN TEAM",
+      "4",
+      "2",
+      "2",
+      "0",
+      "0",
+      "6",
+      "0",
+      "126",
+      "43",
+      "4"
+     ],
+     [
+      "5",
+      "CV ALJAVOLEY MVC ROSA",
+      "4",
+      "1",
+      "1",
+      "2",
+      "0",
+      "5",
+      "7",
+      "206",
+      "229",
+      "4"
+     ],
+     [
+      "6",
+      "CD ARBOLEDA NEGRO",
+      "4",
+      "1",
+      "1",
+      "2",
+      "0",
+      "6",
+      "6",
+      "215",
+      "200",
+      "4"
+     ],
+     [
+      "7",
+      "ALL SPORTS ADALUCIA",
+      "4",
+      "0",
+      "0",
+      "4",
+      "0",
+      "0",
+      "12",
+      "110",
+      "252",
+      "4"
+     ],
+     [
+      "8",
+      "LFS LA GIRALDA",
+      "4",
+      "0",
+      "1",
+      "3",
+      "0",
+      "0",
+      "9",
+      "96",
+      "189",
+      "3"
+     ]
+    ]
+   },
+   "partidos": [
+    {
+     "jornada": 1,
+     "fecha": "2026-11-07",
+     "hora": "13:00",
+     "local": "LFS LA GIRALDA",
+     "visitante": "GOLDEN TEAM",
+     "resultado": "0-3",
+     "lugar": "CD. PINO MONTANO VB-6-AVD CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 2,
+     "fecha": "2026-11-14",
+     "hora": "13:15",
+     "local": "CD RECRESPORT B",
+     "visitante": "LFS LA GIRALDA",
+     "resultado": "3-0",
+     "lugar": "COLEGIO SAFA FRESAS PISTA 2 BC/VB-CALLE FRESAS",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 3,
+     "fecha": "2026-11-22",
+     "hora": "12:00",
+     "local": "CD ARBOLEDA NEGRO",
+     "visitante": "LFS LA GIRALDA",
+     "resultado": "3-0",
+     "lugar": "COLEGIO ARBOLEDA VB - P2-AVENIDA REINA VICTORIA, 2",
+     "obs": "CC 2"
+    },
+    {
+     "jornada": 4,
+     "fecha": "2026-11-28",
+     "hora": "13:00",
+     "local": "LFS LA GIRALDA",
+     "visitante": "ALL SPORTS ADALUCIA",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-6-AVD CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 5,
+     "fecha": "2026-12-11",
+     "hora": "18:00",
+     "local": "SITTING VOLLEY SEVILLA",
+     "visitante": "LFS LA GIRALDA",
+     "resultado": "",
+     "lugar": "IES JULIO VERNE PAB-(ENTRADA POR CALLE ESTRELLA CANOPUS)",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 6,
+     "fecha": "2026-12-19",
+     "hora": "13:00",
+     "local": "LFS LA GIRALDA",
+     "visitante": "CV ALJAVOLEY MVC ROSA",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-6-AVD CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 7,
+     "fecha": "2027-01-09",
+     "hora": "17:00",
+     "local": "JVSEVILLA-SAMU",
+     "visitante": "LFS LA GIRALDA",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-6-AVD CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 8,
+     "fecha": "2027-01-16",
+     "hora": "14:15",
+     "local": "GOLDEN TEAM",
+     "visitante": "LFS LA GIRALDA",
+     "resultado": "",
+     "lugar": "CD. SAN PABLO - PISTA SÓTANO FS/VB-C/ DOCTOR LAFFONT SOTO S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 9,
+     "fecha": "2027-01-23",
+     "hora": "13:00",
+     "local": "LFS LA GIRALDA",
+     "visitante": "CD RECRESPORT B",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-6-AVD CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 10,
+     "fecha": "2027-02-06",
+     "hora": "13:00",
+     "local": "LFS LA GIRALDA",
+     "visitante": "CD ARBOLEDA NEGRO",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-6-AVD CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 11,
+     "fecha": "2027-02-13",
+     "hora": "13:00",
+     "local": "ALL SPORTS ADALUCIA",
+     "visitante": "LFS LA GIRALDA",
+     "resultado": "",
+     "lugar": "CD. IFNI PABELLON VB-1-C/ IFNI, S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 12,
+     "fecha": "2027-02-20",
+     "hora": "13:00",
+     "local": "LFS LA GIRALDA",
+     "visitante": "SITTING VOLLEY SEVILLA",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-6-AVD CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 13,
+     "fecha": "2027-03-06",
+     "hora": "13:00",
+     "local": "CV ALJAVOLEY MVC ROSA",
+     "visitante": "LFS LA GIRALDA",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-6-AVD CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 14,
+     "fecha": "2027-03-13",
+     "hora": "13:00",
+     "local": "LFS LA GIRALDA",
+     "visitante": "JVSEVILLA-SAMU",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-6-AVD CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    }
+   ],
+   "proximos": [
+    {
+     "jornada": 4,
+     "fecha": "2026-11-28",
+     "hora": "13:00",
+     "local": "LFS LA GIRALDA",
+     "visitante": "ALL SPORTS ADALUCIA",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-6-AVD CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 5,
+     "fecha": "2026-12-11",
+     "hora": "18:00",
+     "local": "SITTING VOLLEY SEVILLA",
+     "visitante": "LFS LA GIRALDA",
+     "resultado": "",
+     "lugar": "IES JULIO VERNE PAB-(ENTRADA POR CALLE ESTRELLA CANOPUS)",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 6,
+     "fecha": "2026-12-19",
+     "hora": "13:00",
+     "local": "LFS LA GIRALDA",
+     "visitante": "CV ALJAVOLEY MVC ROSA",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-6-AVD CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    }
+   ],
+   "ultimos": [
+    {
+     "jornada": 3,
+     "fecha": "2026-11-22",
+     "hora": "12:00",
+     "local": "CD ARBOLEDA NEGRO",
+     "visitante": "LFS LA GIRALDA",
+     "resultado": "3-0",
+     "lugar": "COLEGIO ARBOLEDA VB - P2-AVENIDA REINA VICTORIA, 2",
+     "obs": "CC 2"
+    },
+    {
+     "jornada": 2,
+     "fecha": "2026-11-14",
+     "hora": "13:15",
+     "local": "CD RECRESPORT B",
+     "visitante": "LFS LA GIRALDA",
+     "resultado": "3-0",
+     "lugar": "COLEGIO SAFA FRESAS PISTA 2 BC/VB-CALLE FRESAS",
+     "obs": "SABADO"
+    }
+   ],
+   "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/"
+  },
+  {
+   "fuente": "imd",
+   "id": "0905C3AB-E264-4342-9152-E28366AB19AD",
+   "nombre": "LFS PLAZA ESPAÑA",
+   "categoria": "ALEVIN",
+   "competicion": "ALEVIN FEMENINO · Grupo M-01",
+   "distrito": "MACARENA - NORTE",
+   "slug": "imd_alevin_femenino_lfs_plaza_espana",
+   "clasificacion": {
+    "cabecera": [
+     "Pos.",
+     "Equipo",
+     "PJ",
+     "PG",
+     "PE",
+     "PP",
+     "PNP",
+     "JF",
+     "JC",
+     "TF",
+     "TC",
+     "Puntos"
+    ],
+    "filas": [
+     [
+      "1",
+      "CD ADRIANO",
+      "4",
+      "4",
+      "0",
+      "0",
+      "0",
+      "12",
+      "0",
+      "300",
+      "148",
+      "8"
+     ],
+     [
+      "2",
+      "COLEGIO SANTA ANA B",
+      "4",
+      "3",
+      "0",
+      "1",
+      "0",
+      "8",
+      "4",
+      "267",
+      "215",
+      "7"
+     ],
+     [
+      "3",
+      "A.D.C. EPOPEYA",
+      "4",
+      "3",
+      "0",
+      "1",
+      "0",
+      "7",
+      "5",
+      "248",
+      "243",
+      "7"
+     ],
+     [
+      "4",
+      "LFS PLAZA ESPAÑA",
+      "4",
+      "2",
+      "1",
+      "1",
+      "0",
+      "5",
+      "4",
+      "179",
+      "180",
+      "5"
+     ],
+     [
+      "5",
+      "C.D. SANTA AURELIA FISIONEXT",
+      "4",
+      "1",
+      "0",
+      "3",
+      "0",
+      "4",
+      "8",
+      "210",
+      "259",
+      "5"
+     ],
+     [
+      "6",
+      "JVSEVILLA-BEATERIO",
+      "4",
+      "1",
+      "0",
+      "3",
+      "0",
+      "2",
+      "10",
+      "201",
+      "287",
+      "5"
+     ],
+     [
+      "7",
+      "CD SALESIANOS TRINIDAD AMARILLO",
+      "4",
+      "1",
+      "1",
+      "2",
+      "0",
+      "4",
+      "5",
+      "161",
+      "185",
+      "4"
+     ],
+     [
+      "8",
+      "ADC DELFINES",
+      "4",
+      "0",
+      "0",
+      "4",
+      "0",
+      "3",
+      "9",
+      "225",
+      "274",
+      "4"
+     ]
+    ]
+   },
+   "partidos": [
+    {
+     "jornada": 1,
+     "fecha": "2026-11-06",
+     "hora": "17:45",
+     "local": "A.D.C. EPOPEYA",
+     "visitante": "LFS PLAZA ESPAÑA",
+     "resultado": "2-1",
+     "lugar": "CLUB SOCIAL EPOPEYA-C/ PENELOPE Nº1",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 2,
+     "fecha": "2026-11-13",
+     "hora": "19:00",
+     "local": "LFS PLAZA ESPAÑA",
+     "visitante": "C.D. SANTA AURELIA FISIONEXT",
+     "resultado": "2-1",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 3,
+     "fecha": "2026-11-20",
+     "hora": "19:00",
+     "local": "LFS PLAZA ESPAÑA",
+     "visitante": "ADC DELFINES",
+     "resultado": "2-1",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 4,
+     "fecha": "2026-11-28",
+     "hora": "10:30",
+     "local": "CD SALESIANOS TRINIDAD AMARILLO",
+     "visitante": "LFS PLAZA ESPAÑA",
+     "resultado": "",
+     "lugar": "COLEGIO SALESIANOS SANTISIMA TRINIDAD VB-C/ MARIA AUXILIADORA, Nº 18",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 5,
+     "fecha": "2026-12-15",
+     "hora": "16:00",
+     "local": "LFS PLAZA ESPAÑA",
+     "visitante": "COLEGIO SANTA ANA B",
+     "resultado": "",
+     "lugar": "COLEGIO SANTA ANA-PEDRO PEREZ FERNANDEZ. 19-21",
+     "obs": "CC 2"
+    },
+    {
+     "jornada": 6,
+     "fecha": "2026-12-18",
+     "hora": "18:00",
+     "local": "CD ADRIANO",
+     "visitante": "LFS PLAZA ESPAÑA",
+     "resultado": "",
+     "lugar": "CEIP FRANCISCA ROMERO MV PAB.-calle El Real de la Jara número 48, 41008 Sevilla",
+     "obs": "CC 1"
+    },
+    {
+     "jornada": 7,
+     "fecha": "2027-01-08",
+     "hora": "19:00",
+     "local": "LFS PLAZA ESPAÑA",
+     "visitante": "JVSEVILLA-BEATERIO",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 8,
+     "fecha": "2027-01-15",
+     "hora": "19:00",
+     "local": "LFS PLAZA ESPAÑA",
+     "visitante": "A.D.C. EPOPEYA",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 9,
+     "fecha": "2027-01-22",
+     "hora": "18:30",
+     "local": "C.D. SANTA AURELIA FISIONEXT",
+     "visitante": "LFS PLAZA ESPAÑA",
+     "resultado": "",
+     "lugar": "CCD. SANTA AURELIA-C/ SATSUMA S/N",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 10,
+     "fecha": "2027-02-05",
+     "hora": "16:30",
+     "local": "ADC DELFINES",
+     "visitante": "LFS PLAZA ESPAÑA",
+     "resultado": "",
+     "lugar": "Pista deportiva ADC Delfines-Avd. Del Deporte, n° 4.",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 11,
+     "fecha": "2027-02-12",
+     "hora": "19:00",
+     "local": "LFS PLAZA ESPAÑA",
+     "visitante": "CD SALESIANOS TRINIDAD AMARILLO",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 12,
+     "fecha": "2027-02-20",
+     "hora": "09:30",
+     "local": "COLEGIO SANTA ANA B",
+     "visitante": "LFS PLAZA ESPAÑA",
+     "resultado": "",
+     "lugar": "COLEGIO SANTA ANA-PEDRO PEREZ FERNANDEZ. 19-21",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 13,
+     "fecha": "2027-03-05",
+     "hora": "19:00",
+     "local": "LFS PLAZA ESPAÑA",
+     "visitante": "CD ADRIANO",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 14,
+     "fecha": "2027-03-12",
+     "hora": "17:00",
+     "local": "JVSEVILLA-BEATERIO",
+     "visitante": "LFS PLAZA ESPAÑA",
+     "resultado": "",
+     "lugar": "COLEGIO BEATERIO SANTISIMA TRINIDAD-C/ SANTA LUCIA Nº 2",
+     "obs": "VIERNES"
+    }
+   ],
+   "proximos": [
+    {
+     "jornada": 4,
+     "fecha": "2026-11-28",
+     "hora": "10:30",
+     "local": "CD SALESIANOS TRINIDAD AMARILLO",
+     "visitante": "LFS PLAZA ESPAÑA",
+     "resultado": "",
+     "lugar": "COLEGIO SALESIANOS SANTISIMA TRINIDAD VB-C/ MARIA AUXILIADORA, Nº 18",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 5,
+     "fecha": "2026-12-15",
+     "hora": "16:00",
+     "local": "LFS PLAZA ESPAÑA",
+     "visitante": "COLEGIO SANTA ANA B",
+     "resultado": "",
+     "lugar": "COLEGIO SANTA ANA-PEDRO PEREZ FERNANDEZ. 19-21",
+     "obs": "CC 2"
+    },
+    {
+     "jornada": 6,
+     "fecha": "2026-12-18",
+     "hora": "18:00",
+     "local": "CD ADRIANO",
+     "visitante": "LFS PLAZA ESPAÑA",
+     "resultado": "",
+     "lugar": "CEIP FRANCISCA ROMERO MV PAB.-calle El Real de la Jara número 48, 41008 Sevilla",
+     "obs": "CC 1"
+    }
+   ],
+   "ultimos": [
+    {
+     "jornada": 3,
+     "fecha": "2026-11-20",
+     "hora": "19:00",
+     "local": "LFS PLAZA ESPAÑA",
+     "visitante": "ADC DELFINES",
+     "resultado": "2-1",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 2,
+     "fecha": "2026-11-13",
+     "hora": "19:00",
+     "local": "LFS PLAZA ESPAÑA",
+     "visitante": "C.D. SANTA AURELIA FISIONEXT",
+     "resultado": "2-1",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    }
+   ],
+   "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/"
+  },
+  {
+   "fuente": "imd",
+   "id": "7FFDFF0B-0F62-4AB8-8B19-44C464592F37",
+   "nombre": "LFS PUENTE DE TRIANA",
+   "categoria": "CADETE",
+   "competicion": "CADETE FEMENINO · Grupo M-04",
+   "distrito": "MACARENA - NORTE",
+   "slug": "imd_cadete_femenino_lfs_puente_de_triana",
+   "clasificacion": {
+    "cabecera": [
+     "Pos.",
+     "Equipo",
+     "PJ",
+     "PG",
+     "PE",
+     "PP",
+     "PNP",
+     "JF",
+     "JC",
+     "TF",
+     "TC",
+     "Puntos"
+    ],
+    "filas": [
+     [
+      "1",
+      "LFS PUENTE DE TRIANA",
+      "4",
+      "4",
+      "0",
+      "0",
+      "0",
+      "11",
+      "1",
+      "297",
+      "125",
+      "8"
+     ],
+     [
+      "2",
+      "CV ROCHELAMBERT AZUL",
+      "4",
+      "3",
+      "1",
+      "0",
+      "0",
+      "9",
+      "0",
+      "225",
+      "71",
+      "6"
+     ],
+     [
+      "3",
+      "CV ALJAVOLEY MVC AZUL",
+      "4",
+      "2",
+      "1",
+      "1",
+      "0",
+      "6",
+      "3",
+      "198",
+      "167",
+      "5"
+     ],
+     [
+      "4",
+      "CD ADRIANO D",
+      "4",
+      "1",
+      "0",
+      "3",
+      "0",
+      "3",
+      "9",
+      "176",
+      "275",
+      "5"
+     ],
+     [
+      "5",
+      "CD ARBOLEDA NEGRO",
+      "4",
+      "2",
+      "2",
+      "0",
+      "0",
+      "4",
+      "2",
+      "142",
+      "118",
+      "4"
+     ],
+     [
+      "6",
+      "PALESTRA B C.V.",
+      "4",
+      "1",
+      "1",
+      "2",
+      "0",
+      "4",
+      "5",
+      "169",
+      "183",
+      "4"
+     ],
+     [
+      "7",
+      "ADC DELFINES",
+      "4",
+      "0",
+      "0",
+      "4",
+      "0",
+      "1",
+      "11",
+      "132",
+      "295",
+      "4"
+     ],
+     [
+      "8",
+      "CD SALESIANOS TRINIDAD ROJO",
+      "4",
+      "0",
+      "1",
+      "3",
+      "0",
+      "1",
+      "8",
+      "108",
+      "213",
+      "3"
+     ]
+    ]
+   },
+   "partidos": [
+    {
+     "jornada": 1,
+     "fecha": "2026-11-06",
+     "hora": "20:30",
+     "local": "LFS PUENTE DE TRIANA",
+     "visitante": "CD SALESIANOS TRINIDAD ROJO",
+     "resultado": "3-0",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "CC 1 VIERNES"
+    },
+    {
+     "jornada": 2,
+     "fecha": "2026-11-14",
+     "hora": "12:00",
+     "local": "CV ALJAVOLEY MVC AZUL",
+     "visitante": "LFS PUENTE DE TRIANA",
+     "resultado": "1-2",
+     "lugar": "CD SAN JERONIMO PABELLON VB-2-C/ MEDINA Y GALNARES, 4",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 3,
+     "fecha": "2026-11-20",
+     "hora": "19:15",
+     "local": "ADC DELFINES",
+     "visitante": "LFS PUENTE DE TRIANA",
+     "resultado": "0-3",
+     "lugar": "Pista deportiva ADC Delfines-Avd. Del Deporte, n° 4.",
+     "obs": "SUSPENDIDO"
+    },
+    {
+     "jornada": 4,
+     "fecha": "2026-11-27",
+     "hora": "20:30",
+     "local": "LFS PUENTE DE TRIANA",
+     "visitante": "CD ADRIANO D",
+     "resultado": "3-0",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "CC 1 VIERNES"
+    },
+    {
+     "jornada": 5,
+     "fecha": "2026-12-11",
+     "hora": "17:30",
+     "local": "PALESTRA B C.V.",
+     "visitante": "LFS PUENTE DE TRIANA",
+     "resultado": "",
+     "lugar": "COMP.EDUCATIVO PINO MONTANO-ALCALDE MANUEL DEL VALLE, S/N",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 6,
+     "fecha": "2026-12-18",
+     "hora": "20:30",
+     "local": "LFS PUENTE DE TRIANA",
+     "visitante": "CD ARBOLEDA NEGRO",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "CC 1 VIERNES"
+    },
+    {
+     "jornada": 7,
+     "fecha": "2027-01-08",
+     "hora": "19:00",
+     "local": "CV ROCHELAMBERT AZUL",
+     "visitante": "LFS PUENTE DE TRIANA",
+     "resultado": "",
+     "lugar": "CD. ROCHELAMBERT PABELLON VB/BC-AVENIDA DOÑA FRANCISQUITA S/N",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 8,
+     "fecha": "2027-01-16",
+     "hora": "11:00",
+     "local": "CD SALESIANOS TRINIDAD ROJO",
+     "visitante": "LFS PUENTE DE TRIANA",
+     "resultado": "",
+     "lugar": "COLEGIO SALESIANOS SANTISIMA TRINIDAD VB-C/ MARIA AUXILIADORA, Nº 18",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 9,
+     "fecha": "2027-01-22",
+     "hora": "20:30",
+     "local": "LFS PUENTE DE TRIANA",
+     "visitante": "CV ALJAVOLEY MVC AZUL",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "CC 1 VIERNES"
+    },
+    {
+     "jornada": 10,
+     "fecha": "2027-02-05",
+     "hora": "19:00",
+     "local": "LFS PUENTE DE TRIANA",
+     "visitante": "ADC DELFINES",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 3-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 11,
+     "fecha": "2027-02-12",
+     "hora": "19:30",
+     "local": "CD ADRIANO D",
+     "visitante": "LFS PUENTE DE TRIANA",
+     "resultado": "",
+     "lugar": "CEIP FRANCISCA ROMERO VB-1 EXT.-calle El Real de la Jara número 48, 41008 Sevilla",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 12,
+     "fecha": "2027-02-19",
+     "hora": "19:00",
+     "local": "LFS PUENTE DE TRIANA",
+     "visitante": "PALESTRA B C.V.",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 3-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 13,
+     "fecha": "2027-03-06",
+     "hora": "10:00",
+     "local": "CD ARBOLEDA NEGRO",
+     "visitante": "LFS PUENTE DE TRIANA",
+     "resultado": "",
+     "lugar": "COLEGIO ARBOLEDA VB - P2-AVENIDA REINA VICTORIA, 2",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 14,
+     "fecha": "2027-03-12",
+     "hora": "20:00",
+     "local": "LFS PUENTE DE TRIANA",
+     "visitante": "CV ROCHELAMBERT AZUL",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    }
+   ],
+   "proximos": [
+    {
+     "jornada": 5,
+     "fecha": "2026-12-11",
+     "hora": "17:30",
+     "local": "PALESTRA B C.V.",
+     "visitante": "LFS PUENTE DE TRIANA",
+     "resultado": "",
+     "lugar": "COMP.EDUCATIVO PINO MONTANO-ALCALDE MANUEL DEL VALLE, S/N",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 6,
+     "fecha": "2026-12-18",
+     "hora": "20:30",
+     "local": "LFS PUENTE DE TRIANA",
+     "visitante": "CD ARBOLEDA NEGRO",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "CC 1 VIERNES"
+    },
+    {
+     "jornada": 7,
+     "fecha": "2027-01-08",
+     "hora": "19:00",
+     "local": "CV ROCHELAMBERT AZUL",
+     "visitante": "LFS PUENTE DE TRIANA",
+     "resultado": "",
+     "lugar": "CD. ROCHELAMBERT PABELLON VB/BC-AVENIDA DOÑA FRANCISQUITA S/N",
+     "obs": "VIERNES"
+    }
+   ],
+   "ultimos": [
+    {
+     "jornada": 4,
+     "fecha": "2026-11-27",
+     "hora": "20:30",
+     "local": "LFS PUENTE DE TRIANA",
+     "visitante": "CD ADRIANO D",
+     "resultado": "3-0",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "CC 1 VIERNES"
+    },
+    {
+     "jornada": 3,
+     "fecha": "2026-11-20",
+     "hora": "19:15",
+     "local": "ADC DELFINES",
+     "visitante": "LFS PUENTE DE TRIANA",
+     "resultado": "0-3",
+     "lugar": "Pista deportiva ADC Delfines-Avd. Del Deporte, n° 4.",
+     "obs": "SUSPENDIDO"
+    }
+   ],
+   "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/"
+  },
+  {
+   "fuente": "imd",
+   "id": "3436D1F4-05A1-4F56-A2B4-12B58A2DBE3A",
+   "nombre": "LFS PUENTE DE TRIANA",
+   "categoria": "INFANTIL",
+   "competicion": "INFANTIL FEMENINO · Grupo M-04",
+   "distrito": "MACARENA - NORTE",
+   "slug": "imd_infantil_femenino_lfs_puente_de_triana",
+   "clasificacion": {
+    "cabecera": [
+     "Pos.",
+     "Equipo",
+     "PJ",
+     "PG",
+     "PE",
+     "PP",
+     "PNP",
+     "JF",
+     "JC",
+     "TF",
+     "TC",
+     "Puntos"
+    ],
+    "filas": [
+     [
+      "1",
+      "LFS PUENTE DE TRIANA",
+      "3",
+      "3",
+      "0",
+      "0",
+      "0",
+      "8",
+      "1",
+      "219",
+      "133",
+      "6"
+     ],
+     [
+      "2",
+      "CD ARBOLEDA BLANCO",
+      "4",
+      "2",
+      "1",
+      "1",
+      "0",
+      "7",
+      "2",
+      "207",
+      "127",
+      "5"
+     ],
+     [
+      "3",
+      "V CENTENARIO",
+      "4",
+      "1",
+      "0",
+      "3",
+      "0",
+      "3",
+      "9",
+      "192",
+      "276",
+      "5"
+     ],
+     [
+      "4",
+      "CD SALESIANOS TRINIDAD ROSA",
+      "4",
+      "1",
+      "1",
+      "2",
+      "0",
+      "4",
+      "5",
+      "178",
+      "207",
+      "4"
+     ],
+     [
+      "5",
+      "C.D. SANEL BLANCO",
+      "4",
+      "1",
+      "1",
+      "2",
+      "0",
+      "3",
+      "6",
+      "189",
+      "194",
+      "4"
+     ],
+     [
+      "6",
+      "PSV NERVIÓN",
+      "4",
+      "2",
+      "2",
+      "0",
+      "0",
+      "4",
+      "2",
+      "138",
+      "103",
+      "4"
+     ],
+     [
+      "7",
+      "CV ALJAVOLEY MVC VERDE",
+      "4",
+      "1",
+      "2",
+      "1",
+      "0",
+      "4",
+      "2",
+      "121",
+      "123",
+      "3"
+     ],
+     [
+      "8",
+      "PORTACELI",
+      "3",
+      "0",
+      "1",
+      "2",
+      "0",
+      "0",
+      "6",
+      "69",
+      "150",
+      "2"
+     ]
+    ]
+   },
+   "partidos": [
+    {
+     "jornada": 1,
+     "fecha": "2026-11-06",
+     "hora": "17:30",
+     "local": "LFS PUENTE DE TRIANA",
+     "visitante": "PORTACELI",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES · Suspendido"
+    },
+    {
+     "jornada": 2,
+     "fecha": "2026-11-14",
+     "hora": "12:30",
+     "local": "C.D. SANEL BLANCO",
+     "visitante": "LFS PUENTE DE TRIANA",
+     "resultado": "0-3",
+     "lugar": "COL.SALESIANAS MªAUXILIADORA DE NER-C/ SANTA MARIA MAZARELLO, 1",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 3,
+     "fecha": "2026-11-19",
+     "hora": "17:00",
+     "local": "CD SALESIANOS TRINIDAD ROSA",
+     "visitante": "LFS PUENTE DE TRIANA",
+     "resultado": "1-2",
+     "lugar": "COLEGIO SALESIANOS SANTISIMA TRINIDAD VB-C/ MARIA AUXILIADORA, Nº 18",
+     "obs": "CC 3"
+    },
+    {
+     "jornada": 4,
+     "fecha": "2026-11-27",
+     "hora": "17:30",
+     "local": "LFS PUENTE DE TRIANA",
+     "visitante": "V CENTENARIO",
+     "resultado": "3-0",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 5,
+     "fecha": "2026-12-11",
+     "hora": "16:30",
+     "local": "PSV NERVIÓN",
+     "visitante": "LFS PUENTE DE TRIANA",
+     "resultado": "",
+     "lugar": "IES. BEATRIZ DE SUABIA-C/ BEATRIZ DE SUABIA, Nº 115",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 6,
+     "fecha": "2026-12-18",
+     "hora": "17:30",
+     "local": "LFS PUENTE DE TRIANA",
+     "visitante": "CD ARBOLEDA BLANCO",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 7,
+     "fecha": "2027-01-09",
+     "hora": "12:00",
+     "local": "CV ALJAVOLEY MVC VERDE",
+     "visitante": "LFS PUENTE DE TRIANA",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-7-AVD CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 8,
+     "fecha": "2027-01-16",
+     "hora": "10:00",
+     "local": "PORTACELI",
+     "visitante": "LFS PUENTE DE TRIANA",
+     "resultado": "",
+     "lugar": "COLEGIO PORTACELI PABELLÓN-AV/ EDUARDO DATO, 20",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 9,
+     "fecha": "2027-01-22",
+     "hora": "17:30",
+     "local": "LFS PUENTE DE TRIANA",
+     "visitante": "C.D. SANEL BLANCO",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 10,
+     "fecha": "2027-02-05",
+     "hora": "17:30",
+     "local": "LFS PUENTE DE TRIANA",
+     "visitante": "CD SALESIANOS TRINIDAD ROSA",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 11,
+     "fecha": "2027-02-12",
+     "hora": "16:30",
+     "local": "V CENTENARIO",
+     "visitante": "LFS PUENTE DE TRIANA",
+     "resultado": "",
+     "lugar": "IES QUINTO CENTENARIO-C/ DOCTOR RIOS SARMIENTO, 158 (41020)",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 12,
+     "fecha": "2027-02-19",
+     "hora": "17:30",
+     "local": "LFS PUENTE DE TRIANA",
+     "visitante": "PSV NERVIÓN",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 13,
+     "fecha": "2027-03-06",
+     "hora": "12:30",
+     "local": "CD ARBOLEDA BLANCO",
+     "visitante": "LFS PUENTE DE TRIANA",
+     "resultado": "",
+     "lugar": "COLEGIO ARBOLEDA FS - PISTA 1-AVENIDA REINA VICTORIA, 2",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 14,
+     "fecha": "2027-03-12",
+     "hora": "17:30",
+     "local": "LFS PUENTE DE TRIANA",
+     "visitante": "CV ALJAVOLEY MVC VERDE",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    }
+   ],
+   "proximos": [
+    {
+     "jornada": 5,
+     "fecha": "2026-12-11",
+     "hora": "16:30",
+     "local": "PSV NERVIÓN",
+     "visitante": "LFS PUENTE DE TRIANA",
+     "resultado": "",
+     "lugar": "IES. BEATRIZ DE SUABIA-C/ BEATRIZ DE SUABIA, Nº 115",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 6,
+     "fecha": "2026-12-18",
+     "hora": "17:30",
+     "local": "LFS PUENTE DE TRIANA",
+     "visitante": "CD ARBOLEDA BLANCO",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 7,
+     "fecha": "2027-01-09",
+     "hora": "12:00",
+     "local": "CV ALJAVOLEY MVC VERDE",
+     "visitante": "LFS PUENTE DE TRIANA",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-7-AVD CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    }
+   ],
+   "ultimos": [
+    {
+     "jornada": 4,
+     "fecha": "2026-11-27",
+     "hora": "17:30",
+     "local": "LFS PUENTE DE TRIANA",
+     "visitante": "V CENTENARIO",
+     "resultado": "3-0",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 3,
+     "fecha": "2026-11-19",
+     "hora": "17:00",
+     "local": "CD SALESIANOS TRINIDAD ROSA",
+     "visitante": "LFS PUENTE DE TRIANA",
+     "resultado": "1-2",
+     "lugar": "COLEGIO SALESIANOS SANTISIMA TRINIDAD VB-C/ MARIA AUXILIADORA, Nº 18",
+     "obs": "CC 3"
+    }
+   ],
+   "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/"
+  },
+  {
+   "fuente": "imd",
+   "id": "E43813B9-1373-4BF4-BFC3-2750AC7141F6",
+   "nombre": "LFS REAL ALCÁZAR",
+   "categoria": "CADETE",
+   "competicion": "CADETE FEMENINO · Grupo M-05",
+   "distrito": "MACARENA - NORTE",
+   "slug": "imd_cadete_femenino_lfs_real_alcazar",
+   "clasificacion": {
+    "cabecera": [
+     "Pos.",
+     "Equipo",
+     "PJ",
+     "PG",
+     "PE",
+     "PP",
+     "PNP",
+     "JF",
+     "JC",
+     "TF",
+     "TC",
+     "Puntos"
+    ],
+    "filas": [
+     [
+      "1",
+      "VOLEIBOL MIGUEL SERVET",
+      "4",
+      "3",
+      "1",
+      "0",
+      "0",
+      "8",
+      "1",
+      "217",
+      "116",
+      "6"
+     ],
+     [
+      "2",
+      "CD SALESIANOS TRINIDAD VERDE",
+      "4",
+      "3",
+      "1",
+      "0",
+      "0",
+      "9",
+      "0",
+      "225",
+      "95",
+      "6"
+     ],
+     [
+      "3",
+      "JVSEVILLA-BEATERIO 1",
+      "4",
+      "2",
+      "0",
+      "2",
+      "0",
+      "6",
+      "6",
+      "228",
+      "242",
+      "6"
+     ],
+     [
+      "4",
+      "ALJAVOLEY CVP ROJO",
+      "4",
+      "3",
+      "1",
+      "0",
+      "0",
+      "8",
+      "1",
+      "224",
+      "125",
+      "6"
+     ],
+     [
+      "5",
+      "LFS REAL ALCÁZAR",
+      "4",
+      "1",
+      "0",
+      "3",
+      "0",
+      "3",
+      "9",
+      "165",
+      "267",
+      "5"
+     ],
+     [
+      "6",
+      "CV ROCHELAMBERT BLANCO",
+      "4",
+      "1",
+      "0",
+      "3",
+      "0",
+      "2",
+      "10",
+      "158",
+      "279",
+      "5"
+     ],
+     [
+      "7",
+      "C.D. SANTA AURELIA FISIONEXT",
+      "4",
+      "1",
+      "1",
+      "2",
+      "0",
+      "5",
+      "4",
+      "203",
+      "166",
+      "4"
+     ],
+     [
+      "8",
+      "ALL SPORTS ANDALUCIA",
+      "4",
+      "0",
+      "0",
+      "4",
+      "0",
+      "1",
+      "11",
+      "160",
+      "290",
+      "4"
+     ]
+    ]
+   },
+   "partidos": [
+    {
+     "jornada": 1,
+     "fecha": "2026-11-07",
+     "hora": "12:00",
+     "local": "LFS REAL ALCÁZAR",
+     "visitante": "C.D. SANTA AURELIA FISIONEXT",
+     "resultado": "0-3",
+     "lugar": "CD SAN JERONIMO PABELLON VB-1-C/ MEDINA GALNARES, 4",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 2,
+     "fecha": "2026-11-14",
+     "hora": "10:30",
+     "local": "ALJAVOLEY CVP ROJO",
+     "visitante": "LFS REAL ALCÁZAR",
+     "resultado": "3-0",
+     "lugar": "CD SAN JERONIMO PABELLON VB-2-C/ MEDINA Y GALNARES, 4",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 3,
+     "fecha": "2026-11-24",
+     "hora": "17:00",
+     "local": "LFS REAL ALCÁZAR",
+     "visitante": "CD SALESIANOS TRINIDAD VERDE",
+     "resultado": "0-3",
+     "lugar": "COLEGIO SALESIANOS SANTISIMA TRINIDAD VB-C/ MARIA AUXILIADORA, Nº 18",
+     "obs": "CC 3"
+    },
+    {
+     "jornada": 4,
+     "fecha": "2026-11-27",
+     "hora": "16:30",
+     "local": "CV ROCHELAMBERT BLANCO",
+     "visitante": "LFS REAL ALCÁZAR",
+     "resultado": "0-3",
+     "lugar": "CD AMATE - BASKET/VOLEY EXTERIOR-AVDA DE LA REVOLTOSA S/N",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 5,
+     "fecha": "2026-12-12",
+     "hora": "12:00",
+     "local": "LFS REAL ALCÁZAR",
+     "visitante": "JVSEVILLA-BEATERIO 1",
+     "resultado": "",
+     "lugar": "CD SAN JERONIMO PABELLON VB-1-C/ MEDINA GALNARES, 4",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 6,
+     "fecha": "2026-12-19",
+     "hora": "11:00",
+     "local": "ALL SPORTS ANDALUCIA",
+     "visitante": "LFS REAL ALCÁZAR",
+     "resultado": "",
+     "lugar": "CD. IFNI PABELLON VB-1-C/ IFNI, S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 7,
+     "fecha": "2027-01-09",
+     "hora": "12:00",
+     "local": "LFS REAL ALCÁZAR",
+     "visitante": "VOLEIBOL MIGUEL SERVET",
+     "resultado": "",
+     "lugar": "CD SAN JERONIMO PABELLON VB-1-C/ MEDINA GALNARES, 4",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 8,
+     "fecha": "2027-01-16",
+     "hora": "11:30",
+     "local": "C.D. SANTA AURELIA FISIONEXT",
+     "visitante": "LFS REAL ALCÁZAR",
+     "resultado": "",
+     "lugar": "CCD. SANTA AURELIA-C/ SATSUMA S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 9,
+     "fecha": "2027-01-23",
+     "hora": "12:00",
+     "local": "LFS REAL ALCÁZAR",
+     "visitante": "ALJAVOLEY CVP ROJO",
+     "resultado": "",
+     "lugar": "CD SAN JERONIMO PABELLON VB-1-C/ MEDINA GALNARES, 4",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 10,
+     "fecha": "2027-02-06",
+     "hora": "11:00",
+     "local": "CD SALESIANOS TRINIDAD VERDE",
+     "visitante": "LFS REAL ALCÁZAR",
+     "resultado": "",
+     "lugar": "COLEGIO SALESIANOS SANTISIMA TRINIDAD VB-C/ MARIA AUXILIADORA, Nº 18",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 11,
+     "fecha": "2027-02-13",
+     "hora": "12:00",
+     "local": "LFS REAL ALCÁZAR",
+     "visitante": "CV ROCHELAMBERT BLANCO",
+     "resultado": "",
+     "lugar": "CD SAN JERONIMO PABELLON VB-1-C/ MEDINA GALNARES, 4",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 12,
+     "fecha": "2027-02-20",
+     "hora": "10:00",
+     "local": "JVSEVILLA-BEATERIO 1",
+     "visitante": "LFS REAL ALCÁZAR",
+     "resultado": "",
+     "lugar": "COLEGIO BEATERIO SANTISIMA TRINIDAD-C/ SANTA LUCIA Nº 2",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 13,
+     "fecha": "2027-03-06",
+     "hora": "12:00",
+     "local": "LFS REAL ALCÁZAR",
+     "visitante": "ALL SPORTS ANDALUCIA",
+     "resultado": "",
+     "lugar": "CD SAN JERONIMO PABELLON VB-1-C/ MEDINA GALNARES, 4",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 14,
+     "fecha": "2027-03-14",
+     "hora": "09:30",
+     "local": "VOLEIBOL MIGUEL SERVET",
+     "visitante": "LFS REAL ALCÁZAR",
+     "resultado": "",
+     "lugar": "IES MIGUEL SERVET-C/ CUEVA DE LA PILETA S/N",
+     "obs": "DOMINGO"
+    }
+   ],
+   "proximos": [
+    {
+     "jornada": 5,
+     "fecha": "2026-12-12",
+     "hora": "12:00",
+     "local": "LFS REAL ALCÁZAR",
+     "visitante": "JVSEVILLA-BEATERIO 1",
+     "resultado": "",
+     "lugar": "CD SAN JERONIMO PABELLON VB-1-C/ MEDINA GALNARES, 4",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 6,
+     "fecha": "2026-12-19",
+     "hora": "11:00",
+     "local": "ALL SPORTS ANDALUCIA",
+     "visitante": "LFS REAL ALCÁZAR",
+     "resultado": "",
+     "lugar": "CD. IFNI PABELLON VB-1-C/ IFNI, S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 7,
+     "fecha": "2027-01-09",
+     "hora": "12:00",
+     "local": "LFS REAL ALCÁZAR",
+     "visitante": "VOLEIBOL MIGUEL SERVET",
+     "resultado": "",
+     "lugar": "CD SAN JERONIMO PABELLON VB-1-C/ MEDINA GALNARES, 4",
+     "obs": "SABADO"
+    }
+   ],
+   "ultimos": [
+    {
+     "jornada": 4,
+     "fecha": "2026-11-27",
+     "hora": "16:30",
+     "local": "CV ROCHELAMBERT BLANCO",
+     "visitante": "LFS REAL ALCÁZAR",
+     "resultado": "0-3",
+     "lugar": "CD AMATE - BASKET/VOLEY EXTERIOR-AVDA DE LA REVOLTOSA S/N",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 3,
+     "fecha": "2026-11-24",
+     "hora": "17:00",
+     "local": "LFS REAL ALCÁZAR",
+     "visitante": "CD SALESIANOS TRINIDAD VERDE",
+     "resultado": "0-3",
+     "lugar": "COLEGIO SALESIANOS SANTISIMA TRINIDAD VB-C/ MARIA AUXILIADORA, Nº 18",
+     "obs": "CC 3"
+    }
+   ],
+   "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/"
+  },
+  {
+   "fuente": "imd",
+   "id": "E54C5255-F903-42DD-9DEC-3A1E28D03A0F",
+   "nombre": "LFS TORRE DEL ORO",
+   "categoria": "CADETE",
+   "competicion": "CADETE FEMENINO · Grupo M-01",
+   "distrito": "MACARENA - NORTE",
+   "slug": "imd_cadete_femenino_lfs_torre_del_oro",
+   "clasificacion": {
+    "cabecera": [
+     "Pos.",
+     "Equipo",
+     "PJ",
+     "PG",
+     "PE",
+     "PP",
+     "PNP",
+     "JF",
+     "JC",
+     "TF",
+     "TC",
+     "Puntos"
+    ],
+    "filas": [
+     [
+      "1",
+      "PALESTRA A C.V.",
+      "4",
+      "4",
+      "0",
+      "0",
+      "0",
+      "12",
+      "0",
+      "301",
+      "187",
+      "8"
+     ],
+     [
+      "2",
+      "LFS TORRE DEL ORO",
+      "4",
+      "3",
+      "0",
+      "1",
+      "0",
+      "9",
+      "3",
+      "284",
+      "214",
+      "7"
+     ],
+     [
+      "3",
+      "CD ADRIANO",
+      "4",
+      "3",
+      "1",
+      "0",
+      "0",
+      "9",
+      "0",
+      "225",
+      "112",
+      "6"
+     ],
+     [
+      "4",
+      "CD RECRESPORT",
+      "4",
+      "2",
+      "1",
+      "1",
+      "0",
+      "4",
+      "5",
+      "181",
+      "190",
+      "5"
+     ],
+     [
+      "5",
+      "CD ARBOLEDA BLANCO",
+      "4",
+      "1",
+      "0",
+      "3",
+      "0",
+      "3",
+      "9",
+      "227",
+      "266",
+      "5"
+     ],
+     [
+      "6",
+      "SITTING VOLLEY SEVILLA",
+      "4",
+      "1",
+      "1",
+      "2",
+      "0",
+      "3",
+      "6",
+      "155",
+      "197",
+      "4"
+     ],
+     [
+      "7",
+      "V CENTENARIO",
+      "4",
+      "0",
+      "0",
+      "4",
+      "0",
+      "1",
+      "11",
+      "152",
+      "296",
+      "4"
+     ],
+     [
+      "8",
+      "CV ALJAVOLEY",
+      "4",
+      "0",
+      "1",
+      "3",
+      "0",
+      "1",
+      "8",
+      "152",
+      "215",
+      "3"
+     ]
+    ]
+   },
+   "partidos": [
+    {
+     "jornada": 1,
+     "fecha": "2026-11-06",
+     "hora": "19:00",
+     "local": "LFS TORRE DEL ORO",
+     "visitante": "CD ARBOLEDA BLANCO",
+     "resultado": "3-0",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 2,
+     "fecha": "2026-11-14",
+     "hora": "10:30",
+     "local": "CV ALJAVOLEY",
+     "visitante": "LFS TORRE DEL ORO",
+     "resultado": "0-3",
+     "lugar": "CD SAN JERONIMO PABELLON VB-1-C/ MEDINA GALNARES, 4",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 3,
+     "fecha": "2026-11-20",
+     "hora": "20:15",
+     "local": "CD RECRESPORT",
+     "visitante": "LFS TORRE DEL ORO",
+     "resultado": "0-3",
+     "lugar": "COLEGIO SAFA FRESAS PISTA 2 BC/VB-CALLE FRESAS",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 4,
+     "fecha": "2026-11-27",
+     "hora": "19:00",
+     "local": "LFS TORRE DEL ORO",
+     "visitante": "PALESTRA A C.V.",
+     "resultado": "0-3",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 5,
+     "fecha": "2026-12-11",
+     "hora": "17:00",
+     "local": "SITTING VOLLEY SEVILLA",
+     "visitante": "LFS TORRE DEL ORO",
+     "resultado": "",
+     "lugar": "IES JULIO VERNE PAB-(ENTRADA POR CALLE ESTRELLA CANOPUS)",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 6,
+     "fecha": "2026-12-18",
+     "hora": "19:00",
+     "local": "LFS TORRE DEL ORO",
+     "visitante": "CD ADRIANO",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 7,
+     "fecha": "2027-01-08",
+     "hora": "16:30",
+     "local": "V CENTENARIO",
+     "visitante": "LFS TORRE DEL ORO",
+     "resultado": "",
+     "lugar": "IES QUINTO CENTENARIO-C/ DOCTOR RIOS SARMIENTO, 158 (41020)",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 8,
+     "fecha": "2027-01-15",
+     "hora": "20:00",
+     "local": "CD ARBOLEDA BLANCO",
+     "visitante": "LFS TORRE DEL ORO",
+     "resultado": "",
+     "lugar": "COLEGIO ARBOLEDA FS - PISTA 1-AVENIDA REINA VICTORIA, 2",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 9,
+     "fecha": "2027-01-22",
+     "hora": "19:00",
+     "local": "LFS TORRE DEL ORO",
+     "visitante": "CV ALJAVOLEY",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 10,
+     "fecha": "2027-02-05",
+     "hora": "19:00",
+     "local": "LFS TORRE DEL ORO",
+     "visitante": "CD RECRESPORT",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 11,
+     "fecha": "2027-02-12",
+     "hora": "16:30",
+     "local": "PALESTRA A C.V.",
+     "visitante": "LFS TORRE DEL ORO",
+     "resultado": "",
+     "lugar": "CD SAN JERONIMO PABELLON VB-1-C/ MEDINA GALNARES, 4",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 12,
+     "fecha": "2027-02-19",
+     "hora": "19:00",
+     "local": "LFS TORRE DEL ORO",
+     "visitante": "SITTING VOLLEY SEVILLA",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 13,
+     "fecha": "2027-03-07",
+     "hora": "10:00",
+     "local": "CD ADRIANO",
+     "visitante": "LFS TORRE DEL ORO",
+     "resultado": "",
+     "lugar": "CEIP FRANCISCA ROMERO VB-1 EXT.-calle El Real de la Jara número 48, 41008 Sevilla",
+     "obs": "CC 4"
+    },
+    {
+     "jornada": 14,
+     "fecha": "2027-03-12",
+     "hora": "19:00",
+     "local": "LFS TORRE DEL ORO",
+     "visitante": "V CENTENARIO",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    }
+   ],
+   "proximos": [
+    {
+     "jornada": 5,
+     "fecha": "2026-12-11",
+     "hora": "17:00",
+     "local": "SITTING VOLLEY SEVILLA",
+     "visitante": "LFS TORRE DEL ORO",
+     "resultado": "",
+     "lugar": "IES JULIO VERNE PAB-(ENTRADA POR CALLE ESTRELLA CANOPUS)",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 6,
+     "fecha": "2026-12-18",
+     "hora": "19:00",
+     "local": "LFS TORRE DEL ORO",
+     "visitante": "CD ADRIANO",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 7,
+     "fecha": "2027-01-08",
+     "hora": "16:30",
+     "local": "V CENTENARIO",
+     "visitante": "LFS TORRE DEL ORO",
+     "resultado": "",
+     "lugar": "IES QUINTO CENTENARIO-C/ DOCTOR RIOS SARMIENTO, 158 (41020)",
+     "obs": "VIERNES"
+    }
+   ],
+   "ultimos": [
+    {
+     "jornada": 4,
+     "fecha": "2026-11-27",
+     "hora": "19:00",
+     "local": "LFS TORRE DEL ORO",
+     "visitante": "PALESTRA A C.V.",
+     "resultado": "0-3",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 3,
+     "fecha": "2026-11-20",
+     "hora": "20:15",
+     "local": "CD RECRESPORT",
+     "visitante": "LFS TORRE DEL ORO",
+     "resultado": "0-3",
+     "lugar": "COLEGIO SAFA FRESAS PISTA 2 BC/VB-CALLE FRESAS",
+     "obs": "VIERNES"
+    }
+   ],
+   "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/"
+  },
+  {
+   "fuente": "imd",
+   "id": "288E5F4F-2A30-480D-B9FD-8A6551341D84",
+   "nombre": "LFS TORRE DEL ORO",
+   "categoria": "INFANTIL",
+   "competicion": "INFANTIL FEMENINO · Grupo M-05",
+   "distrito": "MACARENA - NORTE",
+   "slug": "imd_infantil_femenino_lfs_torre_del_oro",
+   "clasificacion": {
+    "cabecera": [
+     "Pos.",
+     "Equipo",
+     "PJ",
+     "PG",
+     "PE",
+     "PP",
+     "PNP",
+     "JF",
+     "JC",
+     "TF",
+     "TC",
+     "Puntos"
+    ],
+    "filas": [
+     [
+      "1",
+      "LFS TORRE DEL ORO",
+      "4",
+      "4",
+      "0",
+      "0",
+      "0",
+      "12",
+      "0",
+      "300",
+      "142",
+      "8"
+     ],
+     [
+      "2",
+      "VOLEIBOL MIGUEL SERVET",
+      "4",
+      "3",
+      "1",
+      "0",
+      "0",
+      "8",
+      "1",
+      "224",
+      "152",
+      "6"
+     ],
+     [
+      "3",
+      "COLEGIO SANTA ANA A",
+      "4",
+      "2",
+      "0",
+      "2",
+      "0",
+      "7",
+      "5",
+      "255",
+      "202",
+      "6"
+     ],
+     [
+      "4",
+      "C.D. SANEL CELESTE",
+      "4",
+      "2",
+      "1",
+      "1",
+      "0",
+      "5",
+      "4",
+      "190",
+      "176",
+      "5"
+     ],
+     [
+      "5",
+      "C.D.MARISTAS SEVILLA C",
+      "4",
+      "2",
+      "1",
+      "1",
+      "0",
+      "5",
+      "4",
+      "206",
+      "193",
+      "5"
+     ],
+     [
+      "6",
+      "LOPE DE VEGA AMARILLO",
+      "4",
+      "0",
+      "0",
+      "4",
+      "0",
+      "0",
+      "12",
+      "123",
+      "300",
+      "4"
+     ],
+     [
+      "7",
+      "A.D.C. EPOPEYA B",
+      "4",
+      "0",
+      "1",
+      "3",
+      "0",
+      "2",
+      "7",
+      "155",
+      "212",
+      "3"
+     ],
+     [
+      "8",
+      "ED LAS ARTES",
+      "4",
+      "0",
+      "2",
+      "2",
+      "0",
+      "0",
+      "6",
+      "74",
+      "150",
+      "2"
+     ]
+    ]
+   },
+   "partidos": [
+    {
+     "jornada": 1,
+     "fecha": "2026-11-06",
+     "hora": "19:30",
+     "local": "ED LAS ARTES",
+     "visitante": "LFS TORRE DEL ORO",
+     "resultado": "0-3",
+     "lugar": "CD TORREBLANCA. PISTA VB2-C/ PRINCIPE DE ASTURIAS, S/N",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 2,
+     "fecha": "2026-11-13",
+     "hora": "17:30",
+     "local": "LFS TORRE DEL ORO",
+     "visitante": "LOPE DE VEGA AMARILLO",
+     "resultado": "3-0",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 3,
+     "fecha": "2026-11-20",
+     "hora": "17:30",
+     "local": "LFS TORRE DEL ORO",
+     "visitante": "COLEGIO SANTA ANA A",
+     "resultado": "3-0",
+     "lugar": "C.D. MENDIGORRIA VB/BC 3-CLAVIJO Nº 11",
+     "obs": "SUSPENDIDO"
+    },
+    {
+     "jornada": 4,
+     "fecha": "2026-11-27",
+     "hora": "19:00",
+     "local": "A.D.C. EPOPEYA B",
+     "visitante": "LFS TORRE DEL ORO",
+     "resultado": "0-3",
+     "lugar": "CLUB SOCIAL EPOPEYA-C/ PENELOPE Nº1",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 5,
+     "fecha": "2026-12-11",
+     "hora": "17:30",
+     "local": "LFS TORRE DEL ORO",
+     "visitante": "VOLEIBOL MIGUEL SERVET",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 3-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 6,
+     "fecha": "2026-12-19",
+     "hora": "12:30",
+     "local": "C.D. SANEL CELESTE",
+     "visitante": "LFS TORRE DEL ORO",
+     "resultado": "",
+     "lugar": "COL.SALESIANAS MªAUXILIADORA PAB.VB-C/ SANTA Mª MAZZARELLO 1",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 7,
+     "fecha": "2027-01-08",
+     "hora": "17:30",
+     "local": "LFS TORRE DEL ORO",
+     "visitante": "C.D.MARISTAS SEVILLA C",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 8,
+     "fecha": "2027-01-15",
+     "hora": "17:30",
+     "local": "LFS TORRE DEL ORO",
+     "visitante": "ED LAS ARTES",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 9,
+     "fecha": "2027-01-22",
+     "hora": "18:00",
+     "local": "LOPE DE VEGA AMARILLO",
+     "visitante": "LFS TORRE DEL ORO",
+     "resultado": "",
+     "lugar": "COLEGIO LOPE DE VEGA-AV LAS ONG Nº7",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 10,
+     "fecha": "2027-02-05",
+     "hora": "18:30",
+     "local": "COLEGIO SANTA ANA A",
+     "visitante": "LFS TORRE DEL ORO",
+     "resultado": "",
+     "lugar": "COLEGIO SANTA ANA-PEDRO PEREZ FERNANDEZ. 19-21",
+     "obs": "CC 4"
+    },
+    {
+     "jornada": 11,
+     "fecha": "2027-02-12",
+     "hora": "17:30",
+     "local": "LFS TORRE DEL ORO",
+     "visitante": "A.D.C. EPOPEYA B",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 12,
+     "fecha": "2027-02-20",
+     "hora": "10:30",
+     "local": "VOLEIBOL MIGUEL SERVET",
+     "visitante": "LFS TORRE DEL ORO",
+     "resultado": "",
+     "lugar": "IES. MIGUEL SERVET-C/ UNAMUNO, Nº9 - SEVILLA ESTE",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 13,
+     "fecha": "2027-03-05",
+     "hora": "17:30",
+     "local": "LFS TORRE DEL ORO",
+     "visitante": "C.D. SANEL CELESTE",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 14,
+     "fecha": "2027-03-13",
+     "hora": "10:30",
+     "local": "C.D.MARISTAS SEVILLA C",
+     "visitante": "LFS TORRE DEL ORO",
+     "resultado": "",
+     "lugar": "COLEGIO MARISTAS PABELLÓN-C/ PARAISO 8",
+     "obs": "SABADO"
+    }
+   ],
+   "proximos": [
+    {
+     "jornada": 5,
+     "fecha": "2026-12-11",
+     "hora": "17:30",
+     "local": "LFS TORRE DEL ORO",
+     "visitante": "VOLEIBOL MIGUEL SERVET",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 3-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 6,
+     "fecha": "2026-12-19",
+     "hora": "12:30",
+     "local": "C.D. SANEL CELESTE",
+     "visitante": "LFS TORRE DEL ORO",
+     "resultado": "",
+     "lugar": "COL.SALESIANAS MªAUXILIADORA PAB.VB-C/ SANTA Mª MAZZARELLO 1",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 7,
+     "fecha": "2027-01-08",
+     "hora": "17:30",
+     "local": "LFS TORRE DEL ORO",
+     "visitante": "C.D.MARISTAS SEVILLA C",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    }
+   ],
+   "ultimos": [
+    {
+     "jornada": 4,
+     "fecha": "2026-11-27",
+     "hora": "19:00",
+     "local": "A.D.C. EPOPEYA B",
+     "visitante": "LFS TORRE DEL ORO",
+     "resultado": "0-3",
+     "lugar": "CLUB SOCIAL EPOPEYA-C/ PENELOPE Nº1",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 3,
+     "fecha": "2026-11-20",
+     "hora": "17:30",
+     "local": "LFS TORRE DEL ORO",
+     "visitante": "COLEGIO SANTA ANA A",
+     "resultado": "3-0",
+     "lugar": "C.D. MENDIGORRIA VB/BC 3-CLAVIJO Nº 11",
+     "obs": "SUSPENDIDO"
+    }
+   ],
+   "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/"
+  }
+ ]
+}

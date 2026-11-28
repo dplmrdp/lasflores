@@ -1,5 +1,6 @@
 @echo off
-rem Descarga los datos (IMD y federado), regenera la web y la sube a GitHub.
+rem Descarga los datos del IMD (que solo responde desde Espana) y los sube a GitHub.
+rem GitHub se encarga del federado y de publicar la web.
 rem Se puede ejecutar a mano con doble clic; la tarea programada lo lanza oculto.
 setlocal
 cd /d "%~dp0"
@@ -13,16 +14,16 @@ git config user.email >nul 2>&1 || git config user.email "dplmrdp@users.noreply.
 git config core.autocrlf false
 
 git pull --rebase --autostash -q >> "%LOG%" 2>&1
-node scripts\actualizar.js %* >> "%LOG%" 2>&1
+node scripts\actualizar.js --imd >> "%LOG%" 2>&1
 if errorlevel 1 goto subir
 
-git add -A index.html equipos calendarios data >> "%LOG%" 2>&1
+git add data/imd.json >> "%LOG%" 2>&1
 git diff --cached --quiet
 if not errorlevel 1 (
   echo Sin cambios nuevos. >> "%LOG%"
   goto subir
 )
-git commit -q -m "Actualizacion automatica de calendarios y clasificaciones" >> "%LOG%" 2>&1
+git commit -q -m "IMD: datos actualizados" >> "%LOG%" 2>&1
 if errorlevel 1 (
   echo ERROR: no se ha podido guardar el cambio en Git. >> "%LOG%"
   goto fin

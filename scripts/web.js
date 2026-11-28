@@ -208,9 +208,13 @@ ${secciones || `<p class="vacio">Todavía no hay datos.</p>`}
 
 // ------------------------------------------------------------------ escritura
 
-function construirWeb(raiz, datos, cfg) {
-  const dirEq = path.join(raiz, "equipos"), dirCal = path.join(raiz, "calendarios");
-  fs.mkdirSync(dirEq, { recursive: true }); fs.mkdirSync(dirCal, { recursive: true });
+// Genera la web completa en `destino` (se vacía antes), copiando style.css e iconos desde `raiz`.
+function construirWeb(destino, raiz, datos, cfg) {
+  fs.rmSync(destino, { recursive: true, force: true });
+  const dirEq = path.join(destino, "equipos"), dirCal = path.join(destino, "calendarios");
+  fs.mkdirSync(dirEq, { recursive: true });
+  fs.cpSync(path.join(raiz, "calendarios", "icons"), path.join(dirCal, "icons"), { recursive: true });
+  fs.copyFileSync(path.join(raiz, "style.css"), path.join(destino, "style.css"));
   const equipos = [...(datos.imd?.equipos || []), ...(datos.federado?.equipos || [])];
 
   const paginas = new Set(), calendarios = new Set();
@@ -222,11 +226,8 @@ function construirWeb(raiz, datos, cfg) {
       calendarios.add(eq.slug + ".ics");
     }
   }
-  // Borrar páginas y calendarios de equipos que ya no existen.
-  for (const f of fs.readdirSync(dirEq)) if (f.endsWith(".html") && !paginas.has(f)) fs.unlinkSync(path.join(dirEq, f));
-  for (const f of fs.readdirSync(dirCal)) if (f.endsWith(".ics") && !calendarios.has(f)) fs.unlinkSync(path.join(dirCal, f));
-
-  fs.writeFileSync(path.join(raiz, "index.html"), paginaIndice(datos));
+  fs.writeFileSync(path.join(destino, "index.html"), paginaIndice(datos));
+  fs.writeFileSync(path.join(destino, ".nojekyll"), "");
   return { equipos: equipos.length, calendarios: calendarios.size };
 }
 

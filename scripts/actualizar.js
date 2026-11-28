@@ -1,10 +1,8 @@
-// scripts/actualizar.js
-// Se ejecuta en el PC (Node 18 o superior, sin dependencias):
-//   node scripts/actualizar.js            → descarga IMD y federado (si toca) y regenera la web
-//   node scripts/actualizar.js --solo-web → regenera la web con los datos ya guardados
-//   node scripts/actualizar.js --forzar   → descarga el federado aunque no hayan pasado las horas mínimas
-//
-// Si una fuente falla, se conservan sus datos anteriores y la otra sigue adelante.
+// scripts/actualizar.js  (Node 18 o superior, sin dependencias)
+//   node scripts/actualizar.js --imd        → descarga el IMD y guarda data/imd.json        (en el PC)
+//   node scripts/actualizar.js --federado   → descarga el federado y guarda data/federado.json (en GitHub)
+//   node scripts/actualizar.js --web [dir]  → genera la web en `dir` (por defecto, _site) con los datos guardados
+// Se pueden combinar. Si una descarga falla, se conservan los datos anteriores de esa fuente.
 
 const fs = require("fs");
 const path = require("path");
@@ -12,7 +10,7 @@ const { recogerImd, recogerFederado } = require("./fuentes.js");
 const { construirWeb } = require("./web.js");
 
 const RAIZ = path.join(__dirname, "..");
-const DATOS = path.join(RAIZ, "data", "datos.json");
+const DATOS = { imd: path.join(RAIZ, "data", "imd.json"), federado: path.join(RAIZ, "data", "federado.json") };
 const cfg = JSON.parse(fs.readFileSync(path.join(RAIZ, "config.json"), "utf8"));
 const args = new Set(process.argv.slice(2));
 
@@ -97,46 +95,50 @@ function volcar(fuente) {
 }
 
 (async () => {
-  let datos = { imd: null, federado: null };
-  try { datos = JSON.parse(fs.readFileSync(DATOS, "utf8")); } catch {}
-  let errores = 0;
+  const datos = { imd: null, federado: null };
+  for (const k of ["imd", "federado"]) { try { datos[k] = JSON.parse(fs.readFileSync(DATOS[k], "utf8")); } catch {} }
+  // Datos de la versión anterior (un solo archivo).
+  try {
+    const viejo = JSON.parse(fs.readFileSync(path.join(RAIZ, "data", "datos.json"), "utf8"));
+    datos.imd = datos.imd || viejo.imd; datos.federado = datos.federado || viejo.federado;
+  } catch {}
+  const guardar = k => { fs.mkdirSync(path.dirname(DATOS[k]), { recursive: true }); fs.writeFileSync(DATOS[k], JSON.stringify(datos[k], null, 1)); };
+  let fallos = 0;
 
-  if (!args.has("--solo-web")) {
-    // IMD: en cada ejecución (son ~20 peticiones).
+  if (args.has("--imd")) {
     try {
       const imd = await recogerImd(crearHttp(800), cfg.imd, log);
       datos.imd = { actualizado: new Date().toISOString(), ...imd };
+      guardar("imd");
     } catch (e) {
-      errores++;
+      fallos++;
       log(`❌ IMD: ${e.message}. Se mantienen los datos anteriores.`);
       volcar("imd");
     }
-
-    // Federado: como mucho cada N horas, con pausas largas para no saturar favoley.net.
-    const horas = cfg.federado.horasMinimas ?? 6;
-    const ultimo = datos.federado ? Date.parse(datos.federado.actualizado) : 0;
-    if (args.has("--forzar") || Date.now() - ultimo > horas * 3600e3) {
-      try {
-        const fed = await recogerFederado(crearHttp((cfg.federado.pausaSegundos ?? 5) * 1000), cfg.federado, log, datos.federado);
-        const { incompleto, ...resto } = fed;
-        // Si se ha quedado a medias, se guarda lo nuevo pero sin actualizar la fecha,
-        // para que la próxima ejecución lo vuelva a intentar.
-        datos.federado = { ...resto, actualizado: incompleto ? (datos.federado?.actualizado || new Date(0).toISOString()) : new Date().toISOString() };
-        if (incompleto) { errores++; volcar("federado"); }
-      } catch (e) {
-        errores++;
-        log(`❌ Federado: ${e.message}. Se mantienen los datos anteriores.`);
-        volcar("federado");
-      }
-    } else {
-      log(`Federado: actualizado hace menos de ${horas} h, no se descarga.`);
-    }
-
-    fs.mkdirSync(path.dirname(DATOS), { recursive: true });
-    fs.writeFileSync(DATOS, JSON.stringify(datos, null, 1));
   }
 
-  const n = construirWeb(RAIZ, datos, cfg);
-  log(`✅ Web generada: ${n.equipos} equipos, ${n.calendarios} calendarios.`);
-  process.exitCode = errores && !datos.imd && !datos.federado ? 1 : 0;
+  if (args.has("--federado")) {
+    try {
+      const fed = await recogerFederado(crearHttp((cfg.federado.pausaSegundos ?? 5) * 1000), cfg.federado, log, datos.federado);
+      const { incompleto, ...resto } = fed;
+      // Si se ha quedado a medias, se guarda lo nuevo pero sin cambiar la fecha de actualización.
+      datos.federado = { ...resto, actualizado: incompleto ? (datos.federado?.actualizado || new Date(0).toISOString()) : new Date().toISOString() };
+      guardar("federado");
+      if (incompleto) { fallos++; volcar("federado"); }
+    } catch (e) {
+      fallos++;
+      log(`❌ Federado: ${e.message}. Se mantienen los datos anteriores.`);
+      volcar("federado");
+    }
+  }
+
+  if (args.has("--web")) {
+    const i = process.argv.indexOf("--web");
+    const destino = path.resolve(RAIZ, process.argv[i + 1] && !process.argv[i + 1].startsWith("--") ? process.argv[i + 1] : "_site");
+    const n = construirWeb(destino, RAIZ, datos, cfg);
+    log(`✅ Web generada en ${path.relative(RAIZ, destino) || "."}: ${n.equipos} equipos, ${n.calendarios} calendarios.`);
+  }
+
+  if (!["--imd", "--federado", "--web"].some(a => args.has(a))) log("Uso: node scripts/actualizar.js [--imd] [--federado] [--web [carpeta]]");
+  process.exitCode = fallos ? 1 : 0;
 })().catch(e => { log("❌ " + (e.stack || e)); process.exitCode = 1; });

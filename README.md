@@ -10,15 +10,16 @@ Web: https://dplmrdp.github.io/lasflores/
 
 ## Cómo funciona
 
-Las webs del IMD y de la federación no admiten conexiones desde servidores de fuera de España, así que
-los datos se descargan **desde el PC**: `actualizar.cmd` descarga los datos, regenera la web y la sube a
-GitHub, y GitHub Pages la publica. Una tarea programada de Windows lo lanza al iniciar sesión y a las 8,
-12, 16 y 20 h; si el PC estaba apagado, se ejecuta al encenderlo.
+| Qué | Dónde se ejecuta | Cuándo |
+|---|---|---|
+| **IMD** → `data/imd.json` | En el PC (`actualizar.cmd`), porque el IMD solo responde a conexiones desde España | Al iniciar sesión y a las 8, 12, 16 y 20 h (o al encender el PC si se pasó la hora) |
+| **Federado** → `data/federado.json` | En GitHub (`.github/workflows/publicar.yml`) | 4 veces al día, aunque el PC esté apagado |
+| **Web** (GitHub Pages) | En GitHub, con los dos archivos de datos | Cada vez que llegan datos nuevos del IMD o del federado |
 
 Para no saturar favoley.net se usa su página de impresión (`modo=todo`): una petición por competición
 trae clasificaciones y calendarios de todos los grupos. El pabellón de los próximos partidos se consulta
-aparte, solo para los partidos con fecha en los próximos días, y se recuerda. Si alguna web falla o activa su verificación anti-consultas, se conservan los datos
-anteriores y se vuelve a intentar en la siguiente ejecución.
+aparte, solo para los partidos con fecha en los próximos días, y se recuerda. Si alguna web falla, se
+conservan los datos anteriores y se vuelve a intentar en la siguiente ejecución.
 
 ## Puesta en marcha (una sola vez)
 
@@ -37,8 +38,8 @@ clic en **`instalar_tarea.cmd`** para crear la tarea programada.
 ## Uso diario
 
 - No hay que hacer nada: la tarea se ejecuta sola.
-- Para actualizar en el momento: doble clic en `actualizar.cmd` (añadir `--forzar` desde la consola para
-  descargar también el federado aunque no hayan pasado 6 horas).
+- Para actualizar el IMD en el momento: doble clic en `actualizar.cmd`.
+- Para actualizar el federado en el momento: en GitHub, pestaña *Actions* → *Federado y web* → *Run workflow*.
 - Qué ha pasado en cada ejecución: `actualizar.log`.
 
 ## Cambiar equipos o competiciones
@@ -57,5 +58,5 @@ Todo está en `config.json`:
 | `scripts/lib.js` | Lectura del HTML del IMD y de favoley.net |
 | `scripts/fuentes.js` | Descarga y organización de los datos |
 | `scripts/web.js` | Generación de `index.html`, `equipos/*.html` y `calendarios/*.ics` |
-| `scripts/actualizar.js` | Programa principal (`node scripts/actualizar.js`) |
-| `data/datos.json` | Últimos datos descargados |
+| `scripts/actualizar.js` | Programa principal (`--imd`, `--federado`, `--web`) |
+| `data/imd.json`, `data/federado.json` | Últimos datos descargados |

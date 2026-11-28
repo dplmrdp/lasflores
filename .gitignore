@@ -1,3 +1,4 @@
 node_modules/
 actualizar.log
 data/diagnostico_*.html
+_site/
