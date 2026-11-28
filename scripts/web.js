@@ -283,14 +283,9 @@ function paginaIndice(datos) {
   }).join("\n");
   const cats = ORDEN.filter(c => todos.some(e => e.categoria === c));
   const nav = v2() ? `<nav class="cats">${cats.map(c => `<a href="#${c.toLowerCase()}">${NOMBRE_CAT[c]}</a>`).join("")}</nav>` : "";
-  const cuerpo = `<header class="portada">
-  <img src="calendarios/icons/flores.svg" alt="">
-  <h1>C.D. Las Flores Sevilla</h1>
-  <p class="meta">Calendarios, próximos partidos y clasificaciones</p>
-</header>
-<details class="ayuda tarjeta instalar">
-  <summary>📲 Guardar esta web como app en el móvil</summary>
-  <p>Así tendrás un icono en la pantalla de inicio y se abrirá a pantalla completa, como una app.</p>
+  // Instrucciones para guardar la web como app: en v2, un botón discreto en la cabecera que abre
+  // una ventanita; en el diseño original, un desplegable bajo la cabecera.
+  const pasosApp = `  <p>Así tendrás un icono en la pantalla de inicio y se abrirá a pantalla completa, como una app.</p>
   <h4>iPhone o iPad</h4>
   <ol>
     <li>Abre esta página en <b>Safari</b>.</li>
@@ -306,7 +301,27 @@ function paginaIndice(datos) {
     <li>Pulsa <b>Instalar</b> o <b>Añadir</b>.</li>
   </ol>
   <p>La app muestra siempre los datos más recientes de esta web.</p>
-</details>
+`;
+  const instalar = v2() ? "" : `<details class="ayuda tarjeta instalar">
+  <summary>📲 Guardar esta web como app en el móvil</summary>
+${pasosApp}</details>`;
+  const cuerpo = `<header class="portada">
+  <img src="calendarios/icons/flores.svg" alt="">
+  <h1>C.D. Las Flores Sevilla</h1>
+  <p class="meta">Calendarios, próximos partidos y clasificaciones</p>${v2() ? `
+  <button class="btn-app" type="button" popovertarget="instalar" aria-label="Guardar esta web como app en el móvil">📲 App</button>` : ""}
+</header>${v2() ? `
+<div id="instalar" class="instalar-pop" popover>
+  <div class="pop-cab"><strong>Guardar como app en el móvil</strong><button type="button" popovertarget="instalar" popovertargetaction="hide" aria-label="Cerrar">✕</button></div>
+${pasosApp}</div>
+<script>
+// Navegadores sin "popover": abrir y cerrar con una clase.
+if (!HTMLElement.prototype.hasOwnProperty("popover")) {
+  const p = document.getElementById("instalar");
+  document.querySelectorAll("[popovertarget=instalar]").forEach(b => b.addEventListener("click", () => p.classList.toggle("abierto")));
+}
+</script>` : ""}
+${instalar}
 ${nav}
 ${secciones || `<p class="vacio">Todavía no hay datos.</p>`}
 <p class="actualizado">Actualizado · IMD: ${esc(fechaActualizado(datos.imd?.actualizado))} · Federado: ${esc(fechaActualizado(datos.federado?.actualizado))}</p>`;
