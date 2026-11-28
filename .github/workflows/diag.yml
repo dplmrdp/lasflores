@@ -1,0 +1,33 @@
+name: diag imd
+on:
+  push:
+    branches: [diag-imd]
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - name: curl pages
+        run: |
+          set -x
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+          for u in https://imd.sevilla.org/app/jjddmm_resultados/ https://imd.sevilla.org/ https://imd.sevilla.org/app/ ; do
+            echo "=================== $u"
+            curl -sS -L -m 40 -A "$UA" -D - "$u" -o page.html || echo CURLFAIL
+            wc -c page.html || true
+            cat page.html | head -c 30000 || true
+            echo; echo "--- scripts/forms/links:"
+            grep -oiE '(src|href|action)="[^"]+"' page.html | sort -u | head -80 || true
+          done
+      - name: js files
+        run: |
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+          curl -sS -L -m 40 -A "$UA" https://imd.sevilla.org/app/jjddmm_resultados/ -o p.html || true
+          for s in $(grep -oiE 'src="[^"]+\.js[^"]*"' p.html | sed -E 's/src="([^"]+)"/\1/' | grep -viE 'jquery|bootstrap|google|cookie' ); do
+            case "$s" in http*) u="$s";; /*) u="https://imd.sevilla.org$s";; *) u="https://imd.sevilla.org/app/jjddmm_resultados/$s";; esac
+            echo "=================== JS $u"; curl -sS -L -m 30 -A "$UA" "$u" | head -c 40000; echo
+          done
+          echo "=== inline scripts"; python3 - <<'PY'
+          import re;h=open('p.html',encoding='utf-8',errors='ignore').read()
+          for m in re.findall(r'<script[^>]*>(.*?)</script>',h,re.S):
+              if m.strip(): print('-----');print(m[:15000])
+          PY
