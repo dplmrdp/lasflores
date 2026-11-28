@@ -60,7 +60,10 @@ jobs:
           exit 1
 
       - name: Generar web
-        run: node scripts/actualizar.js --web _site
+        run: |
+          node scripts/actualizar.js --web _site
+          # Vista previa del diseño v2 en /preview/ (para comparar antes de activarlo)
+          node scripts/actualizar.js --web _site/preview --tema v2
 
       - uses: actions/upload-pages-artifact@v3
         with:

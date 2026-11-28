@@ -36,7 +36,25 @@ function fechaActualizado(iso) {
 }
 
 // Color del icono: primero los nombres de config.json ("colores"), luego el color del propio nombre.
-let COLORES = {}, DIRECCIONES = {};
+let COLORES = {}, DIRECCIONES = {}, TEMA = "";
+const HEX = { morado: "#6600cc", amarillo: "#cccc33", purpura: "#cc00ff", albero: "#cccc99", granate: "#8c1c3a",
+  verde: "#1f9a4b", naranja: "#f07c1a", turquesa: "#12a7b3", rojo: "#d62f3a", rosa: "#e64f9d", gris: "#7a7f87", azul: "#3366cc" };
+const v2 = () => TEMA === "v2";
+
+function colorDe(nombre) {
+  const f = icono(nombre).match(/flores-([a-z]+)\.svg$/);
+  return HEX[f ? f[1] : "azul"];
+}
+
+// "Hoy", "Mañana", "En 3 días"… para los partidos de la próxima semana.
+function cuando(p) {
+  const dia = p.fecha || p.finde?.desde;
+  if (!dia) return "";
+  const hoy = new Date(Date.now() + 3600e3).toISOString().slice(0, 10);
+  const n = Math.round((Date.parse(dia) - Date.parse(hoy)) / 864e5);
+  if (!p.fecha && p.finde) return p.finde.hasta >= hoy && n < 7 ? "Este fin de semana" : "";
+  return n === 0 ? "Hoy" : n === 1 ? "Mañana" : n > 1 && n < 7 ? `En ${n} días` : "";
+}
 
 // Lugar del partido con la dirección de config.json ("direcciones") si el pabellón está en la lista.
 function lugarCompleto(lugar) {
@@ -134,7 +152,8 @@ function pagina(titulo, cuerpo, raiz = "") {
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(titulo)}</title>
 <link rel="icon" href="${raiz}calendarios/icons/flores.svg">
-<link rel="stylesheet" href="${raiz}style.css">
+<link rel="stylesheet" href="${raiz}style${v2() ? "-v2" : ""}.css">${v2() ? `
+<meta name="theme-color" content="#5b2a86">` : ""}
 </head>
 <body>
 <div class="contenedor">
@@ -148,11 +167,12 @@ ${cuerpo}
 
 function listaPartidos(partidos, nombre, jugados) {
   if (!partidos?.length) return `<p class="vacio">${jugados ? "Aún no hay resultados." : "No hay partidos programados."}</p>`;
-  return `<ul class="partidos">${partidos.map(p => {
+  return `<ul class="partidos">${partidos.map((p, i) => {
     const { rival: r, casa } = rival(p, nombre);
     const res = jugados ? resultadoPropio(p, nombre) : null;
-    return `<li class="partido">
-  <div class="p-fecha">${esc(fechaLarga(p))}${p.jornada ? `<span class="p-jor">J${p.jornada}</span>` : ""}</div>
+    const etiqueta = v2() && !jugados ? cuando(p) : "";
+    return `<li class="partido${v2() && !jugados && i === 0 ? " destacado" : ""}">
+  ${etiqueta ? `<span class="p-cuando">${esc(etiqueta)}</span>` : ""}<div class="p-fecha">${esc(fechaLarga(p))}${p.jornada ? `<span class="p-jor">J${p.jornada}</span>` : ""}</div>
   <div class="p-rival"><span class="p-lugar-tipo">${casa ? "vs" : "en"}</span> ${esc(r)}${res ? ` <span class="res ${res.clase}">${esc(res.txt)}</span>` : ""}</div>
   ${!jugados && p.lugar ? `<div class="p-lugar">📍 <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(lugarCompleto(p.lugar))}" target="_blank" rel="noopener">${esc(lugarCompleto(p.lugar))}</a></div>` : ""}
 </li>`;
@@ -217,9 +237,10 @@ document.querySelectorAll("[data-copiar]").forEach(b => b.addEventListener("clic
 </script>`;
   }
   const cuerpo = `<a class="volver" href="../index.html">← Todos los equipos</a>
-<header class="cabecera-equipo">
+<header class="cabecera-equipo"${v2() ? ` style="--c:${colorDe(eq.nombre)}"` : ""}>
   <img src="../${icono(eq.nombre)}" alt="">
-  <div><h1>${esc(eq.nombre)}</h1><p class="meta">${esc(fuente)}<br>${esc(eq.competicion)}</p></div>
+  <div><h1>${esc(eq.nombre)}</h1><p class="meta">${esc(fuente)}<br>${esc(eq.competicion)}</p></div>${v2() && posicion(eq) ? `
+  <span class="cab-pos"><b>${esc(posicion(eq).pos)}º</b><small>de ${posicion(eq).de}</small></span>` : ""}
 </header>
 <section class="tarjeta"><h2>Próximos partidos</h2>${listaPartidos(eq.proximos, eq.nombre, false)}${eq.enlaceCalendario ? `<p class="fuente"><a href="${esc(eq.enlaceCalendario)}" target="_blank" rel="noopener">Calendario oficial completo ↗</a></p>` : ""}</section>
 <section class="tarjeta"><h2>Últimos resultados</h2>${listaPartidos(eq.ultimos, eq.nombre, true)}</section>
@@ -235,9 +256,10 @@ function filaIndice(eq, etiqueta) {
   const prox = eq.proximos?.[0];
   const r = prox && rival(prox, eq.nombre);
   const linea = prox ? `${fechaLarga(prox)} · ${r.casa ? "vs" : "en"} ${r.rival}` : "Sin partidos programados";
-  return `<li><a class="equipo" href="equipos/${eq.slug}.html">
+  const pronto = v2() && prox ? cuando(prox) : "";
+  return `<li><a class="equipo" href="equipos/${eq.slug}.html"${v2() ? ` style="--c:${colorDe(eq.nombre)}"` : ""}>
   <img src="${icono(eq.nombre)}" alt="">
-  <span class="e-texto"><span class="e-nombre">${esc(eq.nombre)}${etiqueta ? ` <span class="e-etiqueta">${esc(etiqueta)}</span>` : ""}</span><span class="e-prox">${esc(linea)}</span></span>
+  <span class="e-texto"><span class="e-nombre">${esc(eq.nombre)}${etiqueta ? ` <span class="e-etiqueta">${esc(etiqueta)}</span>` : ""}</span><span class="e-prox">${pronto ? `<span class="e-cuando">${esc(pronto)}</span> ` : ""}${esc(linea)}</span></span>
   ${pos ? `<span class="e-pos" title="Posición en la clasificación">${esc(pos.pos)}º<small>/${pos.de}</small></span>` : ""}
 </a></li>`;
 }
@@ -252,13 +274,16 @@ function paginaIndice(datos) {
       const etiqueta = e => repetido(e) ? e.competicion.split(" · ")[0].toLowerCase().replace(/^\p{L}/u, l => l.toUpperCase()) : "";
       return lista.length ? `<h3>${titulo}</h3><ul class="equipos">${lista.map(e => filaIndice(e, etiqueta(e))).join("")}</ul>` : "";
     };
-    return `<section class="tarjeta categoria"><h2>${NOMBRE_CAT[c]}</h2>${bloque("federado", "Federado")}${bloque("imd", "IMD")}</section>`;
+    return `<section class="tarjeta categoria" id="${c.toLowerCase()}"><h2>${NOMBRE_CAT[c]}</h2>${bloque("federado", "Federado")}${bloque("imd", "IMD")}</section>`;
   }).join("\n");
+  const cats = ORDEN.filter(c => todos.some(e => e.categoria === c));
+  const nav = v2() ? `<nav class="cats">${cats.map(c => `<a href="#${c.toLowerCase()}">${NOMBRE_CAT[c]}</a>`).join("")}</nav>` : "";
   const cuerpo = `<header class="portada">
   <img src="calendarios/icons/flores.svg" alt="">
   <h1>C.D. Las Flores Sevilla</h1>
   <p class="meta">Calendarios, próximos partidos y clasificaciones</p>
 </header>
+${nav}
 ${secciones || `<p class="vacio">Todavía no hay datos.</p>`}
 <p class="actualizado">Actualizado · IMD: ${esc(fechaActualizado(datos.imd?.actualizado))} · Federado: ${esc(fechaActualizado(datos.federado?.actualizado))}</p>`;
   return pagina("C.D. Las Flores Sevilla · Calendarios", cuerpo);
@@ -267,14 +292,16 @@ ${secciones || `<p class="vacio">Todavía no hay datos.</p>`}
 // ------------------------------------------------------------------ escritura
 
 // Genera la web completa en `destino` (se vacía antes), copiando style.css e iconos desde `raiz`.
-function construirWeb(destino, raiz, datos, cfg) {
+function construirWeb(destino, raiz, datos, cfg, opciones = {}) {
+  TEMA = opciones.tema ?? cfg.tema ?? "";
   COLORES = cfg.colores || {};
   DIRECCIONES = cfg.direcciones || {};
   fs.rmSync(destino, { recursive: true, force: true });
   const dirEq = path.join(destino, "equipos"), dirCal = path.join(destino, "calendarios");
   fs.mkdirSync(dirEq, { recursive: true });
   fs.cpSync(path.join(raiz, "calendarios", "icons"), path.join(dirCal, "icons"), { recursive: true });
-  fs.copyFileSync(path.join(raiz, "style.css"), path.join(destino, "style.css"));
+  const hoja = TEMA === "v2" ? "style-v2.css" : "style.css";
+  fs.copyFileSync(path.join(raiz, hoja), path.join(destino, hoja));
   const equipos = [...(datos.imd?.equipos || []), ...(datos.federado?.equipos || [])];
 
   const paginas = new Set(), calendarios = new Set();

@@ -1,0 +1,206 @@
+/* ==========================================================================
+   Diseño v2 — mismo estilo limpio, más jerarquía y el color de cada equipo.
+   Se activa con "tema": "v2" en config.json; para volver al anterior, quitar esa línea.
+   ========================================================================== */
+:root {
+  --morado: #5b2a86;
+  --morado-osc: #3f1a63;
+  --morado-claro: #f1eaf8;
+  --texto: #1c1a21;
+  --suave: #6d6776;
+  --fondo: #f5f3f8;
+  --tarjeta: #ffffff;
+  --borde: #e8e3ee;
+  --verde: #1f7a3f;
+  --rojo: #b3261e;
+  --sombra: 0 1px 2px rgba(40, 20, 70, .05), 0 4px 14px rgba(40, 20, 70, .06);
+  --radio: 16px;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --morado: #c9a6f0;
+    --morado-osc: #2a1642;
+    --morado-claro: #2d2338;
+    --texto: #ece8f2;
+    --suave: #a59cb0;
+    --fondo: #141118;
+    --tarjeta: #1d1923;
+    --borde: #2f2838;
+    --verde: #6fd08f;
+    --rojo: #f08a83;
+    --sombra: none;
+  }
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+}
+
+.contenedor { max-width: 760px; margin: 0 auto; padding: 0 1rem 2.5rem; }
+a { color: var(--morado); }
+h1 { margin: 0; font-size: 1.45rem; letter-spacing: -.01em; }
+h2 { margin: 0 0 .8rem; font-size: 1.05rem; letter-spacing: -.005em; }
+h3 { margin: 1.1rem 0 .35rem; font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--suave); font-weight: 700; }
+h2 + h3 { margin-top: 0; }
+.meta { margin: .25rem 0 0; color: var(--suave); font-size: .88rem; }
+.vacio { color: var(--suave); margin: 0; }
+
+/* ---------- Portada ---------- */
+.portada {
+  margin: 0 -1rem 0;
+  padding: 1.6rem 1rem 1.4rem;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(160deg, #6b34a0 0%, var(--morado-osc) 100%);
+  border-radius: 0 0 24px 24px;
+}
+.portada img { width: 52px; height: 52px; filter: brightness(0) invert(1); opacity: .95; }
+.portada h1 { margin-top: .35rem; }
+.portada .meta { color: rgba(255, 255, 255, .78); }
+
+/* Navegación por categorías (fija al hacer scroll) */
+.cats {
+  position: sticky; top: 0; z-index: 5;
+  display: flex; gap: .4rem; overflow-x: auto; scrollbar-width: none;
+  margin: 0 -1rem 1rem; padding: .7rem 1rem;
+  background: color-mix(in srgb, var(--fondo) 88%, transparent);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+}
+.cats::-webkit-scrollbar { display: none; }
+.cats a {
+  flex: none; padding: .38rem .8rem; border-radius: 999px;
+  background: var(--tarjeta); border: 1px solid var(--borde);
+  color: var(--texto); text-decoration: none; font-size: .85rem; font-weight: 600;
+}
+.cats a:hover { border-color: var(--morado); color: var(--morado); }
+
+.tarjeta {
+  background: var(--tarjeta);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  padding: 1rem 1.1rem;
+  margin-bottom: 1rem;
+}
+
+/* ---------- Lista de equipos ---------- */
+.equipos { list-style: none; margin: 0; padding: 0; display: grid; gap: .35rem; }
+.equipos li { min-width: 0; }
+.equipo {
+  --c: var(--morado);
+  display: flex; align-items: center; gap: .75rem;
+  padding: .6rem .7rem .6rem .6rem;
+  border-radius: 12px;
+  text-decoration: none; color: inherit;
+  border-left: 4px solid var(--c);
+  background: color-mix(in srgb, var(--c) 5%, var(--tarjeta));
+  transition: background .15s, transform .15s;
+}
+.equipo:hover { background: color-mix(in srgb, var(--c) 11%, var(--tarjeta)); transform: translateX(2px); }
+.equipo img { width: 32px; height: 32px; flex: none; }
+.e-texto { display: flex; flex-direction: column; min-width: 0; flex: 1; }
+.e-nombre { font-weight: 650; font-size: .97rem; }
+.e-etiqueta { display: block; font-weight: 500; font-size: .78rem; color: var(--suave); }
+.e-prox { font-size: .83rem; color: var(--suave); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.e-cuando {
+  display: inline-block; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em;
+  color: #fff; background: var(--morado); border-radius: 6px; padding: .05rem .35rem; margin-right: .15rem;
+}
+.e-pos {
+  flex: none; font-weight: 750; color: var(--texto); font-variant-numeric: tabular-nums;
+  background: var(--tarjeta); border: 1px solid var(--borde);
+  border-radius: 10px; padding: .22rem .55rem; font-size: .95rem; text-align: center; min-width: 3.1rem;
+}
+.e-pos small { font-weight: 500; color: var(--suave); font-size: .75rem; }
+
+.actualizado { text-align: center; color: var(--suave); font-size: .78rem; }
+
+/* ---------- Página de equipo ---------- */
+.volver { display: inline-block; margin: 1rem 0 .75rem; text-decoration: none; font-size: .9rem; font-weight: 600; }
+.cabecera-equipo {
+  --c: var(--morado);
+  display: flex; gap: .9rem; align-items: center;
+  margin-bottom: 1rem; padding: 1rem 1.1rem;
+  border-radius: var(--radio);
+  background: color-mix(in srgb, var(--c) 10%, var(--tarjeta));
+  border: 1px solid color-mix(in srgb, var(--c) 25%, var(--borde));
+}
+.cabecera-equipo img { width: 52px; height: 52px; flex: none; }
+.cabecera-equipo > div { flex: 1; min-width: 0; }
+.cabecera-equipo h1 { font-size: 1.25rem; }
+.cab-pos {
+  flex: none; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  width: 3.6rem; height: 3.6rem; border-radius: 14px;
+  background: var(--c); color: #fff; line-height: 1;
+}
+.cab-pos b { font-size: 1.35rem; font-variant-numeric: tabular-nums; }
+.cab-pos small { font-size: .68rem; opacity: .85; margin-top: .2rem; }
+
+.partidos { list-style: none; margin: 0; padding: 0; }
+.partido { padding: .6rem 0; position: relative; }
+.partido + .partido { border-top: 1px solid var(--borde); }
+.partido.destacado {
+  padding: .8rem .9rem; margin: 0 0 .4rem;
+  border-radius: 12px; background: var(--morado-claro);
+}
+.partido.destacado + .partido { border-top: 0; }
+.partido.destacado .p-fecha { font-size: 1.05rem; }
+.p-cuando {
+  display: inline-block; margin-bottom: .2rem;
+  font-size: .7rem; font-weight: 750; text-transform: uppercase; letter-spacing: .05em;
+  color: #fff; background: var(--morado); border-radius: 6px; padding: .08rem .4rem;
+}
+.p-fecha { font-weight: 650; font-size: .95rem; }
+.p-fecha::first-letter { text-transform: uppercase; }
+.p-jor { margin-left: .5rem; font-weight: 500; font-size: .72rem; color: var(--suave); background: var(--fondo); border-radius: 6px; padding: .05rem .35rem; vertical-align: 1px; }
+.p-rival { margin-top: .12rem; }
+.p-lugar-tipo { color: var(--suave); font-size: .82rem; }
+.p-lugar { font-size: .82rem; color: var(--suave); margin-top: .15rem; }
+.p-lugar a { color: inherit; text-decoration-color: color-mix(in srgb, var(--suave) 50%, transparent); }
+.res { font-weight: 750; margin-left: .35rem; padding: .06rem .45rem; border-radius: 6px; background: var(--fondo); font-variant-numeric: tabular-nums; }
+.res.gana { color: var(--verde); background: color-mix(in srgb, var(--verde) 14%, var(--tarjeta)); }
+.res.pierde { color: var(--rojo); background: color-mix(in srgb, var(--rojo) 12%, var(--tarjeta)); }
+
+.tabla-scroll { overflow-x: auto; margin: 0 -.35rem; }
+.clasif { width: 100%; border-collapse: collapse; font-size: .87rem; font-variant-numeric: tabular-nums; }
+.clasif th, .clasif td { padding: .45rem .35rem; text-align: center; white-space: nowrap; }
+.clasif th { color: var(--suave); font-weight: 600; font-size: .75rem; text-transform: uppercase; letter-spacing: .04em; border-bottom: 1px solid var(--borde); }
+.clasif tbody tr:nth-child(even) td { background: color-mix(in srgb, var(--fondo) 55%, var(--tarjeta)); }
+.clasif td:nth-child(2), .clasif th:nth-child(2) { text-align: left; white-space: normal; }
+.clasif td:nth-child(3) { font-weight: 750; }
+.clasif tr.nuestro td { background: var(--morado-claro) !important; font-weight: 750; color: var(--morado); }
+.clasif tr.nuestro td:first-child { border-radius: 8px 0 0 8px; }
+.clasif tr.nuestro td:last-child { border-radius: 0 8px 8px 0; }
+.fuente { margin: .8rem 0 0; font-size: .84rem; }
+
+.botones { display: flex; flex-wrap: wrap; gap: .5rem; }
+.boton {
+  display: inline-flex; align-items: center; gap: .3rem; padding: .62rem .95rem; border-radius: 11px;
+  background: var(--morado); color: #fff; text-decoration: none; font-weight: 650; font-size: .9rem;
+}
+.boton.secundario { background: var(--morado-claro); color: var(--morado); }
+button.boton { border: 0; font: inherit; font-weight: 650; font-size: .9rem; cursor: pointer; }
+@media (prefers-color-scheme: dark) { .boton:not(.secundario) { color: #1d1923; } .p-cuando, .e-cuando { color: #1d1923; } }
+
+.ayuda { margin-top: .9rem; font-size: .9rem; border-top: 1px solid var(--borde); padding-top: .7rem; }
+.ayuda + .ayuda { margin-top: .2rem; }
+.ayuda summary { cursor: pointer; color: var(--morado); font-weight: 650; }
+.ayuda ol { padding-left: 1.2rem; margin: .6rem 0; }
+.ayuda li { margin-bottom: .4rem; }
+.ayuda p { color: var(--suave); margin: 0; }
+
+footer { margin-top: 1.6rem; text-align: center; color: var(--suave); font-size: .76rem; }
+
+@media (max-width: 560px) {
+  .clasif .extra { display: none; }
+}

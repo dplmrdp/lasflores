@@ -59,6 +59,9 @@ Todo está en `config.json`:
   quieres que aparezca la dirección, añádela aquí por pabellón, por ejemplo
   `"PABELLÓN ENTRETORRES": "C/ Ejemplo 1, Dos Hermanas"`; se mostrará en la web y en los calendarios.
 
+- `tema` (opcional): `"v2"` activa el diseño nuevo (`style-v2.css`). Sin esta línea se usa el original
+  (`style.css`). La vista previa del diseño v2 siempre está en `/preview/`.
+
 ## Archivos
 
 | Archivo | Qué es |

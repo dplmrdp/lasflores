@@ -2,6 +2,7 @@
 //   node scripts/actualizar.js --imd        → descarga el IMD y guarda data/imd.json        (en el PC)
 //   node scripts/actualizar.js --federado   → descarga el federado y guarda data/federado.json (en GitHub)
 //   node scripts/actualizar.js --web [dir]  → genera la web en `dir` (por defecto, _site) con los datos guardados
+//                                  (añadir --tema v2 para usar otro diseño; por defecto, el de config.json)
 // Se pueden combinar. Si una descarga falla, se conservan los datos anteriores de esa fuente.
 
 const fs = require("fs");
@@ -135,7 +136,8 @@ function volcar(fuente) {
   if (args.has("--web")) {
     const i = process.argv.indexOf("--web");
     const destino = path.resolve(RAIZ, process.argv[i + 1] && !process.argv[i + 1].startsWith("--") ? process.argv[i + 1] : "_site");
-    const n = construirWeb(destino, RAIZ, datos, cfg);
+    const t = process.argv.indexOf("--tema");
+    const n = construirWeb(destino, RAIZ, datos, cfg, t > 0 ? { tema: process.argv[t + 1] || "" } : {});
     log(`✅ Web generada en ${path.relative(RAIZ, destino) || "."}: ${n.equipos} equipos, ${n.calendarios} calendarios.`);
   }
 
