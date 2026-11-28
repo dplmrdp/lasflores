@@ -19,7 +19,7 @@ const args = new Set(process.argv.slice(2));
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36";
 const dormir = ms => new Promise(r => setTimeout(r, ms));
 
-class Bloqueado extends Error {}
+class Bloqueado extends Error { constructor(m) { super(m); this.name = "Bloqueado"; } }
 let ultimaRespuesta = null; // para diagnóstico si algo falla
 
 // Cliente HTTP con pausa mínima entre peticiones al mismo servidor.
@@ -117,8 +117,12 @@ function volcar(fuente) {
     const ultimo = datos.federado ? Date.parse(datos.federado.actualizado) : 0;
     if (args.has("--forzar") || Date.now() - ultimo > horas * 3600e3) {
       try {
-        const fed = await recogerFederado(crearHttp((cfg.federado.pausaSegundos ?? 4) * 1000), cfg.federado, log);
-        datos.federado = { actualizado: new Date().toISOString(), ...fed };
+        const fed = await recogerFederado(crearHttp((cfg.federado.pausaSegundos ?? 5) * 1000), cfg.federado, log, datos.federado);
+        const { incompleto, ...resto } = fed;
+        // Si se ha quedado a medias, se guarda lo nuevo pero sin actualizar la fecha,
+        // para que la próxima ejecución lo vuelva a intentar.
+        datos.federado = { ...resto, actualizado: incompleto ? (datos.federado?.actualizado || new Date(0).toISOString()) : new Date().toISOString() };
+        if (incompleto) { errores++; volcar("federado"); }
       } catch (e) {
         errores++;
         log(`❌ Federado: ${e.message}. Se mantienen los datos anteriores.`);

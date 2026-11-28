@@ -8,7 +8,8 @@
   "federado": {
     "filtro": "LAS FLORES",
     "horasMinimas": 6,
-    "pausaSegundos": 4,
+    "pausaSegundos": 5,
+    "diasRedescubrir": 7,
     "competiciones": [
       "https://favoley.net/publico/seccion.php?seccion=competicion&id=1274",
       "https://favoley.net/publico/seccion.php?seccion=competicion&id=1260",
