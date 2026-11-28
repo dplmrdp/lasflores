@@ -6,15 +6,15 @@ jobs:
   diag:
     runs-on: ubuntu-latest
     steps:
-      - name: tests
+      - name: free ES proxies
         run: |
           U=https://imd.sevilla.org/apps/jjddmm_resultados/resultados.php
           D='opc=2&provisional=1&com=&dis=&busqueda=lfs&idequipo=&jor='
-          t(){ echo "=== $1"; shift; curl -sS -m 25 -o /tmp/o -w "code=%{http_code} size=%{size_download} ip=%{remote_ip}\n" "$@" ; grep -o "LFS [A-Z ]*" /tmp/o | sort -u | head -3; }
-          echo "A:"; dig +short imd.sevilla.org A; echo "AAAA:"; dig +short imd.sevilla.org AAAA
-          t "https ipv4" -4 -d "$D" $U || true
-          t "https ipv6" -6 -d "$D" $U || true
-          t "http" -d "$D" http://imd.sevilla.org/apps/jjddmm_resultados/resultados.php || true
-          t "old proxy" -x http://51.178.73.63:8080 -d "$D" $U || true
-          t "www.sevilla.org control" https://www.sevilla.org/ || true
-          echo "=== runner ip"; curl -sS -m 10 https://ipinfo.io/json || true
+          curl -sS -m 20 "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&country=es&protocol=http,socks4,socks5&proxy_format=protocolipport&format=text&timeout=10000" > list.txt || true
+          curl -sS -m 20 "https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/countries/ES/data.txt" >> list.txt || true
+          sort -u list.txt | grep -E '^(http|socks)' > l.txt; wc -l l.txt
+          ok=0
+          for p in $(head -60 l.txt); do
+            if curl -sS -m 12 -x "$p" -d "$D" $U -o o.html 2>/dev/null && grep -q "LFS TORRE" o.html; then echo "OK $p"; ok=$((ok+1)); else echo "no $p"; fi
+          done
+          echo "TOTAL OK: $ok"
