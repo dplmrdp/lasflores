@@ -2302,7 +2302,7 @@
      "local": "C.D. ADRIANO",
      "visitante": "LAS FLORES SEVILLA",
      "resultado": "",
-     "lugar": "Sevilla"
+     "lugar": "CENTRO DEPORTIVO PINO MONTANO (Sevilla)"
     },
     {
      "jornada": 10,
@@ -2408,7 +2408,7 @@
      "local": "C.D. ADRIANO",
      "visitante": "LAS FLORES SEVILLA",
      "resultado": "",
-     "lugar": "Sevilla"
+     "lugar": "CENTRO DEPORTIVO PINO MONTANO (Sevilla)"
     }
    ],
    "ultimos": [
@@ -4028,7 +4028,7 @@
      "local": "CV CIUDAD DE MÁLAGA",
      "visitante": "LAS FLORES SEVILLA",
      "resultado": "",
-     "lugar": "Málaga"
+     "lugar": "COMPLEJO DEPORTIVO UNIVERSITARIO MALAGA (Málaga)"
     },
     {
      "jornada": 11,
@@ -4041,7 +4041,7 @@
      "local": "LAS FLORES SEVILLA",
      "visitante": "SIERRA ELVIRA",
      "resultado": "",
-     "lugar": "Sevilla"
+     "lugar": "CENTRO DEPORTIVO MENDIGORRIA (Sevilla)"
     },
     {
      "jornada": 12,
@@ -4054,7 +4054,7 @@
      "local": "LAS FLORES SEVILLA",
      "visitante": "FUNDACIÓN CAJASOL ANDALUCÍA 1AF",
      "resultado": "",
-     "lugar": "Sevilla"
+     "lugar": "CENTRO DEPORTIVO MENDIGORRIA (Sevilla)"
     },
     {
      "jornada": 14,
@@ -4067,7 +4067,7 @@
      "local": "AL-BAYYANA ROQUETAS",
      "visitante": "LAS FLORES SEVILLA",
      "resultado": "",
-     "lugar": "El Parador"
+     "lugar": "C.D.U. JUAN GONZALEZ FERNANDEZ (El Parador)"
     },
     {
      "jornada": 15,
@@ -4080,7 +4080,7 @@
      "local": "LAS FLORES SEVILLA",
      "visitante": "AKUMAL SPORT NUTRITION CVSA",
      "resultado": "",
-     "lugar": "Sevilla"
+     "lugar": "CENTRO DEPORTIVO MENDIGORRIA (Sevilla)"
     },
     {
      "jornada": 16,
@@ -4093,7 +4093,7 @@
      "local": "GRANAVOLEY ESPAGRUAS",
      "visitante": "LAS FLORES SEVILLA",
      "resultado": "",
-     "lugar": "Ogíjares"
+     "lugar": "CENTRO DEPORTIVO JIRO (Ogíjares)"
     },
     {
      "jornada": 17,
@@ -4106,7 +4106,7 @@
      "local": "LAS FLORES SEVILLA",
      "visitante": "VOLEIBOL SAN PEDRO",
      "resultado": "",
-     "lugar": "Sevilla"
+     "lugar": "CENTRO DEPORTIVO MENDIGORRIA (Sevilla)"
     },
     {
      "jornada": 18,
@@ -4119,7 +4119,7 @@
      "local": "3STEVOLEY AIRZONE",
      "visitante": "LAS FLORES SEVILLA",
      "resultado": "",
-     "lugar": "Torre de Benagalbón"
+     "lugar": "PABELLÓN DEPORTIVO RUBÉN RUZAFA (Torre de Benagalbón)"
     },
     {
      "jornada": 19,
@@ -4132,7 +4132,7 @@
      "local": "LAS FLORES SEVILLA",
      "visitante": "ACADEMIA VC ISONDA",
      "resultado": "",
-     "lugar": "Sevilla"
+     "lugar": "CENTRO DEPORTIVO MENDIGORRIA (Sevilla)"
     },
     {
      "jornada": 20,
@@ -4145,7 +4145,7 @@
      "local": "CDU ATARFE 1AF",
      "visitante": "LAS FLORES SEVILLA",
      "resultado": "",
-     "lugar": "Atarfe"
+     "lugar": "PABELLÓN POLIDEPORTIVO MUNICIPAL 1º DE MAYO ATARFE (Atarfe)"
     },
     {
      "jornada": 21,
@@ -4199,7 +4199,7 @@
      "local": "CV CIUDAD DE MÁLAGA",
      "visitante": "LAS FLORES SEVILLA",
      "resultado": "",
-     "lugar": "Málaga"
+     "lugar": "COMPLEJO DEPORTIVO UNIVERSITARIO MALAGA (Málaga)"
     },
     {
      "jornada": 11,
@@ -4212,7 +4212,7 @@
      "local": "LAS FLORES SEVILLA",
      "visitante": "SIERRA ELVIRA",
      "resultado": "",
-     "lugar": "Sevilla"
+     "lugar": "CENTRO DEPORTIVO MENDIGORRIA (Sevilla)"
     }
    ],
    "ultimos": [
@@ -4700,7 +4700,58 @@
   "1|FUNDACION CAJASOL ANDALUCIA 1AF|CV CIUDAD DE MALAGA|9|2026-11-29|12:00": "PABELLÓN ENTRETORRES – Central (Dos Hermanas)",
   "1|LAS FLORES SEVILLA|CDU ATARFE 1AF|9|2026-11-29|12:00": "CENTRO DEPORTIVO MENDIGORRIA (Sevilla)",
   "1|GRANAVOLEY ESPAGRUAS|VOLEIBOL SAN PEDRO|9|2026-11-29|13:00": "CENTRO DEPORTIVO JIRO (Ogíjares)",
-  "1|AKUMAL SPORT NUTRITION CVSA|3STEVOLEY AIRZONE|9|2026-11-29|13:00": "Complejo deportivo Rafael Machado Villar (Armilla)"
+  "1|AKUMAL SPORT NUTRITION CVSA|3STEVOLEY AIRZONE|9|2026-11-29|13:00": "Complejo deportivo Rafael Machado Villar (Armilla)",
+  "1|CV CIUDAD DE MALAGA|LAS FLORES SEVILLA|10|2026-12-12|11:00": "COMPLEJO DEPORTIVO UNIVERSITARIO MALAGA (Málaga)",
+  "1|3STEVOLEY AIRZONE|GRANAVOLEY ESPAGRUAS|10|2026-12-12|17:00": "PABELLÓN DEPORTIVO RUBÉN RUZAFA (Torre de Benagalbón)",
+  "1|ACADEMIA VC ISONDA|AKUMAL SPORT NUTRITION CVSA|10|2026-12-13|10:30": "INSTALACIONES DEPORTIVAS EL NARANJO (Córdoba)",
+  "1|SIERRA ELVIRA|FUNDACION CAJASOL ANDALUCIA 1AF|10|2026-12-13|12:45": "PABELLÓN MUNICIPAL DE LAS GABIAS (Las Gabias)",
+  "1|CDU ATARFE 1AF|AL-BAYYANA ROQUETAS|10|2026-12-13|13:00": "PABELLÓN POLIDEPORTIVO MUNICIPAL 1º DE MAYO ATARFE (Atarfe)",
+  "1306|C.D. ADRIANO|LAS FLORES SEVILLA|9|2026-12-19|11:30": "CENTRO DEPORTIVO PINO MONTANO (Sevilla)",
+  "1|3STEVOLEY AIRZONE|VOLEIBOL SAN PEDRO|11|2026-12-19|17:00": "PABELLÓN DEPORTIVO RUBÉN RUZAFA (Torre de Benagalbón)",
+  "1|AL-BAYYANA ROQUETAS|CV CIUDAD DE MALAGA|11|2026-12-19|18:00": "PABELLÓN DE DEP. INFANTA CRISTINA (Roquetas de Mar)",
+  "1|AKUMAL SPORT NUTRITION CVSA|CDU ATARFE 1AF|11|2026-12-19|20:00": "Complejo deportivo Rafael Machado Villar (Armilla)",
+  "1|GRANAVOLEY ESPAGRUAS|ACADEMIA VC ISONDA|11|2026-12-20|10:30": "CENTRO DEPORTIVO JIRO (Ogíjares)",
+  "1|LAS FLORES SEVILLA|SIERRA ELVIRA|11|2026-12-20|12:00": "CENTRO DEPORTIVO MENDIGORRIA (Sevilla)",
+  "1|AL-BAYYANA ROQUETAS|SIERRA ELVIRA|12|2027-01-16|18:00": "PABELLÓN DE DEP. INFANTA CRISTINA (Roquetas de Mar)",
+  "1|VOLEIBOL SAN PEDRO|ACADEMIA VC ISONDA|12|2027-01-16|18:30": "POLIDEPORTIVO SERGIO SCARIOLO – P3 (San Pedro de Alcántara)",
+  "1|AKUMAL SPORT NUTRITION CVSA|CV CIUDAD DE MALAGA|12|2027-01-16|20:00": "Complejo deportivo Rafael Machado Villar (Armilla)",
+  "1|LAS FLORES SEVILLA|FUNDACION CAJASOL ANDALUCIA 1AF|12|2027-01-17|12:00": "CENTRO DEPORTIVO MENDIGORRIA (Sevilla)",
+  "1|GRANAVOLEY ESPAGRUAS|CDU ATARFE 1AF|12|2027-01-17|13:30": "CENTRO DEPORTIVO JIRO (Ogíjares)",
+  "1|AL-BAYYANA ROQUETAS|LAS FLORES SEVILLA|14|2027-01-30|18:00": "C.D.U. JUAN GONZALEZ FERNANDEZ (El Parador)",
+  "1|VOLEIBOL SAN PEDRO|CV CIUDAD DE MALAGA|14|2027-01-30|18:00": "POLIDEPORTIVO SERGIO SCARIOLO (San Pedro de Alcántara)",
+  "1|AKUMAL SPORT NUTRITION CVSA|FUNDACION CAJASOL ANDALUCIA 1AF|14|2027-01-30|20:00": "Complejo deportivo Rafael Machado Villar (Armilla)",
+  "1|3STEVOLEY AIRZONE|CDU ATARFE 1AF|14|2027-01-31|13:00": "PABELLÓN DEPORTIVO RUBÉN RUZAFA (Torre de Benagalbón)",
+  "1|GRANAVOLEY ESPAGRUAS|SIERRA ELVIRA|14|2027-01-31|13:00": "CENTRO DEPORTIVO JIRO (Ogíjares)",
+  "1|CV CIUDAD DE MALAGA|3STEVOLEY AIRZONE|15|2027-02-06|11:00": "COMPLEJO DEPORTIVO UNIVERSITARIO MALAGA (Málaga)",
+  "1|LAS FLORES SEVILLA|AKUMAL SPORT NUTRITION CVSA|15|2027-02-07|12:00": "CENTRO DEPORTIVO MENDIGORRIA (Sevilla)",
+  "1|FUNDACION CAJASOL ANDALUCIA 1AF|GRANAVOLEY ESPAGRUAS|15|2027-02-07|12:00": "PABELLÓN ENTRETORRES – Central (Dos Hermanas)",
+  "1|SIERRA ELVIRA|VOLEIBOL SAN PEDRO|15|2027-02-07|12:45": "PABELLÓN MUNICIPAL DE LAS GABIAS (Las Gabias)",
+  "1|CDU ATARFE 1AF|ACADEMIA VC ISONDA|15|2027-02-07|13:00": "PABELLÓN POLIDEPORTIVO MUNICIPAL 1º DE MAYO ATARFE (Atarfe)",
+  "1|3STEVOLEY AIRZONE|SIERRA ELVIRA|16|2027-02-13|17:00": "PABELLÓN DEPORTIVO RUBÉN RUZAFA (Torre de Benagalbón)",
+  "1|VOLEIBOL SAN PEDRO|FUNDACION CAJASOL ANDALUCIA 1AF|16|2027-02-13|18:30": "POLIDEPORTIVO SERGIO SCARIOLO – P3 (San Pedro de Alcántara)",
+  "1|AKUMAL SPORT NUTRITION CVSA|AL-BAYYANA ROQUETAS|16|2027-02-13|20:00": "Complejo deportivo Rafael Machado Villar (Armilla)",
+  "1|ACADEMIA VC ISONDA|CV CIUDAD DE MALAGA|16|2027-02-14|10:30": "INSTALACIONES DEPORTIVAS EL NARANJO (Córdoba)",
+  "1|GRANAVOLEY ESPAGRUAS|LAS FLORES SEVILLA|16|2027-02-14|13:30": "CENTRO DEPORTIVO JIRO (Ogíjares)",
+  "1|CV CIUDAD DE MALAGA|CDU ATARFE 1AF|17|2027-02-20|11:00": "COMPLEJO DEPORTIVO UNIVERSITARIO MALAGA (Málaga)",
+  "1|AL-BAYYANA ROQUETAS|GRANAVOLEY ESPAGRUAS|17|2027-02-20|18:00": "C.D.U. JUAN GONZALEZ FERNANDEZ (El Parador)",
+  "1|LAS FLORES SEVILLA|VOLEIBOL SAN PEDRO|17|2027-02-21|12:00": "CENTRO DEPORTIVO MENDIGORRIA (Sevilla)",
+  "1|FUNDACION CAJASOL ANDALUCIA 1AF|3STEVOLEY AIRZONE|17|2027-02-21|12:00": "PABELLÓN ENTRETORRES – Central (Dos Hermanas)",
+  "1|SIERRA ELVIRA|ACADEMIA VC ISONDA|17|2027-02-21|12:45": "PABELLÓN MUNICIPAL DE LAS GABIAS (Las Gabias)",
+  "1|3STEVOLEY AIRZONE|LAS FLORES SEVILLA|18|2027-02-27|17:00": "PABELLÓN DEPORTIVO RUBÉN RUZAFA (Torre de Benagalbón)",
+  "1|VOLEIBOL SAN PEDRO|AL-BAYYANA ROQUETAS|18|2027-02-27|18:30": "POLIDEPORTIVO SERGIO SCARIOLO – P3 (San Pedro de Alcántara)",
+  "1|ACADEMIA VC ISONDA|FUNDACION CAJASOL ANDALUCIA 1AF|18|2027-02-28|10:30": "INSTALACIONES DEPORTIVAS EL NARANJO (Córdoba)",
+  "1|GRANAVOLEY ESPAGRUAS|AKUMAL SPORT NUTRITION CVSA|18|2027-02-28|12:30": "CENTRO DEPORTIVO JIRO (Ogíjares)",
+  "1|CDU ATARFE 1AF|SIERRA ELVIRA|18|2027-02-28|13:00": "PABELLÓN POLIDEPORTIVO MUNICIPAL 1º DE MAYO ATARFE (Atarfe)",
+  "1|AL-BAYYANA ROQUETAS|3STEVOLEY AIRZONE|19|2027-03-06|18:00": "PABELLÓN DE DEP. INFANTA CRISTINA (Roquetas de Mar)",
+  "1|AKUMAL SPORT NUTRITION CVSA|VOLEIBOL SAN PEDRO|19|2027-03-06|20:00": "Complejo deportivo Rafael Machado Villar (Armilla)",
+  "1|FUNDACION CAJASOL ANDALUCIA 1AF|CDU ATARFE 1AF|19|2027-03-07|12:00": "PABELLÓN ENTRETORRES – Central (Dos Hermanas)",
+  "1|LAS FLORES SEVILLA|ACADEMIA VC ISONDA|19|2027-03-07|12:00": "CENTRO DEPORTIVO MENDIGORRIA (Sevilla)",
+  "1|SIERRA ELVIRA|CV CIUDAD DE MALAGA|19|2027-03-07|12:45": "PABELLÓN MUNICIPAL DE LAS GABIAS (Las Gabias)",
+  "1|CV CIUDAD DE MALAGA|FUNDACION CAJASOL ANDALUCIA 1AF|20|2027-03-13|11:00": "COMPLEJO DEPORTIVO UNIVERSITARIO MALAGA (Málaga)",
+  "1|3STEVOLEY AIRZONE|AKUMAL SPORT NUTRITION CVSA|20|2027-03-13|17:00": "PABELLÓN DEPORTIVO RUBÉN RUZAFA (Torre de Benagalbón)",
+  "1|VOLEIBOL SAN PEDRO|GRANAVOLEY ESPAGRUAS|20|2027-03-13|18:30": "POLIDEPORTIVO SERGIO SCARIOLO (San Pedro de Alcántara)",
+  "1|CDU ATARFE 1AF|LAS FLORES SEVILLA|20|2027-03-14|10:00": "PABELLÓN POLIDEPORTIVO MUNICIPAL 1º DE MAYO ATARFE (Atarfe)",
+  "1|ACADEMIA VC ISONDA|AL-BAYYANA ROQUETAS|20|2027-03-14|10:30": "INSTALACIONES DEPORTIVAS EL NARANJO (Córdoba)"
  },
  "gruposIds": {
   "1": {
@@ -4872,5 +4923,19 @@
    }
   }
  },
- "actualizado": "2026-11-28T11:10:59.029Z"
+ "consultadas": {
+  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=55&jornada=7": "2026-11-28T11:42:40.390Z",
+  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14&jornada=10": "2026-11-28T11:42:45.416Z",
+  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=55&jornada=9": "2026-11-28T11:42:50.495Z",
+  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14&jornada=11": "2026-11-28T11:42:55.421Z",
+  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14&jornada=12": "2026-11-28T11:43:00.372Z",
+  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14&jornada=14": "2026-11-28T11:43:05.165Z",
+  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14&jornada=15": "2026-11-28T11:43:10.488Z",
+  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14&jornada=16": "2026-11-28T11:43:15.379Z",
+  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14&jornada=17": "2026-11-28T11:43:20.164Z",
+  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14&jornada=18": "2026-11-28T11:43:25.183Z",
+  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14&jornada=19": "2026-11-28T11:43:30.283Z",
+  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14&jornada=20": "2026-11-28T11:43:35.174Z"
+ },
+ "actualizado": "2026-11-28T11:43:35.175Z"
 }
