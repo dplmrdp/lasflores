@@ -71,8 +71,8 @@ function leerUrl(u) {
   return { id: +q.get("id"), grupo: q.get("grupo") ? +q.get("grupo") : null, fase: q.get("fase") ? +q.get("fase") : null };
 }
 
-// Federado con las páginas de impresión de favoley.net: por cada competición, una petición trae
-// las clasificaciones de todos sus grupos y otra el calendario completo (2 peticiones por competición).
+// Federado con la página de impresión de favoley.net (modo=todo): una sola petición por competición
+// trae las clasificaciones y los calendarios completos de todos sus grupos.
 // `previo`: datos de la ejecución anterior, para conservar las competiciones que no se lleguen a
 // descargar si favoley.net activa su verificación anti-consultas.
 async function recogerFederado(http, cfg, log = console.log, previo = null) {
@@ -84,15 +84,15 @@ async function recogerFederado(http, cfg, log = console.log, previo = null) {
 
   for (const id of ids) {
     try {
-      const imp = modo => `${FAV_IMPRIMIR}?id_competicion=${id}&modo=${modo}`;
-      const htmlCla = await http.get(imp("clasificacion"));
-      const titulo = L.favImpTitulo(htmlCla);
-      const secciones = L.favImpClasificaciones(htmlCla)
+      // modo=todo: clasificaciones y calendarios de todos los grupos en una sola página.
+      const html = await http.get(`${FAV_IMPRIMIR}?id_competicion=${id}&modo=todo`);
+      const titulo = L.favImpTitulo(html);
+      const secciones = L.favImpClasificaciones(html)
         .map(c => ({ ...c, nuestros: c.clasificacion.filas.map(f => f[1]).filter(n => L.norm(n).includes(filtro)) }))
         .filter(c => c.nuestros.length);
       if (!secciones.length) { log(`  aviso: ${titulo || "competición " + id}: ningún equipo "${cfg.filtro}"`); continue; }
 
-      const calendarios = new Map(L.favImpCalendarios(await http.get(imp("calendario"))).map(c => [c.clave, c.partidos]));
+      const calendarios = new Map(L.favImpCalendarios(html).filter(c => c.partidos.length).map(c => [c.clave, c.partidos]));
 
       // Cada equipo, en su sección; si aparece en varias (fases sucesivas), en la que tiene
       // el partido más reciente.

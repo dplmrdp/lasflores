@@ -15,8 +15,9 @@ los datos se descargan **desde el PC**: `actualizar.cmd` descarga los datos, reg
 GitHub, y GitHub Pages la publica. Una tarea programada de Windows lo lanza al iniciar sesión y a las 8,
 12, 16 y 20 h; si el PC estaba apagado, se ejecuta al encenderlo.
 
-Para no saturar favoley.net se usan sus páginas de impresión: dos peticiones por competición
-(clasificaciones y calendario de todos los grupos), como mucho cada 6 horas y con pausas entre ellas. Si alguna web falla o activa su verificación anti-consultas, se conservan los datos
+Para no saturar favoley.net se usa su página de impresión (`modo=todo`): una petición por competición
+trae clasificaciones y calendarios de todos los grupos. El pabellón de los próximos partidos se consulta
+aparte, solo para los partidos con fecha en los próximos días, y se recuerda. Si alguna web falla o activa su verificación anti-consultas, se conservan los datos
 anteriores y se vuelve a intentar en la siguiente ejecución.
 
 ## Puesta en marcha (una sola vez)
