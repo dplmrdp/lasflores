@@ -1,310 +1,104 @@
-/* ========================================================================
-   INDEX — DISEÑO MINIMALISTA TIPO APP (principal)
-   ======================================================================== */
+:root {
+  --morado: #5b2a86;
+  --morado-claro: #efe7f7;
+  --texto: #1d1b20;
+  --suave: #6b6573;
+  --fondo: #f6f4f8;
+  --borde: #e6e1ec;
+  --verde: #1f7a3f;
+  --rojo: #b3261e;
+}
+
+* { box-sizing: border-box; }
 
 body {
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial;
   margin: 0;
-  padding: 1rem;
-  background: #f7f8f9;
-  color: #222;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+  line-height: 1.4;
 }
 
-.container {
-  max-width: 760px;
-  margin: 0 auto;
-}
+.contenedor { max-width: 760px; margin: 0 auto; padding: 1rem 1rem 2rem; }
 
-h1 {
-  font-size: 1.7rem;
-  font-weight: 700;
-  text-align: center;
-  margin-bottom: 1.2rem;
-  color: #111;
-}
+a { color: var(--morado); }
 
-/* -------------------------------------------------------
-   Tarjeta de categoría (Alevín, Infantil, Cadete…)
-   ------------------------------------------------------- */
-.category-block {
-  background: white;
-  padding: 1rem 1.2rem;
-  margin-bottom: 1.1rem;
+h1 { margin: 0; font-size: 1.5rem; }
+h2 { margin: 0 0 .75rem; font-size: 1.1rem; }
+h3 { margin: 1rem 0 .4rem; font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: var(--suave); }
+h2 + h3 { margin-top: 0; }
+
+.meta { margin: .25rem 0 0; color: var(--suave); font-size: .9rem; }
+.vacio { color: var(--suave); margin: 0; }
+
+/* Portada */
+.portada { text-align: center; margin: .5rem 0 1.25rem; }
+.portada img { width: 56px; height: 56px; }
+
+.tarjeta {
+  background: #fff;
+  border: 1px solid var(--borde);
   border-radius: 14px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
-}
-
-.category-title {
-  font-size: 1.25rem;
-  font-weight: 700;
-  margin: 0 0 0.8rem 0;
-  color: #111;
-}
-
-/* -------------------------------------------------------
-   Competición dentro de cada categoría
-   FEDERADO / IMD
-   ------------------------------------------------------- */
-.competition {
-  margin-bottom: 0.9rem;
-}
-
-.competition-title {
-  font-size: 0.95rem;
-  font-weight: 600;
-  color: #0073ff;
-  margin: 0 0 0.45rem 0;
-}
-
-/* -------------------------------------------------------
-   Lista de equipos
-   ------------------------------------------------------- */
-
-.team-list {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 0.45rem;
-}
-
-.team-item {
-  display: flex;
-  align-items: center;
-  gap: 0.55rem;
-  background: #f9fafb;
-  padding: 0.55rem 0.7rem;
-  border-radius: 10px;
-  border: 1px solid #ededed;
-}
-
-.team-icon {
-  width: 28px;
-  height: 28px;
-  object-fit: contain;
-}
-
-.team-link {
-  font-size: 0.96rem;
-  font-weight: 600;
-  color: #111;
-  text-decoration: none;
-}
-
-/* Hover solo en desktop */
-@media (hover: hover) {
-  .team-item:hover {
-    background: #eef4ff;
-    border-color: #cfe0ff;
-  }
-}
-
-/* ========================================================================
-   EQUIPOS — PÁGINAS INDIVIDUALES /equipos/<slug>.html
-   (Mantengo tu estilo pero lo ordené y suavicé para combinar con el nuevo)
-   ======================================================================== */
-
-.team-page {
-  max-width: 760px;
-  margin: 0 auto;
-  padding: 1rem;
-}
-
-/* Volver */
-.volver {
-  display: inline-block;
+  padding: 1rem 1.1rem;
   margin-bottom: 1rem;
-  color: #0073ff;
-  text-decoration: none;
-  font-size: 0.9rem;
 }
 
-/* Header */
-.team-header {
-  display: flex;
-  gap: 0.9rem;
-  align-items: center;
-  margin-bottom: 1.4rem;
+/* Lista de equipos */
+.equipos { list-style: none; margin: 0; padding: 0; }
+.equipos li + li { border-top: 1px solid var(--borde); }
+.equipo {
+  display: flex; align-items: center; gap: .75rem;
+  padding: .6rem .25rem; text-decoration: none; color: inherit;
 }
-
-.team-page-icon {
-  width: 72px;
-  height: 72px;
-  object-fit: contain;
+.equipo:hover { background: var(--morado-claro); border-radius: 8px; }
+.equipo img { width: 34px; height: 34px; flex: none; }
+.e-texto { display: flex; flex-direction: column; min-width: 0; flex: 1; }
+.e-nombre { font-weight: 600; }
+.e-prox { font-size: .85rem; color: var(--suave); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.e-pos {
+  flex: none; font-weight: 700; color: var(--morado);
+  background: var(--morado-claro); border-radius: 999px; padding: .2rem .6rem; font-size: .95rem;
 }
+.e-pos small { font-weight: 400; color: var(--suave); }
 
-.team-header-text h1 {
-  margin: 0;
-  font-size: 1.35rem;
-  font-weight: 700;
+.actualizado { text-align: center; color: var(--suave); font-size: .8rem; }
+
+/* Página de equipo */
+.volver { display: inline-block; margin-bottom: .75rem; text-decoration: none; font-size: .9rem; }
+.cabecera-equipo { display: flex; gap: .9rem; align-items: center; margin-bottom: 1rem; }
+.cabecera-equipo img { width: 54px; height: 54px; flex: none; }
+
+.partidos { list-style: none; margin: 0; padding: 0; }
+.partido { padding: .55rem 0; }
+.partido + .partido { border-top: 1px solid var(--borde); }
+.p-fecha { font-weight: 600; font-size: .95rem; text-transform: capitalize; }
+.p-jor { margin-left: .5rem; font-weight: 400; font-size: .75rem; color: var(--suave); background: var(--fondo); border-radius: 6px; padding: .05rem .35rem; }
+.p-rival { margin-top: .1rem; }
+.p-lugar-tipo { color: var(--suave); font-size: .85rem; }
+.p-lugar { font-size: .82rem; color: var(--suave); margin-top: .1rem; }
+.res { font-weight: 700; margin-left: .35rem; padding: .05rem .45rem; border-radius: 6px; background: var(--fondo); }
+.res.gana { color: var(--verde); background: #e5f4ea; }
+.res.pierde { color: var(--rojo); background: #fbe9e7; }
+
+.tabla-scroll { overflow-x: auto; }
+.clasif { width: 100%; border-collapse: collapse; font-size: .88rem; }
+.clasif th, .clasif td { padding: .4rem .35rem; text-align: center; white-space: nowrap; }
+.clasif th { color: var(--suave); font-weight: 600; border-bottom: 1px solid var(--borde); }
+.clasif td:nth-child(2), .clasif th:nth-child(2) { text-align: left; white-space: normal; }
+.clasif td:nth-child(3) { font-weight: 700; }
+.clasif tr.nuestro td { background: var(--morado-claro); font-weight: 700; color: var(--morado); }
+.fuente { margin: .75rem 0 0; font-size: .85rem; }
+
+.botones { display: flex; flex-wrap: wrap; gap: .5rem; }
+.boton {
+  display: inline-block; padding: .6rem .9rem; border-radius: 10px;
+  background: var(--morado); color: #fff; text-decoration: none; font-weight: 600; font-size: .92rem;
 }
+.boton.secundario { background: var(--morado-claro); color: var(--morado); }
 
-.team-header-text .meta {
-  margin-top: 0.2rem;
-  color: #666;
-  font-size: 0.9rem;
+footer { margin-top: 1.5rem; text-align: center; color: var(--suave); font-size: .78rem; }
+
+@media (max-width: 560px) {
+  .clasif .extra { display: none; }
+  h1 { font-size: 1.3rem; }
 }
-
-/* Clasificación */
-table.clasificacion {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 0.9rem;
-  margin: 0.6rem 0 1.2rem;
-}
-
-table.clasificacion th {
-  background: #f0f2f4;
-  padding: 6px;
-  font-weight: 700;
-  font-size: 0.82rem;
-  border-bottom: 1px solid #ddd;
-}
-
-table.clasificacion td {
-  padding: 6px;
-  border-bottom: 1px solid #eee;
-}
-
-tr.own-team td {
-  font-weight: 700;
-  color: #0073ff;
-}
-
-.boton-subs {
-  background: #0073ff;
-  color: #fff;
-  padding: 0.7rem 1rem;
-  border-radius: 10px;
-  text-decoration: none;
-  display: inline-block;
-  font-weight: 600;
-  margin-top: 0.6rem;
-  text-align: center;
-}
-
-/* Disclaimer */
-.disclaimer {
-  font-size: 0.75rem;
-  color: #555;
-  margin-top: 0.7rem;
-}
-
-/* Ajustes móvil */
-@media (max-width: 520px) {
-  .team-header-text h1 {
-    font-size: 1.2rem;
-  }
-  .team-page-icon {
-    width: 60px;
-    height: 60px;
-  }
-}
-
-/* ==========================================================
-   NUEVO DISEÑO INDEX - ESTILO APP (OPCIÓN A)
-   ========================================================== */
-
-.index-app-container {
-  max-width: 800px;
-  margin: 0 auto;
-  padding: 16px;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto;
-}
-
-.index-title {
-  text-align: center;
-  font-size: 1.8rem;
-  font-weight: 700;
-  margin-bottom: 20px;
-}
-
-/* Tarjetas por categoría */
-.category-card {
-  background: #ffffff;
-  border-radius: 16px;
-  padding: 18px;
-  margin-bottom: 22px;
-  box-shadow: 0 4px 14px rgba(0,0,0,0.06);
-  border: 1px solid rgba(0,0,0,0.05);
-}
-
-.category-card-title {
-  font-size: 1.35rem;
-  margin: 0 0 12px;
-  font-weight: 700;
-  color: #222;
-}
-
-/* Bloque de competición (FEDERADO / IMD) */
-.competition-block {
-  background: #f9fafb;
-  border-radius: 12px;
-  padding: 12px;
-  margin-top: 10px;
-  border: 1px solid #eee;
-}
-
-.competition-block-title {
-  margin: 0 0 10px;
-  font-size: 1.05rem;
-  color: #444;
-  font-weight: 600;
-}
-
-/* Lista tipo app */
-.team-list-simple {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-.team-row {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 8px 4px;
-  border-bottom: 1px solid #efefef;
-}
-
-.team-row:last-child {
-  border-bottom: none;
-}
-
-.team-row-icon {
-  width: 26px;
-  height: 26px;
-  object-fit: contain;
-}
-
-.team-row-name {
-  color: #0a58ca;
-  text-decoration: none;
-  font-size: 0.98rem;
-  font-weight: 600;
-}
-
-/* Mobile */
-@media (max-width: 520px) {
-  .index-title {
-    font-size: 1.5rem;
-  }
-  .category-card {
-    padding: 14px;
-  }
-  .category-card-title {
-    font-size: 1.2rem;
-  }
-  .team-row-name {
-    font-size: 0.92rem;
-  }
-}
-
-.clasificacion-note {
-  margin-top: 0.5rem;
-  font-size: 0.75rem;
-  color: #666;
-  font-style: italic;
-}
-

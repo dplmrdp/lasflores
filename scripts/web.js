@@ -1,0 +1,230 @@
+// scripts/web.js
+// Genera index.html, equipos/*.html y calendarios/*.ics (solo IMD) a partir de data/datos.json.
+
+const fs = require("fs");
+const path = require("path");
+const { norm } = require("./lib.js");
+
+const ORDEN = ["BENJAMIN", "ALEVIN", "INFANTIL", "CADETE", "JUVENIL", "JUNIOR", "SENIOR"];
+const NOMBRE_CAT = { BENJAMIN: "Benjamín", ALEVIN: "Alevín", INFANTIL: "Infantil", CADETE: "Cadete",
+  JUVENIL: "Juvenil", JUNIOR: "Júnior", SENIOR: "Sénior" };
+const DIAS = ["dom", "lun", "mar", "mié", "jue", "vie", "sáb"];
+const MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
+
+const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+function fechaLarga(p) {
+  if (!p.fecha) return "Fecha por confirmar";
+  const [y, m, d] = p.fecha.split("-").map(Number);
+  const dia = DIAS[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
+  return `${dia} ${d} ${MESES[m - 1]}${p.hora && p.hora !== "00:00" ? " · " + p.hora : ""}`;
+}
+
+function fechaActualizado(iso) {
+  if (!iso) return "—";
+  return new Date(iso).toLocaleString("es-ES", { timeZone: "Europe/Madrid", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+}
+
+function icono(nombre) {
+  const n = norm(nombre);
+  for (const [k, f] of [["MORADO", "morado"], ["AMARILLO", "amarillo"], ["PURPURA", "purpura"], ["ALBERO", "albero"]])
+    if (n.includes(k)) return `calendarios/icons/flores-${f}.svg`;
+  return "calendarios/icons/flores.svg";
+}
+
+function rival(p, nombre) {
+  const local = norm(p.local) === norm(nombre);
+  return { rival: local ? p.visitante : p.local, casa: local };
+}
+
+// Resultado visto desde nuestro equipo: "G 3-1" / "P 0-3".
+function resultadoPropio(p, nombre) {
+  const m = (p.resultado || "").match(/(\d+)\s*-\s*(\d+)/);
+  if (!m) return { txt: p.resultado, clase: "" };
+  const local = norm(p.local) === norm(nombre);
+  const nos = +(local ? m[1] : m[2]), ellos = +(local ? m[2] : m[1]);
+  return { txt: `${nos}-${ellos}`, clase: nos > ellos ? "gana" : nos < ellos ? "pierde" : "" };
+}
+
+function posicion(eq) {
+  const f = eq.clasificacion?.filas?.find(r => norm(r[1]) === norm(eq.nombre));
+  return f ? { pos: f[0], de: eq.clasificacion.filas.length } : null;
+}
+
+// ------------------------------------------------------------------ ICS
+
+function icsTexto(s) { return String(s || "").replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n"); }
+function plegar(linea) {
+  const out = []; let resto = [...linea]; // por caracteres, sin partir emojis ni tildes
+  while (Buffer.byteLength(resto.join("")) > 74) {
+    let n = 74; while (Buffer.byteLength(resto.slice(0, n).join("")) > 74) n--;
+    out.push(resto.slice(0, n).join("")); resto = [" ", ...resto.slice(n)];
+  }
+  out.push(resto.join(""));
+  return out.join("\r\n");
+}
+
+const VTIMEZONE = [
+  "BEGIN:VTIMEZONE", "TZID:Europe/Madrid",
+  "BEGIN:DAYLIGHT", "TZOFFSETFROM:+0100", "TZOFFSETTO:+0200", "TZNAME:CEST", "DTSTART:19700329T020000", "RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU", "END:DAYLIGHT",
+  "BEGIN:STANDARD", "TZOFFSETFROM:+0200", "TZOFFSETTO:+0100", "TZNAME:CET", "DTSTART:19701025T030000", "RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU", "END:STANDARD",
+  "END:VTIMEZONE"];
+
+function ics(eq) {
+  const ahora = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d+Z$/, "Z");
+  const L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Las Flores//Calendarios IMD//ES", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
+    `X-WR-CALNAME:${icsTexto(eq.nombre + " (IMD)")}`, "X-WR-TIMEZONE:Europe/Madrid", ...VTIMEZONE];
+  for (const p of eq.partidos || []) {
+    if (!p.fecha) continue;
+    const d = p.fecha.replace(/-/g, "");
+    const uid = `imd-${eq.id}-j${p.jornada}-${norm(p.local + "-" + p.visitante).replace(/[^A-Z0-9]+/g, "")}@lasflores`;
+    L.push("BEGIN:VEVENT", `UID:${uid}`, `DTSTAMP:${ahora}`);
+    if (p.hora && p.hora !== "00:00") {
+      const [h, m] = p.hora.split(":").map(Number);
+      const fin = Math.min(h * 60 + m + 90, 23 * 60 + 59); // sin pasar de medianoche
+      L.push(`DTSTART;TZID=Europe/Madrid:${d}T${p.hora.replace(":", "")}00`,
+        `DTEND;TZID=Europe/Madrid:${d}T${String(Math.floor(fin / 60) % 24).padStart(2, "0")}${String(fin % 60).padStart(2, "0")}00`);
+    } else {
+      const sig = new Date(Date.parse(p.fecha + "T12:00:00Z") + 864e5).toISOString().slice(0, 10).replace(/-/g, "");
+      L.push(`DTSTART;VALUE=DATE:${d}`, `DTEND;VALUE=DATE:${sig}`);
+    }
+    const desc = [`Jornada ${p.jornada ?? "?"}`, p.resultado && `Resultado: ${p.resultado}`, p.obs && `Obs.: ${p.obs}`].filter(Boolean).join("\n");
+    L.push(`SUMMARY:${icsTexto(`🏐 ${p.local} vs ${p.visitante}${p.resultado ? ` (${p.resultado})` : ""}`)}`,
+      `LOCATION:${icsTexto(p.lugar || "Por confirmar")}`, `DESCRIPTION:${icsTexto(desc)}`, "END:VEVENT");
+  }
+  L.push("END:VCALENDAR");
+  return L.map(plegar).join("\r\n") + "\r\n";
+}
+
+// ------------------------------------------------------------------ HTML
+
+function pagina(titulo, cuerpo, raiz = "") {
+  return `<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(titulo)}</title>
+<link rel="icon" href="${raiz}calendarios/icons/flores.svg">
+<link rel="stylesheet" href="${raiz}style.css">
+</head>
+<body>
+<div class="contenedor">
+${cuerpo}
+<footer>Datos del IMD de Sevilla y de la Federación Andaluza de Voleibol. Los horarios pueden cambiar: consulta siempre la información oficial del club.</footer>
+</div>
+</body>
+</html>
+`;
+}
+
+function listaPartidos(partidos, nombre, jugados) {
+  if (!partidos?.length) return `<p class="vacio">${jugados ? "Aún no hay resultados." : "No hay partidos programados."}</p>`;
+  return `<ul class="partidos">${partidos.map(p => {
+    const { rival: r, casa } = rival(p, nombre);
+    const res = jugados ? resultadoPropio(p, nombre) : null;
+    return `<li class="partido">
+  <div class="p-fecha">${esc(fechaLarga(p))}${p.jornada ? `<span class="p-jor">J${p.jornada}</span>` : ""}</div>
+  <div class="p-rival"><span class="p-lugar-tipo">${casa ? "vs" : "en"}</span> ${esc(r)}${res ? ` <span class="res ${res.clase}">${esc(res.txt)}</span>` : ""}</div>
+  ${!jugados && p.lugar ? `<div class="p-lugar">📍 ${esc(p.lugar)}</div>` : ""}
+</li>`;
+  }).join("")}</ul>`;
+}
+
+function tablaClasificacion(eq) {
+  const c = eq.clasificacion;
+  if (!c?.filas?.length) return `<p class="vacio">Clasificación no disponible todavía.</p>`;
+  // Columnas que se muestran: posición, equipo, puntos, PJ, PG, PP (el resto, ocultas en móvil).
+  const idx = n => c.cabecera.findIndex(h => norm(h) === n);
+  const principales = [0, 1, idx("PTS") >= 0 ? idx("PTS") : idx("PUNTOS"), idx("PJ"), idx("PG"), idx("PP")].filter(i => i >= 0);
+  const extra = c.cabecera.map((_, i) => i).filter(i => !principales.includes(i));
+  const cols = [...principales, ...extra];
+  return `<div class="tabla-scroll"><table class="clasif">
+<thead><tr>${cols.map(i => `<th class="${extra.includes(i) ? "extra" : ""}">${esc(c.cabecera[i])}</th>`).join("")}</tr></thead>
+<tbody>${c.filas.map(f => `<tr class="${norm(f[1]) === norm(eq.nombre) ? "nuestro" : ""}">${cols.map(i => `<td class="${extra.includes(i) ? "extra" : ""}">${esc(f[i])}</td>`).join("")}</tr>`).join("")}</tbody>
+</table></div>`;
+}
+
+function paginaEquipo(eq, cfg) {
+  const fuente = eq.fuente === "imd" ? "IMD · Juegos Deportivos Municipales" : "Federado";
+  let suscribir = "";
+  if (eq.fuente === "imd") {
+    const url = new URL(`calendarios/${eq.slug}.ics`, cfg.web).href;
+    const webcal = url.replace(/^https?:/, "webcal:");
+    suscribir = `<section class="tarjeta">
+  <h2>Calendario</h2>
+  <p>Suscríbete y los partidos aparecerán en tu calendario; se actualizan solos.</p>
+  <div class="botones">
+    <a class="boton" href="${esc(webcal)}">📅 Suscribirse (iPhone / Outlook)</a>
+    <a class="boton secundario" href="https://calendar.google.com/calendar/render?cid=${encodeURIComponent(webcal)}">Añadir a Google Calendar</a>
+  </div>
+</section>`;
+  }
+  const cuerpo = `<a class="volver" href="../index.html">← Todos los equipos</a>
+<header class="cabecera-equipo">
+  <img src="../${icono(eq.nombre)}" alt="">
+  <div><h1>${esc(eq.nombre)}</h1><p class="meta">${esc(fuente)}<br>${esc(eq.competicion)}</p></div>
+</header>
+<section class="tarjeta"><h2>Próximos partidos</h2>${listaPartidos(eq.proximos, eq.nombre, false)}</section>
+<section class="tarjeta"><h2>Últimos resultados</h2>${listaPartidos(eq.ultimos, eq.nombre, true)}</section>
+<section class="tarjeta"><h2>Clasificación</h2>${tablaClasificacion(eq)}<p class="fuente"><a href="${esc(eq.enlace)}" target="_blank" rel="noopener">Ver en la web oficial ↗</a></p></section>
+${suscribir}`;
+  return pagina(`${eq.nombre} · ${NOMBRE_CAT[eq.categoria] || ""}`, cuerpo, "../");
+}
+
+function filaIndice(eq) {
+  const pos = posicion(eq);
+  const prox = eq.proximos?.[0];
+  const r = prox && rival(prox, eq.nombre);
+  const linea = prox ? `${fechaLarga(prox)} · ${r.casa ? "vs" : "en"} ${r.rival}` : "Sin partidos programados";
+  return `<li><a class="equipo" href="equipos/${eq.slug}.html">
+  <img src="${icono(eq.nombre)}" alt="">
+  <span class="e-texto"><span class="e-nombre">${esc(eq.nombre)}</span><span class="e-prox">${esc(linea)}</span></span>
+  ${pos ? `<span class="e-pos" title="Posición en la clasificación">${esc(pos.pos)}º<small>/${pos.de}</small></span>` : ""}
+</a></li>`;
+}
+
+function paginaIndice(datos) {
+  const todos = [...(datos.imd?.equipos || []), ...(datos.federado?.equipos || [])];
+  const secciones = ORDEN.filter(c => todos.some(e => e.categoria === c)).map(c => {
+    const bloque = (fuente, titulo) => {
+      const lista = todos.filter(e => e.categoria === c && e.fuente === fuente).sort((a, b) => a.nombre.localeCompare(b.nombre, "es"));
+      return lista.length ? `<h3>${titulo}</h3><ul class="equipos">${lista.map(filaIndice).join("")}</ul>` : "";
+    };
+    return `<section class="tarjeta categoria"><h2>${NOMBRE_CAT[c]}</h2>${bloque("federado", "Federado")}${bloque("imd", "IMD")}</section>`;
+  }).join("\n");
+  const cuerpo = `<header class="portada">
+  <img src="calendarios/icons/flores.svg" alt="">
+  <h1>C.D. Las Flores Sevilla</h1>
+  <p class="meta">Calendarios, próximos partidos y clasificaciones</p>
+</header>
+${secciones || `<p class="vacio">Todavía no hay datos.</p>`}
+<p class="actualizado">Actualizado · IMD: ${esc(fechaActualizado(datos.imd?.actualizado))} · Federado: ${esc(fechaActualizado(datos.federado?.actualizado))}</p>`;
+  return pagina("C.D. Las Flores Sevilla · Calendarios", cuerpo);
+}
+
+// ------------------------------------------------------------------ escritura
+
+function construirWeb(raiz, datos, cfg) {
+  const dirEq = path.join(raiz, "equipos"), dirCal = path.join(raiz, "calendarios");
+  fs.mkdirSync(dirEq, { recursive: true }); fs.mkdirSync(dirCal, { recursive: true });
+  const equipos = [...(datos.imd?.equipos || []), ...(datos.federado?.equipos || [])];
+
+  const paginas = new Set(), calendarios = new Set();
+  for (const eq of equipos) {
+    fs.writeFileSync(path.join(dirEq, eq.slug + ".html"), paginaEquipo(eq, cfg));
+    paginas.add(eq.slug + ".html");
+    if (eq.fuente === "imd") {
+      fs.writeFileSync(path.join(dirCal, eq.slug + ".ics"), ics(eq));
+      calendarios.add(eq.slug + ".ics");
+    }
+  }
+  // Borrar páginas y calendarios de equipos que ya no existen.
+  for (const f of fs.readdirSync(dirEq)) if (f.endsWith(".html") && !paginas.has(f)) fs.unlinkSync(path.join(dirEq, f));
+  for (const f of fs.readdirSync(dirCal)) if (f.endsWith(".ics") && !calendarios.has(f)) fs.unlinkSync(path.join(dirCal, f));
+
+  fs.writeFileSync(path.join(raiz, "index.html"), paginaIndice(datos));
+  return { equipos: equipos.length, calendarios: calendarios.size };
+}
+
+module.exports = { construirWeb, ics };

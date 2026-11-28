@@ -1,14 +1,13 @@
 {
-  "name": "cadete-morado",
-  "version": "1.0.0",
-  "description": "Actualización automática del calendario del equipo C.D. Las Flores Sevilla Morado",
-  "main": "scripts/update_calendars.js",
-  "type": "commonjs",
-  "scripts": {
-    "update": "node scripts/update_calendars.js"
+  "name": "lasflores-calendarios",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Calendarios IMD y clasificaciones federadas del C.D. Las Flores Sevilla",
+  "engines": {
+    "node": ">=18"
   },
-  "dependencies": {
-    "cheerio": "0.22.0",
-    "node-fetch": "^2.6.7"
+  "scripts": {
+    "actualizar": "node scripts/actualizar.js",
+    "web": "node scripts/actualizar.js --solo-web"
   }
 }
