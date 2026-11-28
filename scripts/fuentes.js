@@ -134,9 +134,11 @@ async function recogerFederado(http, cfg, log = console.log, previo = null) {
     }
   }
   let pabellones = previo?.pabellones || {};
+  // Jornadas consultadas para pabellones (solo las de los últimos días).
+  const consultadas = Object.fromEntries(Object.entries(previo?.consultadas || {}).filter(([, f]) => Date.now() - Date.parse(f) < 7 * 864e5));
   if (!incompleto) {
     try {
-      pabellones = await completarPabellones(http, out, pabellones, gruposIds, cfg, log);
+      pabellones = await completarPabellones(http, out, pabellones, gruposIds, cfg, log, consultadas);
     } catch (e) {
       if (e.name !== "Bloqueado") throw e;
       log(`  ⚠ pabellones: ${e.message} (se completarán en la próxima ejecución)`);
@@ -148,7 +150,7 @@ async function recogerFederado(http, cfg, log = console.log, previo = null) {
     delete x._comp; delete x._clave;
   }
   log(`Federado: ${out.length} equipos${incompleto ? " (algunos con datos anteriores)" : ""}`);
-  return { equipos: out, incompleto, pabellones, gruposIds };
+  return { equipos: out, incompleto, pabellones, gruposIds, consultadas };
 }
 
 // Las páginas de impresión solo dan la localidad. El pabellón está en la vista normal del calendario,
@@ -159,29 +161,39 @@ function clavePartido(x) {
   return [x._comp ?? "", L.norm(x.local), L.norm(x.visitante), x.jornada, x.fecha, x.hora].join("|");
 }
 
-async function completarPabellones(http, equipos, pabellones, gruposIds, cfg, log) {
+async function completarPabellones(http, equipos, pabellones, gruposIds, cfg, log, consultadas = {}) {
   const hoy = hoyISO();
-  const limite = new Date(Date.parse(hoy) + (cfg.diasPabellon ?? 10) * 864e5).toISOString().slice(0, 10);
-  const pendientes = [];
-  for (const eq of equipos) for (const x of eq.proximos || []) {
-    if (!x._comp || !x.fecha || x.fecha < hoy || x.fecha > limite) continue;
-    if (!pabellones[clavePartido(x)]) pendientes.push(x);
+  // Todos los partidos con fecha (jugados y por jugar) cuyo pabellón aún no se conoce.
+  const vistos = new Set(), pendientes = [];
+  for (const eq of equipos) for (const x of eq.partidos || eq.proximos || []) {
+    if (!x._comp || !x.fecha) continue;
+    const k = clavePartido(x);
+    if (pabellones[k] || vistos.has(k)) continue;
+    vistos.add(k); pendientes.push(x);
   }
-  // Olvidar pabellones de partidos de hace más de 60 días (que no crezca sin fin).
-  const corte = new Date(Date.parse(hoy) - 60 * 864e5).toISOString().slice(0, 10);
+  // Olvidar pabellones de partidos de hace más de un año (que no crezca sin fin).
+  const corte = new Date(Date.parse(hoy) - 365 * 864e5).toISOString().slice(0, 10);
   const vigentes = {};
   for (const [k, v] of Object.entries(pabellones)) if ((k.split("|")[4] || "") >= corte) vigentes[k] = v;
   pabellones = vigentes;
-  if (!pendientes.length) return pabellones;
+
+  // Prioridad: primero los próximos (los más cercanos antes), luego los ya jugados (los más recientes antes).
+  const dist = x => Math.abs(Date.parse(x.fecha) - Date.parse(hoy)) + (x.fecha < hoy ? 1e12 : 0);
+  pendientes.sort((a, b) => dist(a) - dist(b));
 
   // Una petición por grupo y jornada: trae todos los partidos de esa jornada con su pabellón.
+  // Como mucho `maxConsultasPabellon` por ejecución; el resto, en las siguientes.
+  const max = cfg.maxConsultasPabellon ?? 12;
   const peticiones = new Map();
   for (const x of pendientes) {
     const mapa = gruposIds[x._comp]?.mapa || {};
     const g = mapa[x._clave] || mapa["*"];
     if (!g) continue;
     const url = `${FAV_BASE}&id=${x._comp}&vista=calendario&grupo=${g.grupo}&fase=${g.fase}&jornada=${x.jornada}`;
+    // Si esa jornada ya se consultó hace poco sin encontrar el partido, no insistir cada vez.
+    if (consultadas[url] && Date.now() - Date.parse(consultadas[url]) < 3 * 864e5 && x.fecha < hoy) continue;
     if (!peticiones.has(url)) peticiones.set(url, x._comp);
+    if (peticiones.size >= max) break;
   }
   let nuevos = 0;
   for (const [url, comp] of peticiones) {
@@ -191,8 +203,10 @@ async function completarPabellones(http, equipos, pabellones, gruposIds, cfg, lo
       if (!pabellones[k]) nuevos++;
       pabellones[k] = m.lugar;
     }
+    consultadas[url] = new Date().toISOString();
   }
-  log(`  pabellones: ${peticiones.size} consultas, ${nuevos} nuevos`);
+  const faltan = pendientes.filter(x => !pabellones[clavePartido(x)]).length;
+  if (peticiones.size || faltan) log(`  pabellones: ${peticiones.size} consultas, ${nuevos} nuevos, faltan ${faltan}`);
   return pabellones;
 }
 

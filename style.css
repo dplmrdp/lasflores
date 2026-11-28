@@ -78,6 +78,7 @@ h2 + h3 { margin-top: 0; }
 .p-rival { margin-top: .1rem; }
 .p-lugar-tipo { color: var(--suave); font-size: .85rem; }
 .p-lugar { font-size: .82rem; color: var(--suave); margin-top: .1rem; }
+.p-lugar a { color: inherit; }
 .res { font-weight: 700; margin-left: .35rem; padding: .05rem .45rem; border-radius: 6px; background: var(--fondo); }
 .res.gana { color: var(--verde); background: #e5f4ea; }
 .res.pierde { color: var(--rojo); background: #fbe9e7; }

@@ -55,6 +55,10 @@ Todo está en `config.json`:
 - `colores`: color del icono de cada equipo (por ejemplo `"TORRE DEL ORO": "morado"`). Colores disponibles:
   `morado`, `amarillo`, `purpura`, `albero`, `granate`, `verde`, `naranja`, `turquesa`, `rojo`, `rosa`, `gris`, `azul`.
 
+- `direcciones` (opcional): favoley.net solo publica el pabellón, la pista y la localidad, no la calle. Si
+  quieres que aparezca la dirección, añádela aquí por pabellón, por ejemplo
+  `"PABELLÓN ENTRETORRES": "C/ Ejemplo 1, Dos Hermanas"`; se mostrará en la web y en los calendarios.
+
 ## Archivos
 
 | Archivo | Qué es |

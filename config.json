@@ -10,6 +10,7 @@
     "LA ALAMEDA": "naranja",
     "PLAZA ESPAÑA": "turquesa"
   },
+  "direcciones": {},
   "imd": {
     "busqueda": "LFS",
     "prefijo": "LFS ",
@@ -19,7 +20,6 @@
     "filtro": "LAS FLORES",
     "horasMinimas": 6,
     "pausaSegundos": 5,
-    "diasPabellon": 10,
     "competiciones": [
       "https://favoley.net/publico/seccion.php?seccion=competicion&id=1274",
       "https://favoley.net/publico/seccion.php?seccion=competicion&id=1260",
@@ -29,6 +29,7 @@
       "https://favoley.net/publico/seccion.php?seccion=competicion&id=1338",
       "https://favoley.net/publico/seccion.php?seccion=competicion&id=1",
       "https://favoley.net/publico/seccion.php?seccion=competicion&id=1366"
-    ]
+    ],
+    "maxConsultasPabellon": 12
   }
 }

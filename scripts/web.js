@@ -36,7 +36,15 @@ function fechaActualizado(iso) {
 }
 
 // Color del icono: primero los nombres de config.json ("colores"), luego el color del propio nombre.
-let COLORES = {};
+let COLORES = {}, DIRECCIONES = {};
+
+// Lugar del partido con la dirección de config.json ("direcciones") si el pabellón está en la lista.
+function lugarCompleto(lugar) {
+  if (!lugar) return "";
+  const n = norm(lugar);
+  const d = Object.entries(DIRECCIONES).find(([k]) => n.includes(norm(k)));
+  return d ? `${lugar} · ${d[1]}` : lugar;
+}
 function icono(nombre) {
   const n = norm(nombre);
   const conf = Object.entries(COLORES).find(([k]) => n.includes(norm(k)));
@@ -110,7 +118,7 @@ function ics(eq) {
     const desc = [`${eq.competicion}`, `Jornada ${p.jornada ?? "?"}`, !p.fecha && "Fecha y hora por confirmar",
       p.resultado && `Resultado: ${p.resultado}`, p.obs && `Obs.: ${p.obs}`].filter(Boolean).join("\n");
     L.push(`SUMMARY:${icsTexto(`🏐 ${p.local} vs ${p.visitante}${p.resultado ? ` (${p.resultado})` : !p.fecha ? " (por confirmar)" : ""}`)}`,
-      `LOCATION:${icsTexto(p.lugar || "Por confirmar")}`, `DESCRIPTION:${icsTexto(desc)}`, "END:VEVENT");
+      `LOCATION:${icsTexto(lugarCompleto(p.lugar) || "Por confirmar")}`, `DESCRIPTION:${icsTexto(desc)}`, "END:VEVENT");
   }
   L.push("END:VCALENDAR");
   return L.map(plegar).join("\r\n") + "\r\n";
@@ -146,7 +154,7 @@ function listaPartidos(partidos, nombre, jugados) {
     return `<li class="partido">
   <div class="p-fecha">${esc(fechaLarga(p))}${p.jornada ? `<span class="p-jor">J${p.jornada}</span>` : ""}</div>
   <div class="p-rival"><span class="p-lugar-tipo">${casa ? "vs" : "en"}</span> ${esc(r)}${res ? ` <span class="res ${res.clase}">${esc(res.txt)}</span>` : ""}</div>
-  ${!jugados && p.lugar ? `<div class="p-lugar">📍 ${esc(p.lugar)}</div>` : ""}
+  ${!jugados && p.lugar ? `<div class="p-lugar">📍 <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(lugarCompleto(p.lugar))}" target="_blank" rel="noopener">${esc(lugarCompleto(p.lugar))}</a></div>` : ""}
 </li>`;
   }).join("")}</ul>`;
 }
@@ -261,6 +269,7 @@ ${secciones || `<p class="vacio">Todavía no hay datos.</p>`}
 // Genera la web completa en `destino` (se vacía antes), copiando style.css e iconos desde `raiz`.
 function construirWeb(destino, raiz, datos, cfg) {
   COLORES = cfg.colores || {};
+  DIRECCIONES = cfg.direcciones || {};
   fs.rmSync(destino, { recursive: true, force: true });
   const dirEq = path.join(destino, "equipos"), dirCal = path.join(destino, "calendarios");
   fs.mkdirSync(dirEq, { recursive: true });
