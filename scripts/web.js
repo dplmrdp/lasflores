@@ -152,8 +152,12 @@ function pagina(titulo, cuerpo, raiz = "") {
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(titulo)}</title>
 <link rel="icon" href="${raiz}calendarios/icons/flores.svg">
-<link rel="stylesheet" href="${raiz}style${v2() ? "-v2" : ""}.css?v=${VERSION_CSS}">${v2() ? `
-<meta name="theme-color" content="#5b2a86">` : ""}
+<link rel="manifest" href="${raiz}manifest.webmanifest">
+<link rel="apple-touch-icon" href="${raiz}calendarios/icons/app-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Las Flores">
+<link rel="stylesheet" href="${raiz}style${v2() ? "-v2" : ""}.css?v=${VERSION_CSS}">
+<meta name="theme-color" content="#5b2a86">
 </head>
 <body>
 <div class="contenedor">
@@ -284,6 +288,25 @@ function paginaIndice(datos) {
   <h1>C.D. Las Flores Sevilla</h1>
   <p class="meta">Calendarios, próximos partidos y clasificaciones</p>
 </header>
+<details class="ayuda tarjeta instalar">
+  <summary>📲 Guardar esta web como app en el móvil</summary>
+  <p>Así tendrás un icono en la pantalla de inicio y se abrirá a pantalla completa, como una app.</p>
+  <h4>iPhone o iPad</h4>
+  <ol>
+    <li>Abre esta página en <b>Safari</b>.</li>
+    <li>Pulsa el botón <b>Compartir</b> (el cuadrado con una flecha hacia arriba, abajo en el centro o arriba a la derecha).</li>
+    <li>Desliza hacia abajo y pulsa <b>Añadir a pantalla de inicio</b>.</li>
+    <li>Pulsa <b>Añadir</b>.</li>
+  </ol>
+  <h4>Android</h4>
+  <ol>
+    <li>Abre esta página en <b>Chrome</b>.</li>
+    <li>Pulsa el menú <b>⋮</b> (arriba a la derecha).</li>
+    <li>Pulsa <b>Añadir a pantalla de inicio</b> o <b>Instalar aplicación</b>.</li>
+    <li>Pulsa <b>Instalar</b> o <b>Añadir</b>.</li>
+  </ol>
+  <p>La app muestra siempre los datos más recientes de esta web.</p>
+</details>
 ${nav}
 ${secciones || `<p class="vacio">Todavía no hay datos.</p>`}
 <p class="actualizado">Actualizado · IMD: ${esc(fechaActualizado(datos.imd?.actualizado))} · Federado: ${esc(fechaActualizado(datos.federado?.actualizado))}</p>`;
@@ -317,6 +340,12 @@ function construirWeb(destino, raiz, datos, cfg, opciones = {}) {
     }
   }
   fs.writeFileSync(path.join(destino, "index.html"), paginaIndice(datos));
+  // Para poder guardar la web como app en el móvil.
+  fs.writeFileSync(path.join(destino, "manifest.webmanifest"), JSON.stringify({
+    name: "C.D. Las Flores Sevilla · Calendarios", short_name: "Las Flores",
+    start_url: "./", scope: "./", display: "standalone", background_color: "#f5f3f8", theme_color: "#5b2a86",
+    icons: [192, 512].map(n => ({ src: `calendarios/icons/app-${n}.png`, sizes: `${n}x${n}`, type: "image/png", purpose: "any" }))
+  }, null, 1));
   fs.writeFileSync(path.join(destino, ".nojekyll"), "");
   return { equipos: equipos.length, calendarios: calendarios.size };
 }

@@ -112,3 +112,11 @@ footer { margin-top: 1.5rem; text-align: center; color: var(--suave); font-size:
   .clasif .extra { display: none; }
   h1 { font-size: 1.3rem; }
 }
+
+/* Bloque "Guardar como app" */
+.instalar { padding: .75rem 1.1rem; margin-bottom: 1rem; }
+.instalar summary { cursor: pointer; color: var(--morado); font-weight: 600; }
+.instalar h4 { margin: .8rem 0 .2rem; font-size: .9rem; }
+.instalar ol { padding-left: 1.2rem; margin: .3rem 0; font-size: .9rem; }
+.instalar li { margin-bottom: .25rem; }
+.instalar p { color: var(--suave); font-size: .88rem; margin: .5rem 0 0; }
