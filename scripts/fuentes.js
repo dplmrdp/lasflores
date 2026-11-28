@@ -177,8 +177,8 @@ async function completarPabellones(http, equipos, pabellones, gruposIds, cfg, lo
   for (const [k, v] of Object.entries(pabellones)) if ((k.split("|")[4] || "") >= corte) vigentes[k] = v;
   pabellones = vigentes;
 
-  // Prioridad: primero los próximos (los más cercanos antes), luego los ya jugados (los más recientes antes).
-  const dist = x => Math.abs(Date.parse(x.fecha) - Date.parse(hoy)) + (x.fecha < hoy ? 1e12 : 0);
+  // Prioridad: los partidos más cercanos a hoy (jugados o por jugar) antes; a igual distancia, el futuro.
+  const dist = x => Math.abs(Date.parse(x.fecha) - Date.parse(hoy)) + (x.fecha < hoy ? 1 : 0);
   pendientes.sort((a, b) => dist(a) - dist(b));
 
   // Una petición por grupo y jornada: trae todos los partidos de esa jornada con su pabellón.
