@@ -71,46 +71,52 @@ function leerUrl(u) {
 
 async function recogerFederado(http, cfg, log = console.log) {
   const filtro = L.norm(cfg.filtro || "LAS FLORES");
-  // Agrupar las URL por competición. Si alguna trae grupo y fase, se usan sólo esas;
-  // si no, se buscan los grupos de la competición en los que aparece el club.
+  // Por competición: los grupos de los enlaces que traen grupo y fase, y además, si hay un enlace
+  // a la competición entera, todos los grupos de esa competición en los que aparece el club.
   const porComp = new Map();
   for (const u of cfg.competiciones) {
     const r = leerUrl(u);
-    if (!porComp.has(r.id)) porComp.set(r.id, []);
-    if (r.grupo && r.fase) porComp.get(r.id).push({ grupo: r.grupo, fase: r.fase });
+    if (!porComp.has(r.id)) porComp.set(r.id, { fijados: [], buscar: false });
+    const c = porComp.get(r.id);
+    if (r.grupo && r.fase) c.fijados.push({ grupo: r.grupo, fase: r.fase });
+    else c.buscar = true;
   }
 
   const hoy = hoyISO();
   const out = [];
-  for (const [id, fijados] of porComp) {
+  for (const [id, { fijados, buscar }] of porComp) {
     const urlComp = `${FAV_BASE}&id=${id}`;
-    let grupos = fijados, titulo = "";
-    const buscar = !fijados.length;
+    let titulo = "";
+    const grupos = [...fijados];
     if (buscar) {
       const portada = await http.get(urlComp);
       titulo = L.favTitulo(portada);
-      grupos = L.favGruposFases(portada);
+      for (const g of L.favGruposFases(portada))
+        if (!grupos.some(x => x.grupo === g.grupo && x.fase === g.fase)) grupos.push({ ...g, buscado: true });
     }
 
     const candidatos = [];
-    for (const { grupo, fase } of grupos) {
+    for (const { grupo, fase, buscado } of grupos) {
       const urlCla = `${urlComp}&vista=clasificacion&grupo=${grupo}&fase=${fase}`;
       const html = await http.get(urlCla);
       titulo = titulo || L.favTitulo(html);
       const cla = L.favClasificacion(html);
       const nuestros = cla ? cla.filas.map(f => f[1]).filter(n => L.norm(n).includes(filtro)) : [];
-      if (!nuestros.length && buscar) continue;
-      if (!nuestros.length) log(`  aviso: ${titulo} grupo ${grupo}/fase ${fase} no tiene equipos "${cfg.filtro}"`);
+      if (!nuestros.length) {
+        if (!buscado) log(`  aviso: ${titulo} grupo ${grupo}/fase ${fase} no tiene equipos "${cfg.filtro}"`);
+        if (buscado) continue;
+      }
       candidatos.push({ grupo, fase, cla, nuestros, nombreFase: L.favNombreFase(html, grupo, fase), urlCla });
     }
-    // Al buscar automáticamente, cada equipo se queda sólo con su fase más reciente.
+    // Si un mismo equipo aparece en varias fases de un mismo grupo (fases sucesivas),
+    // se queda solo con la más reciente.
     const elegidos = [];
     for (const c of candidatos.sort((a, b) => b.fase - a.fase)) {
-      const nuevos = c.nuestros.filter(n => !elegidos.some(e => e.nuestros.includes(n)));
-      if (!buscar || nuevos.length) elegidos.push({ ...c, nuestros: buscar ? nuevos : c.nuestros });
+      const nuevos = c.nuestros.filter(n => !elegidos.some(e => e.grupo === c.grupo && e.nuestros.includes(n)));
+      if (nuevos.length || !c.nuestros.length) elegidos.push({ ...c, nuestros: nuevos });
     }
 
-    for (const c of elegidos) {
+    for (const c of elegidos.filter(c => c.nuestros.length)) {
       const partidos = await partidosFederado(http, `${urlComp}&vista=calendario&grupo=${c.grupo}&fase=${c.fase}`, hoy);
       for (const nombre of c.nuestros) {
         const p = separarPartidos(partidos, nombre, hoy);

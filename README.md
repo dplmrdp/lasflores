@@ -46,9 +46,9 @@ Todo está en `config.json`:
 
 - `imd.busqueda` / `imd.prefijo`: texto con el que se buscan los equipos en el IMD (ahora `LFS`).
   `imd.competicion` vacío = la temporada más reciente.
-- `federado.competiciones`: enlaces de favoley.net. Si el enlace lleva `grupo` y `fase`, se usa ese grupo;
-  si es solo la competición (`...&id=1274`), se buscan los grupos donde aparece `federado.filtro`
-  (`LAS FLORES`).
+- `federado.competiciones`: enlaces de favoley.net. Un enlace a la competición entera (`...&id=1300`)
+  busca todos sus grupos donde aparece `federado.filtro` (`LAS FLORES`). Un enlace con `grupo` y `fase`
+  añade ese grupo concreto aunque el club no aparezca todavía en su clasificación.
 
 ## Archivos
 
