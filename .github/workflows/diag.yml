@@ -6,15 +6,11 @@ jobs:
   diag:
     runs-on: ubuntu-latest
     steps:
-      - name: free ES proxies
+      - name: favoley.net desde GitHub
         run: |
-          U=https://imd.sevilla.org/apps/jjddmm_resultados/resultados.php
-          D='opc=2&provisional=1&com=&dis=&busqueda=lfs&idequipo=&jor='
-          curl -sS -m 20 "https://api.proxyscrape.com/v4/free-proxy-list/get?request=display_proxies&country=es&protocol=http,socks4,socks5&proxy_format=protocolipport&format=text&timeout=10000" > list.txt || true
-          curl -sS -m 20 "https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/countries/ES/data.txt" >> list.txt || true
-          sort -u list.txt | grep -E '^(http|socks)' > l.txt; wc -l l.txt
-          ok=0
-          for p in $(head -60 l.txt); do
-            if curl -sS -m 12 -x "$p" -d "$D" $U -o o.html 2>/dev/null && grep -q "LFS TORRE" o.html; then echo "OK $p"; ok=$((ok+1)); else echo "no $p"; fi
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+          for u in "https://favoley.net/publico/competicion_imprimir.php?id_competicion=1300&modo=todo" "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300"; do
+            echo "=== $u"
+            curl -sS -m 30 -A "$UA" -o o.html -w "code=%{http_code} size=%{size_download}\n" "$u" || echo FALLO
+            grep -o "<title>[^<]*" o.html | head -1; grep -c "cal-print-match" o.html || true; grep -o "LAS FLORES SEVILLA [A-Z]*" o.html | sort -u | head
           done
-          echo "TOTAL OK: $ok"
