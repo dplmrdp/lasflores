@@ -240,3 +240,8 @@ footer { margin-top: 1.6rem; text-align: center; color: var(--suave); font-size:
 .instalar-pop ol { padding-left: 1.2rem; margin: .25rem 0; }
 .instalar-pop li { margin-bottom: .25rem; }
 .instalar-pop p { color: var(--suave); margin: .3rem 0 0; font-size: .82rem; }
+
+.actualizado.arriba { margin: .55rem 0 .1rem; font-size: .74rem; }
+.cabecera-equipo + .actualizado.arriba { margin: -.35rem 0 .6rem; }
+.sello { white-space: nowrap; }
+.sello.viejo { color: var(--rojo); font-weight: 650; }

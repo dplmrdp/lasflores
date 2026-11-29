@@ -85,6 +85,36 @@ function log(m) {
   console.log(linea);
 }
 
+// Red de seguridad frente a respuestas raras de las webs (páginas a medias, cambios puntuales…):
+// - si un equipo viene sin partidos o sin clasificación y antes los tenía, se conservan los anteriores;
+// - si un equipo que estaba deja de aparecer, se mantiene hasta 7 días por si es algo pasajero.
+function protegerEquipos(nuevos, previos = [], clave, fuente) {
+  const ahora = new Date().toISOString();
+  const antes = new Map((previos || []).map(e => [clave(e), e]));
+  const out = nuevos.map(e => {
+    const p = antes.get(clave(e));
+    const r = { ...e, visto: ahora };
+    if (p) {
+      if (!r.partidos?.length && p.partidos?.length) {
+        log(`  ⚠ ${fuente}: ${e.nombre} ha llegado sin partidos; se conservan los anteriores`);
+        Object.assign(r, { partidos: p.partidos, proximos: p.proximos, ultimos: p.ultimos });
+      }
+      if (!r.clasificacion?.filas?.length && p.clasificacion?.filas?.length) {
+        log(`  ⚠ ${fuente}: ${e.nombre} ha llegado sin clasificación; se conserva la anterior`);
+        r.clasificacion = p.clasificacion;
+      }
+    }
+    return r;
+  });
+  const vistos = new Set(out.map(clave));
+  for (const p of previos || []) {
+    if (vistos.has(clave(p))) continue;
+    const dias = (Date.now() - Date.parse(p.visto || ahora)) / 864e5;
+    if (dias < 7) { log(`  ⚠ ${fuente}: ${p.nombre} no aparece hoy; se mantiene (visto hace ${dias.toFixed(1)} días)`); out.push(p); }
+  }
+  return out;
+}
+
 // Guarda la última respuesta recibida en data/diagnostico_<fuente>.html (no se sube a GitHub).
 function volcar(fuente) {
   if (!ultimaRespuesta) return;
@@ -110,6 +140,7 @@ function volcar(fuente) {
   if (args.has("--imd")) {
     try {
       const imd = await recogerImd(crearHttp(800), cfg.imd, log);
+      imd.equipos = protegerEquipos(imd.equipos, datos.imd?.equipos, e => e.id || e.slug, "IMD");
       datos.imd = { actualizado: new Date().toISOString(), ...imd };
       guardar("imd");
     } catch (e) {
@@ -122,6 +153,7 @@ function volcar(fuente) {
   if (args.has("--federado")) {
     try {
       const fed = await recogerFederado(crearHttp((cfg.federado.pausaSegundos ?? 5) * 1000), cfg.federado, log, datos.federado);
+      fed.equipos = protegerEquipos(fed.equipos, datos.federado?.equipos, e => e.slug, "Federado");
       const { incompleto, ...resto } = fed;
       // Si se ha quedado a medias, se guarda lo nuevo pero sin cambiar la fecha de actualización.
       datos.federado = { ...resto, actualizado: incompleto ? (datos.federado?.actualizado || new Date(0).toISOString()) : new Date().toISOString() };

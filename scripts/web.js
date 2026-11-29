@@ -31,8 +31,20 @@ function fechaLarga(p) {
 }
 
 function fechaActualizado(iso) {
-  if (!iso) return "—";
-  return new Date(iso).toLocaleString("es-ES", { timeZone: "Europe/Madrid", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+  if (!iso || iso.startsWith("1970")) return "sin datos";
+  const f = new Date(iso);
+  const dia = f.toLocaleDateString("es-ES", { timeZone: "Europe/Madrid", weekday: "short", day: "numeric", month: "short" });
+  const hora = f.toLocaleTimeString("es-ES", { timeZone: "Europe/Madrid", hour: "2-digit", minute: "2-digit" });
+  return `${dia}, ${hora}`;
+}
+
+// Fecha de última actualización de una fuente, con aviso si lleva demasiado tiempo sin actualizarse.
+const LIMITE_HORAS = { imd: 36, federado: 30 };
+function sello(fuente, iso) {
+  const nombre = fuente === "imd" ? "IMD" : "Federado";
+  const horas = iso ? (Date.now() - Date.parse(iso)) / 36e5 : Infinity;
+  const viejo = horas > LIMITE_HORAS[fuente];
+  return `<span class="sello${viejo ? " viejo" : ""}" title="${viejo ? "Hace tiempo que no se actualiza: los datos pueden no estar al día" : ""}">${viejo ? "⚠ " : ""}${nombre}: ${esc(fechaActualizado(iso))}</span>`;
 }
 
 // Color del icono: primero los nombres de config.json ("colores"), luego el color del propio nombre.
@@ -197,7 +209,7 @@ function tablaClasificacion(eq) {
 </table></div>`;
 }
 
-function paginaEquipo(eq, cfg) {
+function paginaEquipo(eq, cfg, actualizado) {
   const fuente = eq.fuente === "imd" ? "IMD · Juegos Deportivos Municipales" : "Federado";
   let suscribir = "";
   if (eq.partidos?.length) {
@@ -246,6 +258,7 @@ document.querySelectorAll("[data-copiar]").forEach(b => b.addEventListener("clic
   <div><h1>${esc(eq.nombre)}</h1><p class="meta">${esc(fuente)}<br>${esc(eq.competicion)}</p></div>${v2() && posicion(eq) ? `
   <span class="cab-pos"><b>${esc(posicion(eq).pos)}º</b><small>de ${posicion(eq).de}</small></span>` : ""}
 </header>
+<p class="actualizado arriba">Datos actualizados · ${sello(eq.fuente, actualizado)}</p>
 <section class="tarjeta"><h2>Próximos partidos</h2>${listaPartidos(eq.proximos, eq.nombre, false)}${eq.enlaceCalendario ? `<p class="fuente"><a href="${esc(eq.enlaceCalendario)}" target="_blank" rel="noopener">Calendario oficial completo ↗</a></p>` : ""}</section>
 <section class="tarjeta"><h2>Últimos resultados</h2>${listaPartidos(eq.ultimos, eq.nombre, true)}</section>
 <section class="tarjeta"><h2>Clasificación</h2>${tablaClasificacion(eq)}<p class="fuente">
@@ -322,9 +335,10 @@ if (!HTMLElement.prototype.hasOwnProperty("popover")) {
 }
 </script>` : ""}
 ${instalar}
+<p class="actualizado arriba">Actualizado · ${sello("imd", datos.imd?.actualizado)} · ${sello("federado", datos.federado?.actualizado)}</p>
 ${nav}
 ${secciones || `<p class="vacio">Todavía no hay datos.</p>`}
-<p class="actualizado">Actualizado · IMD: ${esc(fechaActualizado(datos.imd?.actualizado))} · Federado: ${esc(fechaActualizado(datos.federado?.actualizado))}</p>`;
+<p class="actualizado">Última actualización · ${sello("imd", datos.imd?.actualizado)} · ${sello("federado", datos.federado?.actualizado)}</p>`;
   return pagina("C.D. Las Flores Sevilla · Calendarios", cuerpo);
 }
 
@@ -347,7 +361,7 @@ function construirWeb(destino, raiz, datos, cfg, opciones = {}) {
 
   const paginas = new Set(), calendarios = new Set();
   for (const eq of equipos) {
-    fs.writeFileSync(path.join(dirEq, eq.slug + ".html"), paginaEquipo(eq, cfg));
+    fs.writeFileSync(path.join(dirEq, eq.slug + ".html"), paginaEquipo(eq, cfg, datos[eq.fuente]?.actualizado));
     paginas.add(eq.slug + ".html");
     if (eq.partidos?.length) {
       fs.writeFileSync(path.join(dirCal, eq.slug + ".ics"), ics(eq));
