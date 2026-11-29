@@ -1,5 +1,4681 @@
 {
- "equipos": [],
+ "equipos": [
+  {
+   "fuente": "federado",
+   "nombre": "LAS FLORES SEVILLA",
+   "categoria": "BENJAMIN",
+   "idCompeticion": 1274,
+   "competicion": "BENJAMIN FEMENINO SEVILLA LIGA PROVINCIAL · LIGA ORO · LIGA REGULAR GRUPO UNICO",
+   "slug": "fed_1274_liga_oro_liga_regular_grupo_unico_las_flores_sevilla",
+   "clasificacion": {
+    "cabecera": [
+     "Pos",
+     "Equipo",
+     "Pts",
+     "PJ",
+     "PG",
+     "PP",
+     "PG3",
+     "PG2",
+     "PP1",
+     "PP0",
+     "SF",
+     "SC",
+     "CS",
+     "PF",
+     "PC",
+     "CP"
+    ],
+    "filas": [
+     [
+      "1",
+      "CD COLEGIO CLARET",
+      "4",
+      "2",
+      "2",
+      "0",
+      "0",
+      "2",
+      "0",
+      "0",
+      "4",
+      "0",
+      "∞",
+      "100",
+      "51",
+      "1,961"
+     ],
+     [
+      "2",
+      "F. CAJASOL ANDALUCÍA VERDE",
+      "3",
+      "2",
+      "1",
+      "1",
+      "0",
+      "1",
+      "1",
+      "0",
+      "2",
+      "2",
+      "1,000",
+      "76",
+      "71",
+      "1,070"
+     ],
+     [
+      "3",
+      "LAS FLORES SEVILLA",
+      "3",
+      "2",
+      "1",
+      "1",
+      "0",
+      "1",
+      "1",
+      "0",
+      "2",
+      "2",
+      "1,000",
+      "71",
+      "86",
+      "0,826"
+     ],
+     [
+      "4",
+      "F. CAJASOL ANDALUCÍA NEGRO",
+      "2",
+      "2",
+      "0",
+      "2",
+      "0",
+      "0",
+      "2",
+      "0",
+      "0",
+      "4",
+      "0,000",
+      "61",
+      "100",
+      "0,610"
+     ],
+     [
+      "5",
+      "C.D. SALESIANOS TRINIDAD",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0,000",
+      "0",
+      "0",
+      "0,000"
+     ],
+     [
+      "6",
+      "CLUB VOLEIBOL UTRERA",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0,000",
+      "0",
+      "0",
+      "0,000"
+     ]
+    ]
+   },
+   "partidos": [
+    {
+     "jornada": 1,
+     "finde": {
+      "desde": "2026-11-28",
+      "hasta": "2026-11-29"
+     },
+     "fecha": "2026-11-27",
+     "hora": "17:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "F. CAJASOL ANDALUCÍA NEGRO",
+     "resultado": "2-0",
+     "lugar": "PABELLÓN ENTRETORRES – P2 (Dos Hermanas)"
+    },
+    {
+     "jornada": 1,
+     "finde": {
+      "desde": "2026-11-28",
+      "hasta": "2026-11-29"
+     },
+     "fecha": "2026-11-27",
+     "hora": "18:00",
+     "local": "F. CAJASOL ANDALUCÍA VERDE",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "2-0",
+     "lugar": "PABELLÓN ENTRETORRES – P1 (Dos Hermanas)"
+    },
+    {
+     "jornada": 3,
+     "finde": {
+      "desde": "2027-01-23",
+      "hasta": "2027-01-24"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "CLUB VOLEIBOL UTRERA",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 3,
+     "finde": {
+      "desde": "2027-01-23",
+      "hasta": "2027-01-24"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "CD COLEGIO CLARET",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 4,
+     "finde": {
+      "desde": "2027-02-07",
+      "hasta": "2027-02-07"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "C.D. SALESIANOS TRINIDAD",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 6,
+     "finde": {
+      "desde": "2027-02-20",
+      "hasta": "2027-02-21"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "CD COLEGIO CLARET",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 6,
+     "finde": {
+      "desde": "2027-02-20",
+      "hasta": "2027-02-21"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "CLUB VOLEIBOL UTRERA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 8,
+     "finde": {
+      "desde": "2027-03-13",
+      "hasta": "2027-03-14"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "F. CAJASOL ANDALUCÍA VERDE",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 8,
+     "finde": {
+      "desde": "2027-03-13",
+      "hasta": "2027-03-14"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "F. CAJASOL ANDALUCÍA NEGRO",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 9,
+     "finde": {
+      "desde": "2027-04-04",
+      "hasta": "2027-04-04"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "C.D. SALESIANOS TRINIDAD",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
+    }
+   ],
+   "proximos": [
+    {
+     "jornada": 3,
+     "finde": {
+      "desde": "2027-01-23",
+      "hasta": "2027-01-24"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "CLUB VOLEIBOL UTRERA",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 3,
+     "finde": {
+      "desde": "2027-01-23",
+      "hasta": "2027-01-24"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "CD COLEGIO CLARET",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 4,
+     "finde": {
+      "desde": "2027-02-07",
+      "hasta": "2027-02-07"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "C.D. SALESIANOS TRINIDAD",
+     "resultado": "",
+     "lugar": ""
+    }
+   ],
+   "ultimos": [
+    {
+     "jornada": 1,
+     "finde": {
+      "desde": "2026-11-28",
+      "hasta": "2026-11-29"
+     },
+     "fecha": "2026-11-27",
+     "hora": "18:00",
+     "local": "F. CAJASOL ANDALUCÍA VERDE",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "2-0",
+     "lugar": "PABELLÓN ENTRETORRES – P1 (Dos Hermanas)"
+    },
+    {
+     "jornada": 1,
+     "finde": {
+      "desde": "2026-11-28",
+      "hasta": "2026-11-29"
+     },
+     "fecha": "2026-11-27",
+     "hora": "17:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "F. CAJASOL ANDALUCÍA NEGRO",
+     "resultado": "2-0",
+     "lugar": "PABELLÓN ENTRETORRES – P2 (Dos Hermanas)"
+    }
+   ],
+   "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1274&vista=clasificacion&grupo=183&fase=261",
+   "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1274&vista=calendario&grupo=183&fase=261"
+  },
+  {
+   "fuente": "federado",
+   "nombre": "LAS FLORES SEVILLA",
+   "categoria": "ALEVIN",
+   "idCompeticion": 1260,
+   "competicion": "ALEVIN FEMENINO SEVILLA LIGA PROVINCIAL · LIGA ORO · LIGA REGULAR GRUPO A",
+   "slug": "fed_1260_liga_oro_liga_regular_grupo_a_las_flores_sevilla",
+   "clasificacion": {
+    "cabecera": [
+     "Pos",
+     "Equipo",
+     "Pts",
+     "PJ",
+     "PG",
+     "PP",
+     "PG3",
+     "PG2",
+     "PP1",
+     "PP0",
+     "SF",
+     "SC",
+     "CS",
+     "PF",
+     "PC",
+     "CP"
+    ],
+    "filas": [
+     [
+      "1",
+      "EDM VOLEIBOL TOMARES",
+      "8",
+      "4",
+      "4",
+      "0",
+      "0",
+      "4",
+      "0",
+      "0",
+      "8",
+      "0",
+      "∞",
+      "200",
+      "83",
+      "2,410"
+     ],
+     [
+      "2",
+      "C.D. ADRIANO",
+      "8",
+      "4",
+      "4",
+      "0",
+      "0",
+      "4",
+      "0",
+      "0",
+      "8",
+      "0",
+      "∞",
+      "200",
+      "106",
+      "1,887"
+     ],
+     [
+      "3",
+      "CD COLEGIO CLARET B",
+      "6",
+      "4",
+      "2",
+      "2",
+      "0",
+      "2",
+      "2",
+      "0",
+      "4",
+      "4",
+      "1,000",
+      "138",
+      "148",
+      "0,932"
+     ],
+     [
+      "4",
+      "F. CAJASOL ANDALUCÍA VERDE",
+      "6",
+      "4",
+      "2",
+      "2",
+      "0",
+      "2",
+      "2",
+      "0",
+      "4",
+      "5",
+      "0,800",
+      "172",
+      "189",
+      "0,910"
+     ],
+     [
+      "5",
+      "TRISUR CLUB VOLEIBOL UBV",
+      "6",
+      "4",
+      "2",
+      "2",
+      "0",
+      "2",
+      "2",
+      "0",
+      "4",
+      "5",
+      "0,800",
+      "140",
+      "165",
+      "0,848"
+     ],
+     [
+      "6",
+      "KAIRÓS",
+      "5",
+      "4",
+      "1",
+      "3",
+      "0",
+      "1",
+      "3",
+      "0",
+      "4",
+      "7",
+      "0,571",
+      "193",
+      "216",
+      "0,894"
+     ],
+     [
+      "7",
+      "MARISTAS CLUB DEPORTIVO",
+      "5",
+      "4",
+      "1",
+      "3",
+      "0",
+      "1",
+      "3",
+      "0",
+      "3",
+      "6",
+      "0,500",
+      "155",
+      "191",
+      "0,812"
+     ],
+     [
+      "8",
+      "LAS FLORES SEVILLA",
+      "4",
+      "4",
+      "0",
+      "4",
+      "0",
+      "0",
+      "4",
+      "0",
+      "0",
+      "8",
+      "0,000",
+      "100",
+      "200",
+      "0,500"
+     ]
+    ]
+   },
+   "partidos": [
+    {
+     "jornada": 1,
+     "finde": {
+      "desde": "2026-11-08",
+      "hasta": "2026-11-08"
+     },
+     "fecha": "2026-11-08",
+     "hora": "09:45",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "F. CAJASOL ANDALUCÍA VERDE",
+     "resultado": "0-2",
+     "lugar": "Tocina"
+    },
+    {
+     "jornada": 1,
+     "finde": {
+      "desde": "2026-11-08",
+      "hasta": "2026-11-08"
+     },
+     "fecha": "2026-11-08",
+     "hora": "10:55",
+     "local": "CD COLEGIO CLARET B",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "2-0",
+     "lugar": "Tocina"
+    },
+    {
+     "jornada": 2,
+     "finde": {
+      "desde": "2026-11-22",
+      "hasta": "2026-11-22"
+     },
+     "fecha": "2026-11-22",
+     "hora": "10:50",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "MARISTAS CLUB DEPORTIVO",
+     "resultado": "0-2",
+     "lugar": "PABELLÓN CUBIERTO MASCARETA – P1 (Tomares)"
+    },
+    {
+     "jornada": 2,
+     "finde": {
+      "desde": "2026-11-22",
+      "hasta": "2026-11-22"
+     },
+     "fecha": "2026-11-22",
+     "hora": "11:55",
+     "local": "TRISUR CLUB VOLEIBOL UBV",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "2-0",
+     "lugar": "PABELLÓN CUBIERTO MASCARETA – P1 (Tomares)"
+    },
+    {
+     "jornada": 3,
+     "finde": {
+      "desde": "2026-12-13",
+      "hasta": "2026-12-13"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "EDM VOLEIBOL TOMARES",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 3,
+     "finde": {
+      "desde": "2026-12-13",
+      "hasta": "2026-12-13"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "C.D. ADRIANO",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 4,
+     "finde": {
+      "desde": "2026-12-20",
+      "hasta": "2026-12-20"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "KAIRÓS",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 4,
+     "finde": {
+      "desde": "2026-12-20",
+      "hasta": "2026-12-20"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "F. CAJASOL ANDALUCÍA VERDE",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 5,
+     "finde": {
+      "desde": "2027-01-17",
+      "hasta": "2027-01-17"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "MARISTAS CLUB DEPORTIVO",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 5,
+     "finde": {
+      "desde": "2027-01-17",
+      "hasta": "2027-01-17"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "TRISUR CLUB VOLEIBOL UBV",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 6,
+     "finde": {
+      "desde": "2027-01-31",
+      "hasta": "2027-01-31"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "EDM VOLEIBOL TOMARES",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 6,
+     "finde": {
+      "desde": "2027-01-31",
+      "hasta": "2027-01-31"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "C.D. ADRIANO",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 7,
+     "finde": {
+      "desde": "2027-02-14",
+      "hasta": "2027-02-14"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "KAIRÓS",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 7,
+     "finde": {
+      "desde": "2027-02-14",
+      "hasta": "2027-02-14"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "CD COLEGIO CLARET B",
+     "resultado": "",
+     "lugar": ""
+    }
+   ],
+   "proximos": [
+    {
+     "jornada": 3,
+     "finde": {
+      "desde": "2026-12-13",
+      "hasta": "2026-12-13"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "EDM VOLEIBOL TOMARES",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 3,
+     "finde": {
+      "desde": "2026-12-13",
+      "hasta": "2026-12-13"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "C.D. ADRIANO",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 4,
+     "finde": {
+      "desde": "2026-12-20",
+      "hasta": "2026-12-20"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "KAIRÓS",
+     "resultado": "",
+     "lugar": ""
+    }
+   ],
+   "ultimos": [
+    {
+     "jornada": 2,
+     "finde": {
+      "desde": "2026-11-22",
+      "hasta": "2026-11-22"
+     },
+     "fecha": "2026-11-22",
+     "hora": "11:55",
+     "local": "TRISUR CLUB VOLEIBOL UBV",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "2-0",
+     "lugar": "PABELLÓN CUBIERTO MASCARETA – P1 (Tomares)"
+    },
+    {
+     "jornada": 2,
+     "finde": {
+      "desde": "2026-11-22",
+      "hasta": "2026-11-22"
+     },
+     "fecha": "2026-11-22",
+     "hora": "10:50",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "MARISTAS CLUB DEPORTIVO",
+     "resultado": "0-2",
+     "lugar": "PABELLÓN CUBIERTO MASCARETA – P1 (Tomares)"
+    }
+   ],
+   "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1260&vista=clasificacion&grupo=154&fase=229",
+   "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1260&vista=calendario&grupo=154&fase=229"
+  },
+  {
+   "fuente": "federado",
+   "nombre": "LAS FLORES SEVILLA MORADO",
+   "categoria": "INFANTIL",
+   "idCompeticion": 1300,
+   "competicion": "INFANTIL FEMENINO SEVILLA LIGA PROVINCIAL · LIGA ORO · LIGA REGULAR GRUPO A",
+   "slug": "fed_1300_liga_oro_liga_regular_grupo_a_las_flores_sevilla_morado",
+   "clasificacion": {
+    "cabecera": [
+     "Pos",
+     "Equipo",
+     "Pts",
+     "PJ",
+     "PG",
+     "PP",
+     "PG3",
+     "PG2",
+     "PP1",
+     "PP0",
+     "SF",
+     "SC",
+     "CS",
+     "PF",
+     "PC",
+     "CP"
+    ],
+    "filas": [
+     [
+      "1",
+      "PALESTRA C.V. A",
+      "21",
+      "7",
+      "7",
+      "0",
+      "7",
+      "0",
+      "0",
+      "0",
+      "21",
+      "0",
+      "∞",
+      "525",
+      "258",
+      "2,035"
+     ],
+     [
+      "2",
+      "F. CAJASOL ANDALUCIA VERDE",
+      "15",
+      "6",
+      "5",
+      "1",
+      "5",
+      "0",
+      "0",
+      "1",
+      "15",
+      "4",
+      "3,750",
+      "442",
+      "349",
+      "1,266"
+     ],
+     [
+      "3",
+      "LAS FLORES SEVILLA MORADO",
+      "13",
+      "6",
+      "4",
+      "2",
+      "4",
+      "0",
+      "1",
+      "1",
+      "14",
+      "6",
+      "2,333",
+      "433",
+      "308",
+      "1,406"
+     ],
+     [
+      "4",
+      "CEU SAN PABLO B",
+      "12",
+      "7",
+      "4",
+      "3",
+      "4",
+      "0",
+      "0",
+      "3",
+      "12",
+      "11",
+      "1,091",
+      "493",
+      "472",
+      "1,044"
+     ],
+     [
+      "5",
+      "MAIRENA VOLEY CLUB-MAIRENA ALJ",
+      "11",
+      "7",
+      "4",
+      "3",
+      "3",
+      "1",
+      "0",
+      "3",
+      "13",
+      "13",
+      "1,000",
+      "535",
+      "536",
+      "0,998"
+     ],
+     [
+      "6",
+      "CLUB VOLEIBOL UBV",
+      "3",
+      "6",
+      "1",
+      "5",
+      "1",
+      "0",
+      "0",
+      "5",
+      "5",
+      "16",
+      "0,313",
+      "353",
+      "493",
+      "0,716"
+     ],
+     [
+      "7",
+      "CONDEQUINTO A",
+      "3",
+      "6",
+      "1",
+      "5",
+      "1",
+      "0",
+      "0",
+      "5",
+      "4",
+      "15",
+      "0,267",
+      "294",
+      "458",
+      "0,642"
+     ],
+     [
+      "8",
+      "C.V. XTREM ESPARTINAS",
+      "0",
+      "7",
+      "0",
+      "7",
+      "0",
+      "0",
+      "0",
+      "7",
+      "2",
+      "21",
+      "0,095",
+      "372",
+      "573",
+      "0,649"
+     ]
+    ]
+   },
+   "partidos": [
+    {
+     "jornada": 1,
+     "finde": {
+      "desde": "2026-10-03",
+      "hasta": "2026-10-04"
+     },
+     "fecha": "2026-10-03",
+     "hora": "16:00",
+     "local": "LAS FLORES SEVILLA MORADO",
+     "visitante": "C.V. XTREM ESPARTINAS",
+     "resultado": "3-0",
+     "lugar": "Sevilla"
+    },
+    {
+     "jornada": 2,
+     "finde": {
+      "desde": "2026-10-10",
+      "hasta": "2026-10-11"
+     },
+     "fecha": "2026-10-10",
+     "hora": "10:00",
+     "local": "CONDEQUINTO A",
+     "visitante": "LAS FLORES SEVILLA MORADO",
+     "resultado": "0-3",
+     "lugar": "Dos Hermanas"
+    },
+    {
+     "jornada": 3,
+     "finde": {
+      "desde": "2026-10-17",
+      "hasta": "2026-10-18"
+     },
+     "fecha": "2026-10-17",
+     "hora": "17:30",
+     "local": "LAS FLORES SEVILLA MORADO",
+     "visitante": "MAIRENA VOLEY CLUB-MAIRENA ALJ",
+     "resultado": "2-3",
+     "lugar": "Sevilla"
+    },
+    {
+     "jornada": 4,
+     "finde": {
+      "desde": "2026-10-24",
+      "hasta": "2026-10-25"
+     },
+     "fecha": "2026-10-25",
+     "hora": "10:00",
+     "local": "PALESTRA C.V. A",
+     "visitante": "LAS FLORES SEVILLA MORADO",
+     "resultado": "3-0",
+     "lugar": "Sevilla"
+    },
+    {
+     "jornada": 5,
+     "finde": {
+      "desde": "2026-11-07",
+      "hasta": "2026-11-08"
+     },
+     "fecha": "2026-11-07",
+     "hora": "19:00",
+     "local": "LAS FLORES SEVILLA MORADO",
+     "visitante": "CLUB VOLEIBOL UBV",
+     "resultado": "3-0",
+     "lugar": "Sevilla"
+    },
+    {
+     "jornada": 6,
+     "finde": {
+      "desde": "2026-11-21",
+      "hasta": "2026-11-22"
+     },
+     "fecha": "2026-11-21",
+     "hora": "11:30",
+     "local": "CEU SAN PABLO B",
+     "visitante": "LAS FLORES SEVILLA MORADO",
+     "resultado": "0-3",
+     "lugar": "Pabellón Fundación CEU Andalucía (Bormujos)"
+    },
+    {
+     "jornada": 7,
+     "finde": {
+      "desde": "2026-11-28",
+      "hasta": "2026-11-29"
+     },
+     "fecha": "2026-11-28",
+     "hora": "16:00",
+     "local": "LAS FLORES SEVILLA MORADO",
+     "visitante": "F. CAJASOL ANDALUCIA VERDE",
+     "resultado": "",
+     "lugar": "CENTRO DEPORTIVO SAN JERONIMO - SEVILLA (Sevilla)"
+    },
+    {
+     "jornada": 8,
+     "finde": {
+      "desde": "2026-12-19",
+      "hasta": "2026-12-20"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "C.V. XTREM ESPARTINAS",
+     "visitante": "LAS FLORES SEVILLA MORADO",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 9,
+     "finde": {
+      "desde": "2027-01-09",
+      "hasta": "2027-01-10"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA MORADO",
+     "visitante": "PALESTRA C.V. A",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 10,
+     "finde": {
+      "desde": "2027-01-16",
+      "hasta": "2027-01-17"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "MAIRENA VOLEY CLUB-MAIRENA ALJ",
+     "visitante": "LAS FLORES SEVILLA MORADO",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 11,
+     "finde": {
+      "desde": "2027-01-23",
+      "hasta": "2027-01-24"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA MORADO",
+     "visitante": "CONDEQUINTO A",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 12,
+     "finde": {
+      "desde": "2027-01-30",
+      "hasta": "2027-01-31"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "F. CAJASOL ANDALUCIA VERDE",
+     "visitante": "LAS FLORES SEVILLA MORADO",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 13,
+     "finde": {
+      "desde": "2027-02-06",
+      "hasta": "2027-02-07"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA MORADO",
+     "visitante": "CEU SAN PABLO B",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 14,
+     "finde": {
+      "desde": "2027-02-13",
+      "hasta": "2027-02-14"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "CLUB VOLEIBOL UBV",
+     "visitante": "LAS FLORES SEVILLA MORADO",
+     "resultado": "",
+     "lugar": ""
+    }
+   ],
+   "proximos": [
+    {
+     "jornada": 7,
+     "finde": {
+      "desde": "2026-11-28",
+      "hasta": "2026-11-29"
+     },
+     "fecha": "2026-11-28",
+     "hora": "16:00",
+     "local": "LAS FLORES SEVILLA MORADO",
+     "visitante": "F. CAJASOL ANDALUCIA VERDE",
+     "resultado": "",
+     "lugar": "CENTRO DEPORTIVO SAN JERONIMO - SEVILLA (Sevilla)"
+    },
+    {
+     "jornada": 8,
+     "finde": {
+      "desde": "2026-12-19",
+      "hasta": "2026-12-20"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "C.V. XTREM ESPARTINAS",
+     "visitante": "LAS FLORES SEVILLA MORADO",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 9,
+     "finde": {
+      "desde": "2027-01-09",
+      "hasta": "2027-01-10"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA MORADO",
+     "visitante": "PALESTRA C.V. A",
+     "resultado": "",
+     "lugar": ""
+    }
+   ],
+   "ultimos": [
+    {
+     "jornada": 6,
+     "finde": {
+      "desde": "2026-11-21",
+      "hasta": "2026-11-22"
+     },
+     "fecha": "2026-11-21",
+     "hora": "11:30",
+     "local": "CEU SAN PABLO B",
+     "visitante": "LAS FLORES SEVILLA MORADO",
+     "resultado": "0-3",
+     "lugar": "Pabellón Fundación CEU Andalucía (Bormujos)"
+    },
+    {
+     "jornada": 5,
+     "finde": {
+      "desde": "2026-11-07",
+      "hasta": "2026-11-08"
+     },
+     "fecha": "2026-11-07",
+     "hora": "19:00",
+     "local": "LAS FLORES SEVILLA MORADO",
+     "visitante": "CLUB VOLEIBOL UBV",
+     "resultado": "3-0",
+     "lugar": "Sevilla"
+    }
+   ],
+   "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=clasificacion&grupo=24&fase=25",
+   "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=25"
+  },
+  {
+   "fuente": "federado",
+   "nombre": "LAS FLORES SEVILLA AMARILLO",
+   "categoria": "INFANTIL",
+   "idCompeticion": 1300,
+   "competicion": "INFANTIL FEMENINO SEVILLA LIGA PROVINCIAL · LIGA ORO · LIGA REGULAR GRUPO C",
+   "slug": "fed_1300_liga_oro_liga_regular_grupo_c_las_flores_sevilla_amarillo",
+   "clasificacion": {
+    "cabecera": [
+     "Pos",
+     "Equipo",
+     "Pts",
+     "PJ",
+     "PG",
+     "PP",
+     "PG3",
+     "PG2",
+     "PP1",
+     "PP0",
+     "SF",
+     "SC",
+     "CS",
+     "PF",
+     "PC",
+     "CP"
+    ],
+    "filas": [
+     [
+      "1",
+      "EDM VOLEIBOL TOMARES",
+      "18",
+      "6",
+      "6",
+      "0",
+      "6",
+      "0",
+      "0",
+      "0",
+      "18",
+      "1",
+      "18,000",
+      "470",
+      "240",
+      "1,958"
+     ],
+     [
+      "2",
+      "LA PARAITA",
+      "15",
+      "6",
+      "5",
+      "1",
+      "5",
+      "0",
+      "0",
+      "1",
+      "15",
+      "4",
+      "3,750",
+      "459",
+      "308",
+      "1,490"
+     ],
+     [
+      "3",
+      "CVA S",
+      "14",
+      "7",
+      "5",
+      "2",
+      "4",
+      "1",
+      "0",
+      "2",
+      "16",
+      "8",
+      "2,000",
+      "506",
+      "451",
+      "1,122"
+     ],
+     [
+      "4",
+      "CVMF BRENES AZUL",
+      "10",
+      "7",
+      "4",
+      "3",
+      "2",
+      "2",
+      "0",
+      "3",
+      "13",
+      "15",
+      "0,867",
+      "550",
+      "578",
+      "0,952"
+     ],
+     [
+      "5",
+      "CD ARBOLEDA BLANCO",
+      "8",
+      "6",
+      "2",
+      "4",
+      "2",
+      "0",
+      "2",
+      "2",
+      "11",
+      "13",
+      "0,846",
+      "494",
+      "488",
+      "1,012"
+     ],
+     [
+      "6",
+      "LAS FLORES SEVILLA AMARILLO",
+      "4",
+      "6",
+      "1",
+      "5",
+      "1",
+      "0",
+      "1",
+      "4",
+      "6",
+      "15",
+      "0,400",
+      "348",
+      "464",
+      "0,750"
+     ],
+     [
+      "7",
+      "F. CAJASOL ANDALUCIA NEGRO",
+      "4",
+      "6",
+      "1",
+      "5",
+      "1",
+      "0",
+      "1",
+      "4",
+      "6",
+      "16",
+      "0,375",
+      "388",
+      "496",
+      "0,782"
+     ],
+     [
+      "8",
+      "GOLDEN TEAM",
+      "2",
+      "6",
+      "1",
+      "5",
+      "0",
+      "1",
+      "0",
+      "5",
+      "4",
+      "17",
+      "0,235",
+      "300",
+      "490",
+      "0,612"
+     ]
+    ]
+   },
+   "partidos": [
+    {
+     "jornada": 1,
+     "finde": {
+      "desde": "2026-10-03",
+      "hasta": "2026-10-04"
+     },
+     "fecha": "2026-10-03",
+     "hora": "09:30",
+     "local": "F. CAJASOL ANDALUCIA NEGRO",
+     "visitante": "LAS FLORES SEVILLA AMARILLO",
+     "resultado": "0-3",
+     "lugar": "Dos Hermanas"
+    },
+    {
+     "jornada": 2,
+     "finde": {
+      "desde": "2026-10-10",
+      "hasta": "2026-10-11"
+     },
+     "fecha": "2026-10-10",
+     "hora": "16:00",
+     "local": "LAS FLORES SEVILLA AMARILLO",
+     "visitante": "CVA S",
+     "resultado": "0-3",
+     "lugar": "Sevilla"
+    },
+    {
+     "jornada": 3,
+     "finde": {
+      "desde": "2026-10-17",
+      "hasta": "2026-10-18"
+     },
+     "fecha": "2026-10-17",
+     "hora": "10:30",
+     "local": "EDM VOLEIBOL TOMARES",
+     "visitante": "LAS FLORES SEVILLA AMARILLO",
+     "resultado": "3-0",
+     "lugar": "Tomares"
+    },
+    {
+     "jornada": 4,
+     "finde": {
+      "desde": "2026-10-24",
+      "hasta": "2026-10-25"
+     },
+     "fecha": "2026-10-24",
+     "hora": "13:00",
+     "local": "LAS FLORES SEVILLA AMARILLO",
+     "visitante": "LA PARAITA",
+     "resultado": "0-3",
+     "lugar": "Sevilla"
+    },
+    {
+     "jornada": 5,
+     "finde": {
+      "desde": "2026-11-07",
+      "hasta": "2026-11-08"
+     },
+     "fecha": "2026-11-07",
+     "hora": "11:00",
+     "local": "CD ARBOLEDA BLANCO",
+     "visitante": "LAS FLORES SEVILLA AMARILLO",
+     "resultado": "3-1",
+     "lugar": "Sevilla"
+    },
+    {
+     "jornada": 7,
+     "finde": {
+      "desde": "2026-11-21",
+      "hasta": "2026-11-22"
+     },
+     "fecha": "2026-11-21",
+     "hora": "16:00",
+     "local": "LAS FLORES SEVILLA AMARILLO",
+     "visitante": "CVMF BRENES AZUL",
+     "resultado": "2-3",
+     "lugar": "CENTRO DEPORTIVO SAN JERONIMO - SEVILLA (Sevilla)"
+    },
+    {
+     "jornada": 8,
+     "finde": {
+      "desde": "2026-11-28",
+      "hasta": "2026-11-29"
+     },
+     "fecha": "2026-11-28",
+     "hora": "11:00",
+     "local": "GOLDEN TEAM",
+     "visitante": "LAS FLORES SEVILLA AMARILLO",
+     "resultado": "",
+     "lugar": "CENTRO DEPORTIVO ALCOSA – P1 (Sevilla)"
+    },
+    {
+     "jornada": 9,
+     "finde": {
+      "desde": "2026-12-19",
+      "hasta": "2026-12-20"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA AMARILLO",
+     "visitante": "F. CAJASOL ANDALUCIA NEGRO",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 10,
+     "finde": {
+      "desde": "2027-01-09",
+      "hasta": "2027-01-10"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LA PARAITA",
+     "visitante": "LAS FLORES SEVILLA AMARILLO",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 11,
+     "finde": {
+      "desde": "2027-01-16",
+      "hasta": "2027-01-17"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA AMARILLO",
+     "visitante": "EDM VOLEIBOL TOMARES",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 12,
+     "finde": {
+      "desde": "2027-01-23",
+      "hasta": "2027-01-24"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "CVA S",
+     "visitante": "LAS FLORES SEVILLA AMARILLO",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 13,
+     "finde": {
+      "desde": "2027-01-30",
+      "hasta": "2027-01-31"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA AMARILLO",
+     "visitante": "GOLDEN TEAM",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 14,
+     "finde": {
+      "desde": "2027-02-06",
+      "hasta": "2027-02-07"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "CVMF BRENES AZUL",
+     "visitante": "LAS FLORES SEVILLA AMARILLO",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 15,
+     "finde": {
+      "desde": "2027-02-13",
+      "hasta": "2027-02-14"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA AMARILLO",
+     "visitante": "CD ARBOLEDA BLANCO",
+     "resultado": "",
+     "lugar": ""
+    }
+   ],
+   "proximos": [
+    {
+     "jornada": 8,
+     "finde": {
+      "desde": "2026-11-28",
+      "hasta": "2026-11-29"
+     },
+     "fecha": "2026-11-28",
+     "hora": "11:00",
+     "local": "GOLDEN TEAM",
+     "visitante": "LAS FLORES SEVILLA AMARILLO",
+     "resultado": "",
+     "lugar": "CENTRO DEPORTIVO ALCOSA – P1 (Sevilla)"
+    },
+    {
+     "jornada": 9,
+     "finde": {
+      "desde": "2026-12-19",
+      "hasta": "2026-12-20"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA AMARILLO",
+     "visitante": "F. CAJASOL ANDALUCIA NEGRO",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 10,
+     "finde": {
+      "desde": "2027-01-09",
+      "hasta": "2027-01-10"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LA PARAITA",
+     "visitante": "LAS FLORES SEVILLA AMARILLO",
+     "resultado": "",
+     "lugar": ""
+    }
+   ],
+   "ultimos": [
+    {
+     "jornada": 7,
+     "finde": {
+      "desde": "2026-11-21",
+      "hasta": "2026-11-22"
+     },
+     "fecha": "2026-11-21",
+     "hora": "16:00",
+     "local": "LAS FLORES SEVILLA AMARILLO",
+     "visitante": "CVMF BRENES AZUL",
+     "resultado": "2-3",
+     "lugar": "CENTRO DEPORTIVO SAN JERONIMO - SEVILLA (Sevilla)"
+    },
+    {
+     "jornada": 5,
+     "finde": {
+      "desde": "2026-11-07",
+      "hasta": "2026-11-08"
+     },
+     "fecha": "2026-11-07",
+     "hora": "11:00",
+     "local": "CD ARBOLEDA BLANCO",
+     "visitante": "LAS FLORES SEVILLA AMARILLO",
+     "resultado": "3-1",
+     "lugar": "Sevilla"
+    }
+   ],
+   "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=clasificacion&grupo=24&fase=68",
+   "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=68"
+  },
+  {
+   "fuente": "federado",
+   "nombre": "LAS FLORES SEVILLA PURPURA",
+   "categoria": "INFANTIL",
+   "idCompeticion": 1300,
+   "competicion": "INFANTIL FEMENINO SEVILLA LIGA PROVINCIAL · LIGA PLATA · LIGA REGULAR GRUPO B",
+   "slug": "fed_1300_liga_plata_liga_regular_grupo_b_las_flores_sevilla_purpura",
+   "clasificacion": {
+    "cabecera": [
+     "Pos",
+     "Equipo",
+     "Pts",
+     "PJ",
+     "PG",
+     "PP",
+     "PG3",
+     "PG2",
+     "PP1",
+     "PP0",
+     "SF",
+     "SC",
+     "CS",
+     "PF",
+     "PC",
+     "CP"
+    ],
+    "filas": [
+     [
+      "1",
+      "LAS FLORES SEVILLA PURPURA",
+      "9",
+      "4",
+      "4",
+      "0",
+      "1",
+      "3",
+      "0",
+      "0",
+      "12",
+      "6",
+      "2,000",
+      "386",
+      "317",
+      "1,218"
+     ],
+     [
+      "2",
+      "CLUDECA",
+      "8",
+      "5",
+      "2",
+      "3",
+      "1",
+      "1",
+      "3",
+      "0",
+      "12",
+      "11",
+      "1,091",
+      "461",
+      "415",
+      "1,111"
+     ],
+     [
+      "3",
+      "CVA L",
+      "7",
+      "4",
+      "2",
+      "2",
+      "1",
+      "1",
+      "2",
+      "0",
+      "10",
+      "8",
+      "1,250",
+      "366",
+      "368",
+      "0,995"
+     ],
+     [
+      "4",
+      "KAIRÓS TURQUESA",
+      "6",
+      "3",
+      "2",
+      "1",
+      "1",
+      "1",
+      "1",
+      "0",
+      "8",
+      "6",
+      "1,333",
+      "298",
+      "276",
+      "1,080"
+     ],
+     [
+      "5",
+      "C.V. HPR LOS PALACIOS",
+      "6",
+      "4",
+      "2",
+      "2",
+      "1",
+      "1",
+      "1",
+      "1",
+      "9",
+      "8",
+      "1,125",
+      "359",
+      "333",
+      "1,078"
+     ],
+     [
+      "6",
+      "CONDEQUINTO B",
+      "6",
+      "5",
+      "2",
+      "3",
+      "1",
+      "1",
+      "1",
+      "2",
+      "8",
+      "12",
+      "0,667",
+      "380",
+      "441",
+      "0,862"
+     ],
+     [
+      "7",
+      "F. CAJASOL ANDALUCÍA BLANCO",
+      "0",
+      "3",
+      "0",
+      "3",
+      "0",
+      "0",
+      "0",
+      "3",
+      "1",
+      "9",
+      "0,111",
+      "150",
+      "250",
+      "0,600"
+     ]
+    ]
+   },
+   "partidos": [
+    {
+     "jornada": 1,
+     "finde": {
+      "desde": "2026-10-24",
+      "hasta": "2026-10-25"
+     },
+     "fecha": "2026-10-24",
+     "hora": "13:00",
+     "local": "F. CAJASOL ANDALUCÍA BLANCO",
+     "visitante": "LAS FLORES SEVILLA PURPURA",
+     "resultado": "0-3",
+     "lugar": "Dos Hermanas"
+    },
+    {
+     "jornada": 2,
+     "finde": {
+      "desde": "2026-11-07",
+      "hasta": "2026-11-08"
+     },
+     "fecha": "2026-11-07",
+     "hora": "17:30",
+     "local": "LAS FLORES SEVILLA PURPURA",
+     "visitante": "CVA L",
+     "resultado": "3-2",
+     "lugar": "Sevilla"
+    },
+    {
+     "jornada": 3,
+     "finde": {
+      "desde": "2026-11-14",
+      "hasta": "2026-11-15"
+     },
+     "fecha": "2026-11-14",
+     "hora": "09:30",
+     "local": "CONDEQUINTO B",
+     "visitante": "LAS FLORES SEVILLA PURPURA",
+     "resultado": "2-3",
+     "lugar": "Dos Hermanas"
+    },
+    {
+     "jornada": 4,
+     "finde": {
+      "desde": "2026-11-21",
+      "hasta": "2026-11-22"
+     },
+     "fecha": "2026-11-21",
+     "hora": "10:30",
+     "local": "CLUDECA",
+     "visitante": "LAS FLORES SEVILLA PURPURA",
+     "resultado": "2-3",
+     "lugar": "PABELLON MUNICIPAL LA LUISIANA (LA LUISIANA)"
+    },
+    {
+     "jornada": 6,
+     "finde": {
+      "desde": "2026-12-12",
+      "hasta": "2026-12-13"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA PURPURA",
+     "visitante": "KAIRÓS TURQUESA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 7,
+     "finde": {
+      "desde": "2026-12-19",
+      "hasta": "2026-12-20"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "C.V. HPR LOS PALACIOS",
+     "visitante": "LAS FLORES SEVILLA PURPURA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 8,
+     "finde": {
+      "desde": "2027-01-09",
+      "hasta": "2027-01-10"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA PURPURA",
+     "visitante": "C.V. HPR LOS PALACIOS",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 9,
+     "finde": {
+      "desde": "2027-01-16",
+      "hasta": "2027-01-17"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "CVA L",
+     "visitante": "LAS FLORES SEVILLA PURPURA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 10,
+     "finde": {
+      "desde": "2027-01-23",
+      "hasta": "2027-01-24"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA PURPURA",
+     "visitante": "F. CAJASOL ANDALUCÍA BLANCO",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 11,
+     "finde": {
+      "desde": "2027-01-30",
+      "hasta": "2027-01-31"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "KAIRÓS TURQUESA",
+     "visitante": "LAS FLORES SEVILLA PURPURA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 12,
+     "finde": {
+      "desde": "2027-02-06",
+      "hasta": "2027-02-07"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA PURPURA",
+     "visitante": "CONDEQUINTO B",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 13,
+     "finde": {
+      "desde": "2027-02-13",
+      "hasta": "2027-02-14"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA PURPURA",
+     "visitante": "CLUDECA",
+     "resultado": "",
+     "lugar": ""
+    }
+   ],
+   "proximos": [
+    {
+     "jornada": 6,
+     "finde": {
+      "desde": "2026-12-12",
+      "hasta": "2026-12-13"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA PURPURA",
+     "visitante": "KAIRÓS TURQUESA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 7,
+     "finde": {
+      "desde": "2026-12-19",
+      "hasta": "2026-12-20"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "C.V. HPR LOS PALACIOS",
+     "visitante": "LAS FLORES SEVILLA PURPURA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 8,
+     "finde": {
+      "desde": "2027-01-09",
+      "hasta": "2027-01-10"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA PURPURA",
+     "visitante": "C.V. HPR LOS PALACIOS",
+     "resultado": "",
+     "lugar": ""
+    }
+   ],
+   "ultimos": [
+    {
+     "jornada": 4,
+     "finde": {
+      "desde": "2026-11-21",
+      "hasta": "2026-11-22"
+     },
+     "fecha": "2026-11-21",
+     "hora": "10:30",
+     "local": "CLUDECA",
+     "visitante": "LAS FLORES SEVILLA PURPURA",
+     "resultado": "2-3",
+     "lugar": "PABELLON MUNICIPAL LA LUISIANA (LA LUISIANA)"
+    },
+    {
+     "jornada": 3,
+     "finde": {
+      "desde": "2026-11-14",
+      "hasta": "2026-11-15"
+     },
+     "fecha": "2026-11-14",
+     "hora": "09:30",
+     "local": "CONDEQUINTO B",
+     "visitante": "LAS FLORES SEVILLA PURPURA",
+     "resultado": "2-3",
+     "lugar": "Dos Hermanas"
+    }
+   ],
+   "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=clasificacion&grupo=118&fase=162",
+   "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=118&fase=162"
+  },
+  {
+   "fuente": "federado",
+   "nombre": "LAS FLORES SEVILLA",
+   "categoria": "CADETE",
+   "idCompeticion": 1306,
+   "competicion": "CADETE FEMENINO SEVILLA LIGA PROVINCIAL · LIGA ORO · LIGA REGULAR GRUPO A",
+   "slug": "fed_1306_liga_oro_liga_regular_grupo_a_las_flores_sevilla",
+   "clasificacion": {
+    "cabecera": [
+     "Pos",
+     "Equipo",
+     "Pts",
+     "PJ",
+     "PG",
+     "PP",
+     "PG3",
+     "PG2",
+     "PP1",
+     "PP0",
+     "SF",
+     "SC",
+     "CS",
+     "PF",
+     "PC",
+     "CP"
+    ],
+    "filas": [
+     [
+      "1",
+      "EDM VOLEIBOL TOMARES",
+      "18",
+      "6",
+      "6",
+      "0",
+      "6",
+      "0",
+      "0",
+      "0",
+      "18",
+      "0",
+      "∞",
+      "450",
+      "236",
+      "1,907"
+     ],
+     [
+      "2",
+      "C.D. ADRIANO",
+      "18",
+      "6",
+      "6",
+      "0",
+      "6",
+      "0",
+      "0",
+      "0",
+      "18",
+      "2",
+      "9,000",
+      "493",
+      "374",
+      "1,318"
+     ],
+     [
+      "3",
+      "LAS FLORES SEVILLA",
+      "12",
+      "6",
+      "4",
+      "2",
+      "4",
+      "0",
+      "0",
+      "2",
+      "12",
+      "6",
+      "2,000",
+      "429",
+      "314",
+      "1,366"
+     ],
+     [
+      "4",
+      "CD COLEGIO CLARET A",
+      "12",
+      "7",
+      "4",
+      "3",
+      "4",
+      "0",
+      "0",
+      "3",
+      "13",
+      "13",
+      "1,000",
+      "577",
+      "563",
+      "1,025"
+     ],
+     [
+      "5",
+      "AGROCULTIVA. DESCUBRE FUENTES",
+      "8",
+      "7",
+      "3",
+      "4",
+      "2",
+      "1",
+      "0",
+      "4",
+      "11",
+      "14",
+      "0,786",
+      "492",
+      "530",
+      "0,928"
+     ],
+     [
+      "6",
+      "CV ROCHELAMBERT",
+      "4",
+      "6",
+      "2",
+      "4",
+      "0",
+      "2",
+      "0",
+      "4",
+      "7",
+      "16",
+      "0,438",
+      "427",
+      "510",
+      "0,837"
+     ],
+     [
+      "7",
+      "KAIRÓS",
+      "2",
+      "6",
+      "0",
+      "6",
+      "0",
+      "0",
+      "2",
+      "4",
+      "5",
+      "18",
+      "0,278",
+      "352",
+      "537",
+      "0,655"
+     ],
+     [
+      "8",
+      "VOLEY ALCORES",
+      "1",
+      "6",
+      "0",
+      "6",
+      "0",
+      "0",
+      "1",
+      "5",
+      "3",
+      "18",
+      "0,167",
+      "349",
+      "505",
+      "0,691"
+     ]
+    ]
+   },
+   "partidos": [
+    {
+     "jornada": 1,
+     "finde": {
+      "desde": "2026-10-03",
+      "hasta": "2026-10-04"
+     },
+     "fecha": "2026-10-03",
+     "hora": "19:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "C.D. ADRIANO",
+     "resultado": "0-3",
+     "lugar": "Sevilla"
+    },
+    {
+     "jornada": 2,
+     "finde": {
+      "desde": "2026-10-10",
+      "hasta": "2026-10-11"
+     },
+     "fecha": "2026-10-10",
+     "hora": "10:00",
+     "local": "VOLEY ALCORES",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "0-3",
+     "lugar": "Alcalá de Guadaíra"
+    },
+    {
+     "jornada": 3,
+     "finde": {
+      "desde": "2026-10-17",
+      "hasta": "2026-10-18"
+     },
+     "fecha": "2026-10-17",
+     "hora": "16:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "AGROCULTIVA. DESCUBRE FUENTES",
+     "resultado": "3-0",
+     "lugar": "Sevilla"
+    },
+    {
+     "jornada": 4,
+     "finde": {
+      "desde": "2026-10-24",
+      "hasta": "2026-10-25"
+     },
+     "fecha": "2026-10-25",
+     "hora": "12:00",
+     "local": "CD COLEGIO CLARET A",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "0-3",
+     "lugar": "Sevilla"
+    },
+    {
+     "jornada": 5,
+     "finde": {
+      "desde": "2026-11-07",
+      "hasta": "2026-11-08"
+     },
+     "fecha": "2026-11-08",
+     "hora": "12:30",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "KAIRÓS",
+     "resultado": "3-0",
+     "lugar": "Sevilla"
+    },
+    {
+     "jornada": 6,
+     "finde": {
+      "desde": "2026-11-21",
+      "hasta": "2026-11-22"
+     },
+     "fecha": "2026-11-21",
+     "hora": "16:00",
+     "local": "EDM VOLEIBOL TOMARES",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "3-0",
+     "lugar": "PABELLÓN CUBIERTO MASCARETA – P2 (Tomares)"
+    },
+    {
+     "jornada": 7,
+     "finde": {
+      "desde": "2026-11-28",
+      "hasta": "2026-11-29"
+     },
+     "fecha": "2026-11-28",
+     "hora": "17:30",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "CV ROCHELAMBERT",
+     "resultado": "",
+     "lugar": "Sevilla"
+    },
+    {
+     "jornada": 8,
+     "finde": {
+      "desde": "2026-12-05",
+      "hasta": "2026-12-06"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "CD COLEGIO CLARET A",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 9,
+     "finde": {
+      "desde": "2026-12-19",
+      "hasta": "2026-12-20"
+     },
+     "fecha": "2026-12-19",
+     "hora": "11:30",
+     "local": "C.D. ADRIANO",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": "CENTRO DEPORTIVO PINO MONTANO (Sevilla)"
+    },
+    {
+     "jornada": 10,
+     "finde": {
+      "desde": "2027-01-16",
+      "hasta": "2027-01-17"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "AGROCULTIVA. DESCUBRE FUENTES",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 11,
+     "finde": {
+      "desde": "2027-01-23",
+      "hasta": "2027-01-24"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "VOLEY ALCORES",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 12,
+     "finde": {
+      "desde": "2027-01-30",
+      "hasta": "2027-01-31"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "CV ROCHELAMBERT",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 13,
+     "finde": {
+      "desde": "2027-02-06",
+      "hasta": "2027-02-07"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "EDM VOLEIBOL TOMARES",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 14,
+     "finde": {
+      "desde": "2027-02-13",
+      "hasta": "2027-02-14"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "KAIRÓS",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
+    }
+   ],
+   "proximos": [
+    {
+     "jornada": 7,
+     "finde": {
+      "desde": "2026-11-28",
+      "hasta": "2026-11-29"
+     },
+     "fecha": "2026-11-28",
+     "hora": "17:30",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "CV ROCHELAMBERT",
+     "resultado": "",
+     "lugar": "Sevilla"
+    },
+    {
+     "jornada": 8,
+     "finde": {
+      "desde": "2026-12-05",
+      "hasta": "2026-12-06"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "CD COLEGIO CLARET A",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 9,
+     "finde": {
+      "desde": "2026-12-19",
+      "hasta": "2026-12-20"
+     },
+     "fecha": "2026-12-19",
+     "hora": "11:30",
+     "local": "C.D. ADRIANO",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": "CENTRO DEPORTIVO PINO MONTANO (Sevilla)"
+    }
+   ],
+   "ultimos": [
+    {
+     "jornada": 6,
+     "finde": {
+      "desde": "2026-11-21",
+      "hasta": "2026-11-22"
+     },
+     "fecha": "2026-11-21",
+     "hora": "16:00",
+     "local": "EDM VOLEIBOL TOMARES",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "3-0",
+     "lugar": "PABELLÓN CUBIERTO MASCARETA – P2 (Tomares)"
+    },
+    {
+     "jornada": 5,
+     "finde": {
+      "desde": "2026-11-07",
+      "hasta": "2026-11-08"
+     },
+     "fecha": "2026-11-08",
+     "hora": "12:30",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "KAIRÓS",
+     "resultado": "3-0",
+     "lugar": "Sevilla"
+    }
+   ],
+   "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=clasificacion&grupo=51&fase=55",
+   "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=55"
+  },
+  {
+   "fuente": "federado",
+   "nombre": "LAS FLORES SEVILLA PURPURA",
+   "categoria": "CADETE",
+   "idCompeticion": 1306,
+   "competicion": "CADETE FEMENINO SEVILLA LIGA PROVINCIAL · LIGA PLATA · LIGA REGULAR GRUPO A",
+   "slug": "fed_1306_liga_plata_liga_regular_grupo_a_las_flores_sevilla_purpura",
+   "clasificacion": {
+    "cabecera": [
+     "Pos",
+     "Equipo",
+     "Pts",
+     "PJ",
+     "PG",
+     "PP",
+     "PG3",
+     "PG2",
+     "PP1",
+     "PP0",
+     "SF",
+     "SC",
+     "CS",
+     "PF",
+     "PC",
+     "CP"
+    ],
+    "filas": [
+     [
+      "1",
+      "C.D. CARANDE",
+      "12",
+      "4",
+      "4",
+      "0",
+      "4",
+      "0",
+      "0",
+      "0",
+      "12",
+      "0",
+      "∞",
+      "300",
+      "169",
+      "1,775"
+     ],
+     [
+      "2",
+      "LAS FLORES SEVILLA PURPURA",
+      "9",
+      "3",
+      "3",
+      "0",
+      "3",
+      "0",
+      "0",
+      "0",
+      "9",
+      "0",
+      "∞",
+      "225",
+      "176",
+      "1,278"
+     ],
+     [
+      "3",
+      "C.D. ADRIANO B",
+      "7",
+      "4",
+      "3",
+      "1",
+      "1",
+      "2",
+      "0",
+      "1",
+      "9",
+      "7",
+      "1,286",
+      "353",
+      "295",
+      "1,197"
+     ],
+     [
+      "4",
+      "CVA G",
+      "7",
+      "3",
+      "2",
+      "1",
+      "2",
+      "0",
+      "1",
+      "0",
+      "8",
+      "3",
+      "2,667",
+      "253",
+      "208",
+      "1,216"
+     ],
+     [
+      "5",
+      "CLUB VOLEIBOL GUADAIRA",
+      "5",
+      "3",
+      "2",
+      "1",
+      "1",
+      "1",
+      "0",
+      "1",
+      "6",
+      "5",
+      "1,200",
+      "235",
+      "232",
+      "1,013"
+     ],
+     [
+      "6",
+      "SITTING VOLLEY SEVILLA",
+      "4",
+      "4",
+      "1",
+      "3",
+      "1",
+      "0",
+      "1",
+      "2",
+      "5",
+      "9",
+      "0,556",
+      "279",
+      "288",
+      "0,969"
+     ],
+     [
+      "7",
+      "CV ALCORES CELESTE",
+      "3",
+      "4",
+      "1",
+      "3",
+      "1",
+      "0",
+      "0",
+      "3",
+      "3",
+      "9",
+      "0,333",
+      "227",
+      "270",
+      "0,841"
+     ],
+     [
+      "8",
+      "CLUB VOLEIBOL LA UNIÓN",
+      "1",
+      "3",
+      "0",
+      "3",
+      "0",
+      "0",
+      "1",
+      "2",
+      "2",
+      "9",
+      "0,222",
+      "208",
+      "265",
+      "0,785"
+     ],
+     [
+      "9",
+      "F. CAJASOL ANDALUCÍA BLANCO",
+      "0",
+      "4",
+      "0",
+      "4",
+      "0",
+      "0",
+      "0",
+      "4",
+      "0",
+      "12",
+      "0,000",
+      "123",
+      "300",
+      "0,410"
+     ]
+    ]
+   },
+   "partidos": [
+    {
+     "jornada": 1,
+     "finde": {
+      "desde": "2026-10-24",
+      "hasta": "2026-10-25"
+     },
+     "fecha": "2026-10-24",
+     "hora": "09:30",
+     "local": "LAS FLORES SEVILLA PURPURA",
+     "visitante": "SITTING VOLLEY SEVILLA",
+     "resultado": "3-0",
+     "lugar": "Sevilla"
+    },
+    {
+     "jornada": 3,
+     "finde": {
+      "desde": "2026-11-14",
+      "hasta": "2026-11-15"
+     },
+     "fecha": "2026-11-15",
+     "hora": "10:00",
+     "local": "LAS FLORES SEVILLA PURPURA",
+     "visitante": "CLUB VOLEIBOL LA UNIÓN",
+     "resultado": "3-0",
+     "lugar": "PABELLON DEPORTIVO LA UNION (La Rinconada)"
+    },
+    {
+     "jornada": 4,
+     "finde": {
+      "desde": "2026-11-21",
+      "hasta": "2026-11-22"
+     },
+     "fecha": "2026-11-21",
+     "hora": "17:30",
+     "local": "LAS FLORES SEVILLA PURPURA",
+     "visitante": "CLUB VOLEIBOL GUADAIRA",
+     "resultado": "3-0",
+     "lugar": "CENTRO DEPORTIVO SAN JERONIMO - SEVILLA (Sevilla)"
+    },
+    {
+     "jornada": 5,
+     "finde": {
+      "desde": "2026-11-28",
+      "hasta": "2026-11-29"
+     },
+     "fecha": "2026-11-28",
+     "hora": "11:30",
+     "local": "CVA G",
+     "visitante": "LAS FLORES SEVILLA PURPURA",
+     "resultado": "",
+     "lugar": "PABELLON PLACIDO FERNANDEZ VIAGAS (Alcalá de Guadaíra)"
+    },
+    {
+     "jornada": 6,
+     "finde": {
+      "desde": "2026-12-12",
+      "hasta": "2026-12-13"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "F. CAJASOL ANDALUCÍA BLANCO",
+     "visitante": "LAS FLORES SEVILLA PURPURA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 7,
+     "finde": {
+      "desde": "2026-12-19",
+      "hasta": "2026-12-20"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA PURPURA",
+     "visitante": "C.D. CARANDE",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 8,
+     "finde": {
+      "desde": "2027-01-09",
+      "hasta": "2027-01-10"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "C.D. ADRIANO B",
+     "visitante": "LAS FLORES SEVILLA PURPURA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 9,
+     "finde": {
+      "desde": "2027-01-16",
+      "hasta": "2027-01-17"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA PURPURA",
+     "visitante": "CV ALCORES CELESTE",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 10,
+     "finde": {
+      "desde": "2027-01-23",
+      "hasta": "2027-01-24"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "SITTING VOLLEY SEVILLA",
+     "visitante": "LAS FLORES SEVILLA PURPURA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 11,
+     "finde": {
+      "desde": "2027-01-30",
+      "hasta": "2027-01-31"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA PURPURA",
+     "visitante": "F. CAJASOL ANDALUCÍA BLANCO",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 12,
+     "finde": {
+      "desde": "2027-02-06",
+      "hasta": "2027-02-07"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "CLUB VOLEIBOL LA UNIÓN",
+     "visitante": "LAS FLORES SEVILLA PURPURA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 13,
+     "finde": {
+      "desde": "2027-02-13",
+      "hasta": "2027-02-14"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "CLUB VOLEIBOL GUADAIRA",
+     "visitante": "LAS FLORES SEVILLA PURPURA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 14,
+     "finde": {
+      "desde": "2027-02-20",
+      "hasta": "2027-02-21"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA PURPURA",
+     "visitante": "CVA G",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 16,
+     "finde": {
+      "desde": "2027-03-13",
+      "hasta": "2027-03-14"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "C.D. CARANDE",
+     "visitante": "LAS FLORES SEVILLA PURPURA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 17,
+     "finde": {
+      "desde": "2027-04-03",
+      "hasta": "2027-04-04"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA PURPURA",
+     "visitante": "C.D. ADRIANO B",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 18,
+     "finde": {
+      "desde": "2027-04-10",
+      "hasta": "2027-04-11"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "CV ALCORES CELESTE",
+     "visitante": "LAS FLORES SEVILLA PURPURA",
+     "resultado": "",
+     "lugar": ""
+    }
+   ],
+   "proximos": [
+    {
+     "jornada": 5,
+     "finde": {
+      "desde": "2026-11-28",
+      "hasta": "2026-11-29"
+     },
+     "fecha": "2026-11-28",
+     "hora": "11:30",
+     "local": "CVA G",
+     "visitante": "LAS FLORES SEVILLA PURPURA",
+     "resultado": "",
+     "lugar": "PABELLON PLACIDO FERNANDEZ VIAGAS (Alcalá de Guadaíra)"
+    },
+    {
+     "jornada": 6,
+     "finde": {
+      "desde": "2026-12-12",
+      "hasta": "2026-12-13"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "F. CAJASOL ANDALUCÍA BLANCO",
+     "visitante": "LAS FLORES SEVILLA PURPURA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 7,
+     "finde": {
+      "desde": "2026-12-19",
+      "hasta": "2026-12-20"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA PURPURA",
+     "visitante": "C.D. CARANDE",
+     "resultado": "",
+     "lugar": ""
+    }
+   ],
+   "ultimos": [
+    {
+     "jornada": 4,
+     "finde": {
+      "desde": "2026-11-21",
+      "hasta": "2026-11-22"
+     },
+     "fecha": "2026-11-21",
+     "hora": "17:30",
+     "local": "LAS FLORES SEVILLA PURPURA",
+     "visitante": "CLUB VOLEIBOL GUADAIRA",
+     "resultado": "3-0",
+     "lugar": "CENTRO DEPORTIVO SAN JERONIMO - SEVILLA (Sevilla)"
+    },
+    {
+     "jornada": 3,
+     "finde": {
+      "desde": "2026-11-14",
+      "hasta": "2026-11-15"
+     },
+     "fecha": "2026-11-15",
+     "hora": "10:00",
+     "local": "LAS FLORES SEVILLA PURPURA",
+     "visitante": "CLUB VOLEIBOL LA UNIÓN",
+     "resultado": "3-0",
+     "lugar": "PABELLON DEPORTIVO LA UNION (La Rinconada)"
+    }
+   ],
+   "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=clasificacion&grupo=52&fase=57",
+   "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=52&fase=57"
+  },
+  {
+   "fuente": "federado",
+   "nombre": "LAS FLORES SEVILLA",
+   "categoria": "JUVENIL",
+   "idCompeticion": 1329,
+   "competicion": "JUVENIL FEMENINO SEVILLA LIGA PROVINCIAL · LIGA ORO · LIGA REGULAR GRUPO A",
+   "slug": "fed_1329_liga_oro_liga_regular_grupo_a_las_flores_sevilla",
+   "clasificacion": {
+    "cabecera": [
+     "Pos",
+     "Equipo",
+     "Pts",
+     "PJ",
+     "PG",
+     "PP",
+     "PG3",
+     "PG2",
+     "PP1",
+     "PP0",
+     "SF",
+     "SC",
+     "CS",
+     "PF",
+     "PC",
+     "CP"
+    ],
+    "filas": [
+     [
+      "1",
+      "LAS FLORES SEVILLA",
+      "15",
+      "5",
+      "5",
+      "0",
+      "5",
+      "0",
+      "0",
+      "0",
+      "15",
+      "1",
+      "15,000",
+      "405",
+      "292",
+      "1,387"
+     ],
+     [
+      "2",
+      "F. CAJASOL ANDALUCÍA VERDE",
+      "15",
+      "5",
+      "5",
+      "0",
+      "5",
+      "0",
+      "0",
+      "0",
+      "15",
+      "2",
+      "7,500",
+      "419",
+      "317",
+      "1,322"
+     ],
+     [
+      "3",
+      "C.V. XTREM ESPARTINAS",
+      "10",
+      "6",
+      "4",
+      "2",
+      "2",
+      "2",
+      "0",
+      "2",
+      "13",
+      "10",
+      "1,300",
+      "502",
+      "485",
+      "1,035"
+     ],
+     [
+      "4",
+      "CONDEQUINTO",
+      "7",
+      "6",
+      "2",
+      "4",
+      "2",
+      "0",
+      "1",
+      "3",
+      "10",
+      "13",
+      "0,769",
+      "469",
+      "501",
+      "0,936"
+     ],
+     [
+      "5",
+      "CEU SAN PABLO A",
+      "6",
+      "6",
+      "2",
+      "4",
+      "1",
+      "1",
+      "1",
+      "3",
+      "8",
+      "14",
+      "0,571",
+      "401",
+      "446",
+      "0,899"
+     ],
+     [
+      "6",
+      "CV ALCORES",
+      "4",
+      "5",
+      "1",
+      "4",
+      "1",
+      "0",
+      "1",
+      "3",
+      "6",
+      "12",
+      "0,500",
+      "373",
+      "387",
+      "0,964"
+     ],
+     [
+      "7",
+      "CLUB VOLEIBOL LA UNIÓN",
+      "0",
+      "5",
+      "0",
+      "5",
+      "0",
+      "0",
+      "0",
+      "5",
+      "0",
+      "15",
+      "0,000",
+      "234",
+      "375",
+      "0,624"
+     ]
+    ]
+   },
+   "partidos": [
+    {
+     "jornada": 1,
+     "finde": {
+      "desde": "2026-10-03",
+      "hasta": "2026-10-04"
+     },
+     "fecha": "2026-10-03",
+     "hora": "17:30",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "C.V. XTREM ESPARTINAS",
+     "resultado": "3-0",
+     "lugar": "Sevilla"
+    },
+    {
+     "jornada": 2,
+     "finde": {
+      "desde": "2026-10-10",
+      "hasta": "2026-10-11"
+     },
+     "fecha": "2026-10-09",
+     "hora": "17:45",
+     "local": "CV ALCORES",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "0-3",
+     "lugar": "Alcalá de Guadaíra"
+    },
+    {
+     "jornada": 3,
+     "finde": {
+      "desde": "2026-10-17",
+      "hasta": "2026-10-18"
+     },
+     "fecha": "2026-10-17",
+     "hora": "19:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "CEU SAN PABLO A",
+     "resultado": "3-0",
+     "lugar": "Sevilla"
+    },
+    {
+     "jornada": 4,
+     "finde": {
+      "desde": "2026-10-24",
+      "hasta": "2026-10-25"
+     },
+     "fecha": "2026-10-24",
+     "hora": "09:00",
+     "local": "CONDEQUINTO",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "1-3",
+     "lugar": "Dos Hermanas"
+    },
+    {
+     "jornada": 5,
+     "finde": {
+      "desde": "2026-11-07",
+      "hasta": "2026-11-08"
+     },
+     "fecha": "2026-11-07",
+     "hora": "12:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "CLUB VOLEIBOL LA UNIÓN",
+     "resultado": "3-0",
+     "lugar": "La Rinconada"
+    },
+    {
+     "jornada": 7,
+     "finde": {
+      "desde": "2026-11-28",
+      "hasta": "2026-11-29"
+     },
+     "fecha": "2026-11-28",
+     "hora": "19:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "F. CAJASOL ANDALUCÍA VERDE",
+     "resultado": "",
+     "lugar": "CENTRO DEPORTIVO SAN JERONIMO - SEVILLA (Sevilla)"
+    },
+    {
+     "jornada": 8,
+     "finde": {
+      "desde": "2026-12-05",
+      "hasta": "2026-12-06"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "CONDEQUINTO",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 9,
+     "finde": {
+      "desde": "2026-12-19",
+      "hasta": "2026-12-20"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "C.V. XTREM ESPARTINAS",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 10,
+     "finde": {
+      "desde": "2027-01-16",
+      "hasta": "2027-01-17"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "CEU SAN PABLO A",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 11,
+     "finde": {
+      "desde": "2027-01-23",
+      "hasta": "2027-01-24"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "CV ALCORES",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 12,
+     "finde": {
+      "desde": "2027-01-30",
+      "hasta": "2027-01-31"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "F. CAJASOL ANDALUCÍA VERDE",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 14,
+     "finde": {
+      "desde": "2027-02-13",
+      "hasta": "2027-02-14"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "CLUB VOLEIBOL LA UNIÓN",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
+    }
+   ],
+   "proximos": [
+    {
+     "jornada": 7,
+     "finde": {
+      "desde": "2026-11-28",
+      "hasta": "2026-11-29"
+     },
+     "fecha": "2026-11-28",
+     "hora": "19:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "F. CAJASOL ANDALUCÍA VERDE",
+     "resultado": "",
+     "lugar": "CENTRO DEPORTIVO SAN JERONIMO - SEVILLA (Sevilla)"
+    },
+    {
+     "jornada": 8,
+     "finde": {
+      "desde": "2026-12-05",
+      "hasta": "2026-12-06"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "CONDEQUINTO",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 9,
+     "finde": {
+      "desde": "2026-12-19",
+      "hasta": "2026-12-20"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "C.V. XTREM ESPARTINAS",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
+    }
+   ],
+   "ultimos": [
+    {
+     "jornada": 5,
+     "finde": {
+      "desde": "2026-11-07",
+      "hasta": "2026-11-08"
+     },
+     "fecha": "2026-11-07",
+     "hora": "12:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "CLUB VOLEIBOL LA UNIÓN",
+     "resultado": "3-0",
+     "lugar": "La Rinconada"
+    },
+    {
+     "jornada": 4,
+     "finde": {
+      "desde": "2026-10-24",
+      "hasta": "2026-10-25"
+     },
+     "fecha": "2026-10-24",
+     "hora": "09:00",
+     "local": "CONDEQUINTO",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "1-3",
+     "lugar": "Dos Hermanas"
+    }
+   ],
+   "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1329&vista=clasificacion&grupo=19&fase=20",
+   "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1329&vista=calendario&grupo=19&fase=20"
+  },
+  {
+   "fuente": "federado",
+   "nombre": "LAS FLORES SEVILLA",
+   "categoria": "JUNIOR",
+   "idCompeticion": 1338,
+   "competicion": "JÙNIOR FEMENINO SEVILLA LIGA PROVINCIAL · LIGA ORO · LIGA REGULAR GRUPO UNICO",
+   "slug": "fed_1338_liga_oro_liga_regular_grupo_unico_las_flores_sevilla",
+   "clasificacion": {
+    "cabecera": [
+     "Pos",
+     "Equipo",
+     "Pts",
+     "PJ",
+     "PG",
+     "PP",
+     "PG3",
+     "PG2",
+     "PP1",
+     "PP0",
+     "SF",
+     "SC",
+     "CS",
+     "PF",
+     "PC",
+     "CP"
+    ],
+    "filas": [
+     [
+      "1",
+      "EDM VOLEIBOL TOMARES",
+      "15",
+      "5",
+      "5",
+      "0",
+      "5",
+      "0",
+      "0",
+      "0",
+      "15",
+      "3",
+      "5,000",
+      "437",
+      "297",
+      "1,471"
+     ],
+     [
+      "2",
+      "INMUV FORMACION. DESCUBRE FTES",
+      "15",
+      "6",
+      "5",
+      "1",
+      "5",
+      "0",
+      "0",
+      "1",
+      "16",
+      "5",
+      "3,200",
+      "496",
+      "398",
+      "1,246"
+     ],
+     [
+      "3",
+      "MAIRENA VOLEY CLUB",
+      "12",
+      "6",
+      "4",
+      "2",
+      "4",
+      "0",
+      "0",
+      "2",
+      "13",
+      "7",
+      "1,857",
+      "454",
+      "404",
+      "1,124"
+     ],
+     [
+      "4",
+      "LAS FLORES SEVILLA",
+      "9",
+      "6",
+      "3",
+      "3",
+      "3",
+      "0",
+      "0",
+      "3",
+      "12",
+      "9",
+      "1,333",
+      "461",
+      "406",
+      "1,135"
+     ],
+     [
+      "5",
+      "FUNDACIÓN CAJASOL ANDALUCÍA",
+      "3",
+      "5",
+      "1",
+      "4",
+      "1",
+      "0",
+      "0",
+      "4",
+      "4",
+      "12",
+      "0,333",
+      "289",
+      "377",
+      "0,767"
+     ],
+     [
+      "6",
+      "CLUB VOLEIBOL LA UNIÓN",
+      "3",
+      "5",
+      "1",
+      "4",
+      "1",
+      "0",
+      "0",
+      "4",
+      "3",
+      "13",
+      "0,231",
+      "285",
+      "391",
+      "0,729"
+     ],
+     [
+      "7",
+      "C.V. HPR LOS PALACIOS",
+      "0",
+      "5",
+      "0",
+      "5",
+      "0",
+      "0",
+      "0",
+      "5",
+      "1",
+      "15",
+      "0,067",
+      "251",
+      "400",
+      "0,628"
+     ]
+    ]
+   },
+   "partidos": [
+    {
+     "jornada": 1,
+     "finde": {
+      "desde": "2026-10-03",
+      "hasta": "2026-10-04"
+     },
+     "fecha": "2026-10-03",
+     "hora": "11:30",
+     "local": "FUNDACIÓN CAJASOL ANDALUCÍA",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "0-3",
+     "lugar": "Dos Hermanas"
+    },
+    {
+     "jornada": 2,
+     "finde": {
+      "desde": "2026-10-10",
+      "hasta": "2026-10-11"
+     },
+     "fecha": "2026-10-10",
+     "hora": "17:30",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "CLUB VOLEIBOL LA UNIÓN",
+     "resultado": "3-0",
+     "lugar": "Sevilla"
+    },
+    {
+     "jornada": 4,
+     "finde": {
+      "desde": "2026-10-24",
+      "hasta": "2026-10-25"
+     },
+     "fecha": "2026-10-24",
+     "hora": "11:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "C.V. HPR LOS PALACIOS",
+     "resultado": "3-0",
+     "lugar": "Sevilla"
+    },
+    {
+     "jornada": 5,
+     "finde": {
+      "desde": "2026-11-07",
+      "hasta": "2026-11-08"
+     },
+     "fecha": "2026-11-07",
+     "hora": "16:00",
+     "local": "MAIRENA VOLEY CLUB",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "3-1",
+     "lugar": "Mairena del Aljarafe"
+    },
+    {
+     "jornada": 6,
+     "finde": {
+      "desde": "2026-11-21",
+      "hasta": "2026-11-22"
+     },
+     "fecha": "2026-11-21",
+     "hora": "19:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "EDM VOLEIBOL TOMARES",
+     "resultado": "1-3",
+     "lugar": "CENTRO DEPORTIVO SAN JERONIMO - SEVILLA (Sevilla)"
+    },
+    {
+     "jornada": 7,
+     "finde": {
+      "desde": "2026-11-28",
+      "hasta": "2026-11-29"
+     },
+     "fecha": "2026-11-27",
+     "hora": "18:00",
+     "local": "INMUV FORMACION. DESCUBRE FTES",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "3-1",
+     "lugar": "PABELLON LA ESTACION (Fuentes de Andalucía)"
+    },
+    {
+     "jornada": 8,
+     "finde": {
+      "desde": "2026-12-19",
+      "hasta": "2026-12-20"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "FUNDACIÓN CAJASOL ANDALUCÍA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 9,
+     "finde": {
+      "desde": "2027-01-09",
+      "hasta": "2027-01-10"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "C.V. HPR LOS PALACIOS",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 11,
+     "finde": {
+      "desde": "2027-01-23",
+      "hasta": "2027-01-24"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "CLUB VOLEIBOL LA UNIÓN",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 12,
+     "finde": {
+      "desde": "2027-02-06",
+      "hasta": "2027-02-07"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "INMUV FORMACION. DESCUBRE FTES",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 13,
+     "finde": {
+      "desde": "2027-02-13",
+      "hasta": "2027-02-14"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "EDM VOLEIBOL TOMARES",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 14,
+     "finde": {
+      "desde": "2027-02-20",
+      "hasta": "2027-02-21"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "MAIRENA VOLEY CLUB",
+     "resultado": "",
+     "lugar": ""
+    }
+   ],
+   "proximos": [
+    {
+     "jornada": 8,
+     "finde": {
+      "desde": "2026-12-19",
+      "hasta": "2026-12-20"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "FUNDACIÓN CAJASOL ANDALUCÍA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 9,
+     "finde": {
+      "desde": "2027-01-09",
+      "hasta": "2027-01-10"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "C.V. HPR LOS PALACIOS",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 11,
+     "finde": {
+      "desde": "2027-01-23",
+      "hasta": "2027-01-24"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "CLUB VOLEIBOL LA UNIÓN",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
+    }
+   ],
+   "ultimos": [
+    {
+     "jornada": 7,
+     "finde": {
+      "desde": "2026-11-28",
+      "hasta": "2026-11-29"
+     },
+     "fecha": "2026-11-27",
+     "hora": "18:00",
+     "local": "INMUV FORMACION. DESCUBRE FTES",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "3-1",
+     "lugar": "PABELLON LA ESTACION (Fuentes de Andalucía)"
+    },
+    {
+     "jornada": 6,
+     "finde": {
+      "desde": "2026-11-21",
+      "hasta": "2026-11-22"
+     },
+     "fecha": "2026-11-21",
+     "hora": "19:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "EDM VOLEIBOL TOMARES",
+     "resultado": "1-3",
+     "lugar": "CENTRO DEPORTIVO SAN JERONIMO - SEVILLA (Sevilla)"
+    }
+   ],
+   "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1338&vista=clasificacion&grupo=18&fase=19",
+   "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1338&vista=calendario&grupo=18&fase=19"
+  },
+  {
+   "fuente": "federado",
+   "nombre": "LAS FLORES SEVILLA",
+   "categoria": "SENIOR",
+   "idCompeticion": 1,
+   "competicion": "PRIMERA DIVISION ANDALUZA FEMENINA · PRIMERA ANDALUZA FEMENINA 26-27 · PRIMERA ANDALUZA FEMENINA 26-27",
+   "slug": "fed_1_primera_andaluza_femenina_26_27_primera_andaluza_femenina_26_27_las_flores_sevilla",
+   "clasificacion": {
+    "cabecera": [
+     "Pos",
+     "Equipo",
+     "Pts",
+     "PJ",
+     "PG",
+     "PP",
+     "PG3",
+     "PG2",
+     "PP1",
+     "PP0",
+     "SF",
+     "SC",
+     "CS",
+     "PF",
+     "PC",
+     "CP"
+    ],
+    "filas": [
+     [
+      "1",
+      "LAS FLORES SEVILLA",
+      "18",
+      "7",
+      "6",
+      "1",
+      "6",
+      "0",
+      "0",
+      "1",
+      "19",
+      "9",
+      "2,111",
+      "656",
+      "587",
+      "1,118"
+     ],
+     [
+      "2",
+      "AL-BAYYANA ROQUETAS",
+      "15",
+      "6",
+      "5",
+      "1",
+      "5",
+      "0",
+      "0",
+      "1",
+      "16",
+      "3",
+      "5,333",
+      "472",
+      "395",
+      "1,195"
+     ],
+     [
+      "3",
+      "3STEVOLEY AIRZONE",
+      "15",
+      "6",
+      "5",
+      "1",
+      "5",
+      "0",
+      "0",
+      "1",
+      "15",
+      "5",
+      "3,000",
+      "480",
+      "401",
+      "1,197"
+     ],
+     [
+      "4",
+      "ACADEMIA VC ISONDA",
+      "15",
+      "7",
+      "5",
+      "2",
+      "5",
+      "0",
+      "0",
+      "2",
+      "16",
+      "8",
+      "2,000",
+      "568",
+      "510",
+      "1,114"
+     ],
+     [
+      "5",
+      "CDU ATARFE 1AF",
+      "12",
+      "7",
+      "4",
+      "3",
+      "3",
+      "1",
+      "1",
+      "2",
+      "16",
+      "12",
+      "1,333",
+      "630",
+      "576",
+      "1,094"
+     ],
+     [
+      "6",
+      "CV CIUDAD DE MÁLAGA",
+      "11",
+      "7",
+      "4",
+      "3",
+      "3",
+      "1",
+      "0",
+      "3",
+      "13",
+      "12",
+      "1,083",
+      "552",
+      "535",
+      "1,032"
+     ],
+     [
+      "7",
+      "FUNDACIÓN CAJASOL ANDALUCÍA 1AF",
+      "10",
+      "8",
+      "4",
+      "4",
+      "2",
+      "2",
+      "0",
+      "4",
+      "14",
+      "16",
+      "0,875",
+      "652",
+      "639",
+      "1,020"
+     ],
+     [
+      "8",
+      "AKUMAL SPORT NUTRITION CVSA",
+      "9",
+      "7",
+      "3",
+      "4",
+      "3",
+      "0",
+      "0",
+      "4",
+      "11",
+      "14",
+      "0,786",
+      "552",
+      "586",
+      "0,942"
+     ],
+     [
+      "9",
+      "GRANAVOLEY ESPAGRUAS",
+      "8",
+      "7",
+      "2",
+      "5",
+      "2",
+      "0",
+      "2",
+      "3",
+      "11",
+      "16",
+      "0,688",
+      "552",
+      "602",
+      "0,917"
+     ],
+     [
+      "10",
+      "VOLEIBOL SAN PEDRO",
+      "4",
+      "8",
+      "1",
+      "7",
+      "1",
+      "0",
+      "1",
+      "6",
+      "7",
+      "21",
+      "0,333",
+      "551",
+      "646",
+      "0,853"
+     ],
+     [
+      "11",
+      "SIERRA ELVIRA",
+      "0",
+      "8",
+      "0",
+      "8",
+      "0",
+      "0",
+      "0",
+      "8",
+      "2",
+      "24",
+      "0,083",
+      "451",
+      "639",
+      "0,706"
+     ]
+    ]
+   },
+   "partidos": [
+    {
+     "jornada": 1,
+     "finde": {
+      "desde": "2026-10-03",
+      "hasta": "2026-10-04"
+     },
+     "fecha": "2026-10-04",
+     "hora": "12:00",
+     "local": "FUNDACIÓN CAJASOL ANDALUCÍA 1AF",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "1-3",
+     "lugar": "Dos Hermanas"
+    },
+    {
+     "jornada": 3,
+     "finde": {
+      "desde": "2026-10-17",
+      "hasta": "2026-10-18"
+     },
+     "fecha": "2026-10-18",
+     "hora": "12:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "AL-BAYYANA ROQUETAS",
+     "resultado": "3-1",
+     "lugar": "Sevilla"
+    },
+    {
+     "jornada": 4,
+     "finde": {
+      "desde": "2026-10-24",
+      "hasta": "2026-10-25"
+     },
+     "fecha": "2026-10-24",
+     "hora": "20:00",
+     "local": "AKUMAL SPORT NUTRITION CVSA",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "1-3",
+     "lugar": "Armilla"
+    },
+    {
+     "jornada": 5,
+     "finde": {
+      "desde": "2026-10-31",
+      "hasta": "2026-11-01"
+     },
+     "fecha": "2026-11-01",
+     "hora": "12:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "GRANAVOLEY ESPAGRUAS",
+     "resultado": "3-1",
+     "lugar": "Sevilla"
+    },
+    {
+     "jornada": 6,
+     "finde": {
+      "desde": "2026-11-07",
+      "hasta": "2026-11-08"
+     },
+     "fecha": "2026-11-07",
+     "hora": "18:00",
+     "local": "VOLEIBOL SAN PEDRO",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "1-3",
+     "lugar": "San Pedro de Alcántara"
+    },
+    {
+     "jornada": 7,
+     "finde": {
+      "desde": "2026-11-14",
+      "hasta": "2026-11-15"
+     },
+     "fecha": "2026-11-15",
+     "hora": "12:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "3STEVOLEY AIRZONE",
+     "resultado": "1-3",
+     "lugar": "CENTRO DEPORTIVO MENDIGORRIA (Sevilla)"
+    },
+    {
+     "jornada": 8,
+     "finde": {
+      "desde": "2026-11-21",
+      "hasta": "2026-11-22"
+     },
+     "fecha": "2026-11-22",
+     "hora": "10:30",
+     "local": "ACADEMIA VC ISONDA",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "1-3",
+     "lugar": "INSTALACIONES DEPORTIVAS EL NARANJO – P2 (Córdoba)"
+    },
+    {
+     "jornada": 9,
+     "finde": {
+      "desde": "2026-11-28",
+      "hasta": "2026-11-29"
+     },
+     "fecha": "2026-11-29",
+     "hora": "12:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "CDU ATARFE 1AF",
+     "resultado": "",
+     "lugar": "CENTRO DEPORTIVO MENDIGORRIA (Sevilla)"
+    },
+    {
+     "jornada": 10,
+     "finde": {
+      "desde": "2026-12-12",
+      "hasta": "2026-12-13"
+     },
+     "fecha": "2026-12-12",
+     "hora": "11:00",
+     "local": "CV CIUDAD DE MÁLAGA",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": "COMPLEJO DEPORTIVO UNIVERSITARIO MALAGA (Málaga)"
+    },
+    {
+     "jornada": 11,
+     "finde": {
+      "desde": "2026-12-19",
+      "hasta": "2026-12-20"
+     },
+     "fecha": "2026-12-20",
+     "hora": "12:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "SIERRA ELVIRA",
+     "resultado": "",
+     "lugar": "CENTRO DEPORTIVO MENDIGORRIA (Sevilla)"
+    },
+    {
+     "jornada": 12,
+     "finde": {
+      "desde": "2027-01-16",
+      "hasta": "2027-01-17"
+     },
+     "fecha": "2027-01-17",
+     "hora": "12:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "FUNDACIÓN CAJASOL ANDALUCÍA 1AF",
+     "resultado": "",
+     "lugar": "CENTRO DEPORTIVO MENDIGORRIA (Sevilla)"
+    },
+    {
+     "jornada": 14,
+     "finde": {
+      "desde": "2027-01-30",
+      "hasta": "2027-01-31"
+     },
+     "fecha": "2027-01-30",
+     "hora": "18:00",
+     "local": "AL-BAYYANA ROQUETAS",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": "C.D.U. JUAN GONZALEZ FERNANDEZ (El Parador)"
+    },
+    {
+     "jornada": 15,
+     "finde": {
+      "desde": "2027-02-06",
+      "hasta": "2027-02-07"
+     },
+     "fecha": "2027-02-07",
+     "hora": "12:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "AKUMAL SPORT NUTRITION CVSA",
+     "resultado": "",
+     "lugar": "CENTRO DEPORTIVO MENDIGORRIA (Sevilla)"
+    },
+    {
+     "jornada": 16,
+     "finde": {
+      "desde": "2027-02-13",
+      "hasta": "2027-02-14"
+     },
+     "fecha": "2027-02-14",
+     "hora": "13:30",
+     "local": "GRANAVOLEY ESPAGRUAS",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": "CENTRO DEPORTIVO JIRO (Ogíjares)"
+    },
+    {
+     "jornada": 17,
+     "finde": {
+      "desde": "2027-02-20",
+      "hasta": "2027-02-21"
+     },
+     "fecha": "2027-02-21",
+     "hora": "12:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "VOLEIBOL SAN PEDRO",
+     "resultado": "",
+     "lugar": "CENTRO DEPORTIVO MENDIGORRIA (Sevilla)"
+    },
+    {
+     "jornada": 18,
+     "finde": {
+      "desde": "2027-02-27",
+      "hasta": "2027-02-28"
+     },
+     "fecha": "2027-02-27",
+     "hora": "17:00",
+     "local": "3STEVOLEY AIRZONE",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": "PABELLÓN DEPORTIVO RUBÉN RUZAFA (Torre de Benagalbón)"
+    },
+    {
+     "jornada": 19,
+     "finde": {
+      "desde": "2027-03-06",
+      "hasta": "2027-03-07"
+     },
+     "fecha": "2027-03-07",
+     "hora": "12:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "ACADEMIA VC ISONDA",
+     "resultado": "",
+     "lugar": "CENTRO DEPORTIVO MENDIGORRIA (Sevilla)"
+    },
+    {
+     "jornada": 20,
+     "finde": {
+      "desde": "2027-03-13",
+      "hasta": "2027-03-14"
+     },
+     "fecha": "2027-03-14",
+     "hora": "10:00",
+     "local": "CDU ATARFE 1AF",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": "PABELLÓN POLIDEPORTIVO MUNICIPAL 1º DE MAYO ATARFE (Atarfe)"
+    },
+    {
+     "jornada": 21,
+     "finde": {
+      "desde": "2027-03-20",
+      "hasta": "2027-03-21"
+     },
+     "fecha": "2027-03-20",
+     "hora": "12:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "CV CIUDAD DE MÁLAGA",
+     "resultado": "",
+     "lugar": "Sevilla"
+    },
+    {
+     "jornada": 22,
+     "finde": {
+      "desde": "2027-04-24",
+      "hasta": "2027-04-25"
+     },
+     "fecha": "2027-04-25",
+     "hora": "12:45",
+     "local": "SIERRA ELVIRA",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": "Las Gabias"
+    }
+   ],
+   "proximos": [
+    {
+     "jornada": 9,
+     "finde": {
+      "desde": "2026-11-28",
+      "hasta": "2026-11-29"
+     },
+     "fecha": "2026-11-29",
+     "hora": "12:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "CDU ATARFE 1AF",
+     "resultado": "",
+     "lugar": "CENTRO DEPORTIVO MENDIGORRIA (Sevilla)"
+    },
+    {
+     "jornada": 10,
+     "finde": {
+      "desde": "2026-12-12",
+      "hasta": "2026-12-13"
+     },
+     "fecha": "2026-12-12",
+     "hora": "11:00",
+     "local": "CV CIUDAD DE MÁLAGA",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": "COMPLEJO DEPORTIVO UNIVERSITARIO MALAGA (Málaga)"
+    },
+    {
+     "jornada": 11,
+     "finde": {
+      "desde": "2026-12-19",
+      "hasta": "2026-12-20"
+     },
+     "fecha": "2026-12-20",
+     "hora": "12:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "SIERRA ELVIRA",
+     "resultado": "",
+     "lugar": "CENTRO DEPORTIVO MENDIGORRIA (Sevilla)"
+    }
+   ],
+   "ultimos": [
+    {
+     "jornada": 8,
+     "finde": {
+      "desde": "2026-11-21",
+      "hasta": "2026-11-22"
+     },
+     "fecha": "2026-11-22",
+     "hora": "10:30",
+     "local": "ACADEMIA VC ISONDA",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "1-3",
+     "lugar": "INSTALACIONES DEPORTIVAS EL NARANJO – P2 (Córdoba)"
+    },
+    {
+     "jornada": 7,
+     "finde": {
+      "desde": "2026-11-14",
+      "hasta": "2026-11-15"
+     },
+     "fecha": "2026-11-15",
+     "hora": "12:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "3STEVOLEY AIRZONE",
+     "resultado": "1-3",
+     "lugar": "CENTRO DEPORTIVO MENDIGORRIA (Sevilla)"
+    }
+   ],
+   "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=clasificacion&grupo=13&fase=14",
+   "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14"
+  },
+  {
+   "fuente": "federado",
+   "nombre": "LAS FLORES SEVILLA",
+   "categoria": "SENIOR",
+   "idCompeticion": 1366,
+   "competicion": "SEGUNDA DIVISIÓN ANDALUZA FEMENINA · Grupo 3 · Liga Regular grupo 3A",
+   "slug": "fed_1366_grupo_3_liga_regular_grupo_3a_las_flores_sevilla",
+   "clasificacion": {
+    "cabecera": [
+     "Pos",
+     "Equipo",
+     "Pts",
+     "PJ",
+     "PG",
+     "PP",
+     "PG3",
+     "PG2",
+     "PP1",
+     "PP0",
+     "SF",
+     "SC",
+     "CS",
+     "PF",
+     "PC",
+     "CP"
+    ],
+    "filas": [
+     [
+      "1",
+      "CV AMIGOS CÁDIZ A",
+      "9",
+      "3",
+      "3",
+      "0",
+      "3",
+      "0",
+      "0",
+      "0",
+      "9",
+      "0",
+      "∞",
+      "225",
+      "151",
+      "1,490"
+     ],
+     [
+      "2",
+      "LAS FLORES SEVILLA",
+      "6",
+      "3",
+      "2",
+      "1",
+      "2",
+      "0",
+      "0",
+      "1",
+      "6",
+      "3",
+      "2,000",
+      "214",
+      "192",
+      "1,115"
+     ],
+     [
+      "3",
+      "CLUB VOLEIBOL JEREZ ALBARIZA",
+      "6",
+      "3",
+      "2",
+      "1",
+      "2",
+      "0",
+      "0",
+      "1",
+      "7",
+      "4",
+      "1,750",
+      "267",
+      "233",
+      "1,146"
+     ],
+     [
+      "4",
+      "CV AMIGOS CÁDIZ B",
+      "6",
+      "3",
+      "2",
+      "1",
+      "2",
+      "0",
+      "0",
+      "1",
+      "6",
+      "4",
+      "1,500",
+      "225",
+      "204",
+      "1,103"
+     ],
+     [
+      "5",
+      "CLUB VOLEIBOL LA UNIÓN",
+      "5",
+      "3",
+      "2",
+      "1",
+      "1",
+      "1",
+      "0",
+      "1",
+      "7",
+      "6",
+      "1,167",
+      "277",
+      "286",
+      "0,969"
+     ],
+     [
+      "6",
+      "CV SAN FERNANDO",
+      "3",
+      "3",
+      "1",
+      "2",
+      "1",
+      "0",
+      "0",
+      "2",
+      "3",
+      "6",
+      "0,500",
+      "182",
+      "199",
+      "0,915"
+     ],
+     [
+      "7",
+      "TARSIS RENOVABLES CV CHIPIONA",
+      "1",
+      "3",
+      "0",
+      "3",
+      "0",
+      "0",
+      "1",
+      "2",
+      "3",
+      "9",
+      "0,333",
+      "218",
+      "273",
+      "0,799"
+     ],
+     [
+      "8",
+      "CV ALCORES",
+      "0",
+      "3",
+      "0",
+      "3",
+      "0",
+      "0",
+      "0",
+      "3",
+      "0",
+      "9",
+      "0,000",
+      "156",
+      "226",
+      "0,690"
+     ]
+    ]
+   },
+   "partidos": [
+    {
+     "jornada": 1,
+     "finde": {
+      "desde": "2026-11-07",
+      "hasta": "2026-11-08"
+     },
+     "fecha": "2026-11-07",
+     "hora": "16:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "CV ALCORES",
+     "resultado": "3-0",
+     "lugar": "Sevilla"
+    },
+    {
+     "jornada": 2,
+     "finde": {
+      "desde": "2026-11-14",
+      "hasta": "2026-11-15"
+     },
+     "fecha": "2026-11-14",
+     "hora": "17:30",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "CV SAN FERNANDO",
+     "resultado": "3-0",
+     "lugar": "Sevilla"
+    },
+    {
+     "jornada": 3,
+     "finde": {
+      "desde": "2026-11-21",
+      "hasta": "2026-11-22"
+     },
+     "fecha": "2026-11-21",
+     "hora": "12:30",
+     "local": "CV AMIGOS CÁDIZ A",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "3-0",
+     "lugar": "Cádiz"
+    },
+    {
+     "jornada": 4,
+     "finde": {
+      "desde": "2026-11-28",
+      "hasta": "2026-11-29"
+     },
+     "fecha": "2026-11-29",
+     "hora": "09:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "CLUB VOLEIBOL LA UNIÓN",
+     "resultado": "",
+     "lugar": "Sevilla"
+    },
+    {
+     "jornada": 5,
+     "finde": {
+      "desde": "2026-12-05",
+      "hasta": "2026-12-06"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "CLUB VOLEIBOL JEREZ ALBARIZA",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 6,
+     "finde": {
+      "desde": "2026-12-12",
+      "hasta": "2026-12-13"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "TARSIS RENOVABLES CV CHIPIONA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 7,
+     "finde": {
+      "desde": "2026-12-19",
+      "hasta": "2026-12-20"
+     },
+     "fecha": "2026-12-20",
+     "hora": "12:30",
+     "local": "CV AMIGOS CÁDIZ B",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": "Cádiz"
+    },
+    {
+     "jornada": 8,
+     "finde": {
+      "desde": "2027-01-16",
+      "hasta": "2027-01-17"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "CV ALCORES",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 9,
+     "finde": {
+      "desde": "2027-01-23",
+      "hasta": "2027-01-24"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "CV SAN FERNANDO",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 10,
+     "finde": {
+      "desde": "2027-01-30",
+      "hasta": "2027-01-31"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "CV AMIGOS CÁDIZ A",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 11,
+     "finde": {
+      "desde": "2027-02-06",
+      "hasta": "2027-02-07"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "CLUB VOLEIBOL LA UNIÓN",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 12,
+     "finde": {
+      "desde": "2027-02-13",
+      "hasta": "2027-02-14"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "CLUB VOLEIBOL JEREZ ALBARIZA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 13,
+     "finde": {
+      "desde": "2027-02-20",
+      "hasta": "2027-02-21"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "TARSIS RENOVABLES CV CHIPIONA",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 14,
+     "finde": {
+      "desde": "2027-02-27",
+      "hasta": "2027-02-28"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "CV AMIGOS CÁDIZ B",
+     "resultado": "",
+     "lugar": ""
+    }
+   ],
+   "proximos": [
+    {
+     "jornada": 4,
+     "finde": {
+      "desde": "2026-11-28",
+      "hasta": "2026-11-29"
+     },
+     "fecha": "2026-11-29",
+     "hora": "09:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "CLUB VOLEIBOL LA UNIÓN",
+     "resultado": "",
+     "lugar": "Sevilla"
+    },
+    {
+     "jornada": 5,
+     "finde": {
+      "desde": "2026-12-05",
+      "hasta": "2026-12-06"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "CLUB VOLEIBOL JEREZ ALBARIZA",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 6,
+     "finde": {
+      "desde": "2026-12-12",
+      "hasta": "2026-12-13"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "TARSIS RENOVABLES CV CHIPIONA",
+     "resultado": "",
+     "lugar": ""
+    }
+   ],
+   "ultimos": [
+    {
+     "jornada": 3,
+     "finde": {
+      "desde": "2026-11-21",
+      "hasta": "2026-11-22"
+     },
+     "fecha": "2026-11-21",
+     "hora": "12:30",
+     "local": "CV AMIGOS CÁDIZ A",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "3-0",
+     "lugar": "Cádiz"
+    },
+    {
+     "jornada": 2,
+     "finde": {
+      "desde": "2026-11-14",
+      "hasta": "2026-11-15"
+     },
+     "fecha": "2026-11-14",
+     "hora": "17:30",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "CV SAN FERNANDO",
+     "resultado": "3-0",
+     "lugar": "Sevilla"
+    }
+   ],
+   "enlace": "https://favoley.net/publico/competicion_imprimir.php?id_competicion=1366&modo=clasificacion",
+   "enlaceCalendario": "https://favoley.net/publico/competicion_imprimir.php?id_competicion=1366&modo=calendario"
+  }
+ ],
  "pabellones": {
   "1300|CEU SAN PABLO B|C.V. XTREM ESPARTINAS|7|2026-11-25|18:00": "Pabellón Fundación CEU Andalucía – P2 (Bormujos)",
   "1300|MAIRENA VOLEY CLUB-MAIRENA ALJ|PALESTRA C.V. A|7|2026-11-28|10:00": "PABELLÓN CUBIERTO MARINA ALABAU- CAVALERI – P3 (Mairena del Aljarafe)",
@@ -319,5 +4995,5 @@
   "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=52&fase=57&jornada=3": "2026-11-28T11:46:26.316Z",
   "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14&jornada=7": "2026-11-28T11:46:31.321Z"
  },
- "actualizado": "2026-11-28T19:44:33.347Z"
+ "actualizado": "2026-11-28T11:46:31.323Z"
 }
