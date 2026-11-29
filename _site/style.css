@@ -1,0 +1,105 @@
+:root {
+  --morado: #5b2a86;
+  --morado-claro: #efe7f7;
+  --texto: #1d1b20;
+  --suave: #6b6573;
+  --fondo: #f6f4f8;
+  --borde: #e6e1ec;
+  --verde: #1f7a3f;
+  --rojo: #b3261e;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+  line-height: 1.4;
+}
+
+.contenedor { max-width: 760px; margin: 0 auto; padding: 1rem 1rem 2rem; }
+
+a { color: var(--morado); }
+
+h1 { margin: 0; font-size: 1.5rem; }
+h2 { margin: 0 0 .75rem; font-size: 1.1rem; }
+h3 { margin: 1rem 0 .4rem; font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: var(--suave); }
+h2 + h3 { margin-top: 0; }
+
+.meta { margin: .25rem 0 0; color: var(--suave); font-size: .9rem; }
+.vacio { color: var(--suave); margin: 0; }
+
+/* Portada */
+.portada { text-align: center; margin: .5rem 0 1.25rem; }
+.portada img { width: 56px; height: 56px; }
+
+.tarjeta {
+  background: #fff;
+  border: 1px solid var(--borde);
+  border-radius: 14px;
+  padding: 1rem 1.1rem;
+  margin-bottom: 1rem;
+}
+
+/* Lista de equipos */
+.equipos { list-style: none; margin: 0; padding: 0; }
+.equipos li + li { border-top: 1px solid var(--borde); }
+.equipo {
+  display: flex; align-items: center; gap: .75rem;
+  padding: .6rem .25rem; text-decoration: none; color: inherit;
+}
+.equipo:hover { background: var(--morado-claro); border-radius: 8px; }
+.equipo img { width: 34px; height: 34px; flex: none; }
+.e-texto { display: flex; flex-direction: column; min-width: 0; flex: 1; }
+.e-nombre { font-weight: 600; }
+.e-etiqueta { display: block; font-weight: 400; font-size: .8rem; color: var(--morado); }
+.e-prox { font-size: .85rem; color: var(--suave); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.e-pos {
+  flex: none; font-weight: 700; color: var(--morado);
+  background: var(--morado-claro); border-radius: 999px; padding: .2rem .6rem; font-size: .95rem;
+}
+.e-pos small { font-weight: 400; color: var(--suave); }
+
+.actualizado { text-align: center; color: var(--suave); font-size: .8rem; }
+
+/* Página de equipo */
+.volver { display: inline-block; margin-bottom: .75rem; text-decoration: none; font-size: .9rem; }
+.cabecera-equipo { display: flex; gap: .9rem; align-items: center; margin-bottom: 1rem; }
+.cabecera-equipo img { width: 54px; height: 54px; flex: none; }
+
+.partidos { list-style: none; margin: 0; padding: 0; }
+.partido { padding: .55rem 0; }
+.partido + .partido { border-top: 1px solid var(--borde); }
+.p-fecha { font-weight: 600; font-size: .95rem; text-transform: capitalize; }
+.p-jor { margin-left: .5rem; font-weight: 400; font-size: .75rem; color: var(--suave); background: var(--fondo); border-radius: 6px; padding: .05rem .35rem; }
+.p-rival { margin-top: .1rem; }
+.p-lugar-tipo { color: var(--suave); font-size: .85rem; }
+.p-lugar { font-size: .82rem; color: var(--suave); margin-top: .1rem; }
+.res { font-weight: 700; margin-left: .35rem; padding: .05rem .45rem; border-radius: 6px; background: var(--fondo); }
+.res.gana { color: var(--verde); background: #e5f4ea; }
+.res.pierde { color: var(--rojo); background: #fbe9e7; }
+
+.tabla-scroll { overflow-x: auto; }
+.clasif { width: 100%; border-collapse: collapse; font-size: .88rem; }
+.clasif th, .clasif td { padding: .4rem .35rem; text-align: center; white-space: nowrap; }
+.clasif th { color: var(--suave); font-weight: 600; border-bottom: 1px solid var(--borde); }
+.clasif td:nth-child(2), .clasif th:nth-child(2) { text-align: left; white-space: normal; }
+.clasif td:nth-child(3) { font-weight: 700; }
+.clasif tr.nuestro td { background: var(--morado-claro); font-weight: 700; color: var(--morado); }
+.fuente { margin: .75rem 0 0; font-size: .85rem; }
+
+.botones { display: flex; flex-wrap: wrap; gap: .5rem; }
+.boton {
+  display: inline-block; padding: .6rem .9rem; border-radius: 10px;
+  background: var(--morado); color: #fff; text-decoration: none; font-weight: 600; font-size: .92rem;
+}
+.boton.secundario { background: var(--morado-claro); color: var(--morado); }
+
+footer { margin-top: 1.5rem; text-align: center; color: var(--suave); font-size: .78rem; }
+
+@media (max-width: 560px) {
+  .clasif .extra { display: none; }
+  h1 { font-size: 1.3rem; }
+}

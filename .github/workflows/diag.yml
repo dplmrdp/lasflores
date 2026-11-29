@@ -9,8 +9,6 @@ jobs:
       - name: favoley.net desde GitHub
         run: |
           UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
-          for u in "https://favoley.net/publico/competicion_imprimir.php?id_competicion=1300&modo=todo" "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300"; do
-            echo "=== $u"
-            curl -sS -m 30 -A "$UA" -o o.html -w "code=%{http_code} size=%{size_download}\n" "$u" || echo FALLO
-            grep -o "<title>[^<]*" o.html | head -1; grep -c "cal-print-match" o.html || true; grep -o "LAS FLORES SEVILLA [A-Z]*" o.html | sort -u | head
-          done
+          curl -sS -m 30 -A "$UA" -D h.txt -o o.html -w "code=%{http_code} size=%{size_download}\n" "https://favoley.net/publico/competicion_imprimir.php?id_competicion=1300&modo=todo" || true
+          echo "--- cabeceras"; grep -iE "^(HTTP|server|set-cookie|cf-|x-|retry|refresh)" h.txt | sed 's/=[^;]\{12\}[^;]*/=…/'
+          echo "--- cuerpo"; head -c 2500 o.html | sed 's/[a-f0-9]\{24,\}/<hex>/g'
