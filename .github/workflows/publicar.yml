@@ -5,8 +5,9 @@ name: Federado y web
 
 on:
   schedule:
-    # GitHub usa hora UTC: 7, 12 y 17 UTC = 8, 13 y 18 h en invierno (9, 14 y 19 h en verano).
-    - cron: "0 7,12,17 * * *"
+    # GitHub usa hora UTC y retrasa (o se salta) a menudo las tareas programadas a la hora en punto,
+    # así que se programan unos minutos antes: 6:41, 11:41 y 16:41 UTC ≈ 8, 13 y 18 h en invierno.
+    - cron: "41 6,11,16 * * *"
   push:
     branches: [main]
     paths:
