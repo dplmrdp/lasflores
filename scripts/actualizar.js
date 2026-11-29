@@ -48,7 +48,8 @@ function crearHttp(pausaMs) {
         }
         const html = await r.text();
         ultimaRespuesta = { url, estado: r.status, html };
-        if (/Verificaci[oó]n de acceso/i.test(html.slice(0, 600))) {
+        // Páginas de comprobación anti-robots de favoley.net ("Verificación de acceso", "Un momento…").
+        if (/Verificaci[oó]n de acceso|<title>\s*Un momento/i.test(html.slice(0, 1500))) {
           throw new Bloqueado("la web ha activado su verificación anti-consultas; se reintentará en la próxima ejecución");
         }
         if (/The requested URL was rejected/i.test(html.slice(0, 2000))) {

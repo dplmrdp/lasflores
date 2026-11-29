@@ -90,6 +90,13 @@ async function recogerFederado(http, cfg, log = console.log, previo = null) {
       // modo=todo: clasificaciones y calendarios de todos los grupos en una sola página.
       const html = await http.get(`${FAV_IMPRIMIR}?id_competicion=${id}&modo=todo`);
       const titulo = L.favImpTitulo(html);
+      // Si la página no tiene la estructura esperada (otra página, error, comprobación anti-robots…),
+      // no es que no haya equipos: se conservan los datos anteriores de esta competición.
+      if (!L.favImpClasificaciones(html).length) {
+        const e = new Error(`la página de la competición ${id} no tiene clasificaciones ("${titulo || "sin título"}")`);
+        e.name = "Bloqueado";
+        throw e;
+      }
       const secciones = L.favImpClasificaciones(html)
         .map(c => ({ ...c, nuestros: c.clasificacion.filas.map(f => f[1]).filter(n => L.norm(n).includes(filtro)) }))
         .filter(c => c.nuestros.length);
@@ -148,6 +155,11 @@ async function recogerFederado(http, cfg, log = console.log, previo = null) {
   for (const eq of out) for (const x of [...(eq.partidos || []), ...(eq.proximos || []), ...(eq.ultimos || [])]) {
     if (x._comp !== undefined) { const k = clavePartido(x); if (pabellones[k]) x.lugar = pabellones[k]; }
     delete x._comp; delete x._clave;
+  }
+  // Red de seguridad: nunca dejar el federado vacío si antes había equipos.
+  if (!out.length && previo?.equipos?.length) {
+    log("  ⚠ no se ha obtenido ningún equipo: se conservan los datos anteriores");
+    return { equipos: previo.equipos, incompleto: true, pabellones: previo.pabellones || {}, gruposIds: previo.gruposIds || {}, consultadas: previo.consultadas || {} };
   }
   log(`Federado: ${out.length} equipos${incompleto ? " (algunos con datos anteriores)" : ""}`);
   return { equipos: out, incompleto, pabellones, gruposIds, consultadas };
