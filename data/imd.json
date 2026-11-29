@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T15:06:12.412Z",
+ "actualizado": "2026-11-29T19:00:39.698Z",
  "competicion": "XLII JUEGOS DEPORTIVOS MUNICIPALES 2026-2027",
  "equipos": [
   {
@@ -337,7 +337,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-11-29T15:06:12.411Z"
+   "visto": "2026-11-29T19:00:39.698Z"
   },
   {
    "fuente": "imd",
@@ -365,6 +365,20 @@
     "filas": [
      [
       "1",
+      "CD COLEGIO CLARET",
+      "4",
+      "4",
+      "0",
+      "0",
+      "0",
+      "12",
+      "1",
+      "270",
+      "186",
+      "8"
+     ],
+     [
+      "2",
       "LFS ARCO DE LA MACARENA",
       "4",
       "3",
@@ -376,20 +390,6 @@
       "258",
       "176",
       "7"
-     ],
-     [
-      "2",
-      "CD COLEGIO CLARET",
-      "4",
-      "3",
-      "1",
-      "0",
-      "0",
-      "9",
-      "1",
-      "207",
-      "156",
-      "6"
      ],
      [
       "3",
@@ -449,6 +449,20 @@
      ],
      [
       "7",
+      "CD ARBOLEDA BLUE",
+      "4",
+      "0",
+      "0",
+      "4",
+      "0",
+      "2",
+      "12",
+      "177",
+      "284",
+      "4"
+     ],
+     [
+      "8",
       "PALESTRA B C.V.",
       "4",
       "0",
@@ -460,20 +474,6 @@
       "152",
       "252",
       "4"
-     ],
-     [
-      "8",
-      "CD ARBOLEDA BLUE",
-      "4",
-      "0",
-      "1",
-      "3",
-      "0",
-      "2",
-      "9",
-      "147",
-      "221",
-      "3"
      ]
     ]
    },
@@ -674,7 +674,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-11-29T15:06:12.411Z"
+   "visto": "2026-11-29T19:00:39.698Z"
   },
   {
    "fuente": "imd",
@@ -1011,7 +1011,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-11-29T15:06:12.411Z"
+   "visto": "2026-11-29T19:00:39.698Z"
   },
   {
    "fuente": "imd",
@@ -1348,7 +1348,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-11-29T15:06:12.411Z"
+   "visto": "2026-11-29T19:00:39.698Z"
   },
   {
    "fuente": "imd",
@@ -1685,7 +1685,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-11-29T15:06:12.411Z"
+   "visto": "2026-11-29T19:00:39.698Z"
   },
   {
    "fuente": "imd",
@@ -2022,7 +2022,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-11-29T15:06:12.411Z"
+   "visto": "2026-11-29T19:00:39.698Z"
   },
   {
    "fuente": "imd",
@@ -2359,7 +2359,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-11-29T15:06:12.411Z"
+   "visto": "2026-11-29T19:00:39.698Z"
   },
   {
    "fuente": "imd",
@@ -2696,7 +2696,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-11-29T15:06:12.411Z"
+   "visto": "2026-11-29T19:00:39.698Z"
   },
   {
    "fuente": "imd",
@@ -3033,7 +3033,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-11-29T15:06:12.411Z"
+   "visto": "2026-11-29T19:00:39.698Z"
   },
   {
    "fuente": "imd",
@@ -3370,7 +3370,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-11-29T15:06:12.411Z"
+   "visto": "2026-11-29T19:00:39.698Z"
   }
  ]
 }
