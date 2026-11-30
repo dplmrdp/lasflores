@@ -189,7 +189,7 @@ function listaPartidos(partidos, nombre, jugados) {
     const etiqueta = v2() && !jugados ? cuando(p) : "";
     return `<li class="partido${v2() && !jugados && i === 0 ? " destacado" : ""}">
   ${etiqueta ? `<span class="p-cuando">${esc(etiqueta)}</span>` : ""}<div class="p-fecha">${esc(fechaLarga(p))}${p.jornada ? `<span class="p-jor">J${p.jornada}</span>` : ""}</div>
-  <div class="p-rival"><span class="p-lugar-tipo">${casa ? "vs" : "en"}</span> ${esc(r)}${res ? ` <span class="res ${res.clase}">${esc(res.txt)}</span>` : ""}</div>
+  <div class="p-rival"><span class="lv ${casa ? "local" : "visitante"}">${casa ? "Local" : "Visitante"}</span> <span class="p-lugar-tipo">vs</span> ${esc(r)}${res ? ` <span class="res ${res.clase}">${esc(res.txt)}</span>` : ""}</div>
   ${!jugados && p.lugar ? `<div class="p-lugar">📍 <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(lugarCompleto(p.lugar))}" target="_blank" rel="noopener">${esc(lugarCompleto(p.lugar))}</a></div>` : ""}
 </li>`;
   }).join("")}</ul>`;
@@ -272,7 +272,7 @@ function filaIndice(eq, etiqueta) {
   const pos = posicion(eq);
   const prox = eq.proximos?.[0];
   const r = prox && rival(prox, eq.nombre);
-  const linea = prox ? `${fechaLarga(prox)} · ${r.casa ? "vs" : "en"} ${r.rival}` : "Sin partidos programados";
+  const linea = prox ? `${fechaLarga(prox)} · ${r.casa ? "Local" : "Visitante"} vs ${r.rival}` : "Sin partidos programados";
   const pronto = v2() && prox ? cuando(prox) : "";
   return `<li><a class="equipo" href="equipos/${eq.slug}.html"${v2() ? ` style="--c:${colorDe(eq.nombre)}"` : ""}>
   <img src="${icono(eq.nombre)}" alt="">

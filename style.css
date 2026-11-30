@@ -123,3 +123,7 @@ footer { margin-top: 1.5rem; text-align: center; color: var(--suave); font-size:
 
 .actualizado.arriba { margin: -.5rem 0 1rem; }
 .sello.viejo { color: #b3261e; font-weight: 600; }
+
+.lv { font-size: .7rem; font-weight: 600; text-transform: uppercase; letter-spacing: .03em; padding: .02rem .35rem; border-radius: 5px; vertical-align: 1px; }
+.lv.local { background: #e5f4ea; color: #1f7a3f; }
+.lv.visitante { background: #eef0f4; color: #5a6270; }

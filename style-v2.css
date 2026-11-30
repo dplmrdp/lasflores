@@ -245,3 +245,7 @@ footer { margin-top: 1.6rem; text-align: center; color: var(--suave); font-size:
 .cabecera-equipo + .actualizado.arriba { margin: -.35rem 0 .6rem; }
 .sello { white-space: nowrap; }
 .sello.viejo { color: var(--rojo); font-weight: 650; }
+
+.lv { font-size: .64rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; padding: .02rem .35rem; border-radius: 5px; vertical-align: 1px; }
+.lv.local { background: color-mix(in srgb, var(--verde) 14%, var(--tarjeta)); color: var(--verde); }
+.lv.visitante { background: var(--fondo); color: var(--suave); border: 1px solid var(--borde); }
