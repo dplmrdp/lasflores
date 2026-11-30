@@ -23,8 +23,10 @@ function fechaLarga(p) {
     // Sin fecha concreta: el fin de semana de su jornada.
     const { desde, hasta } = p.finde;
     if (desde === hasta) return `${diaCorto(desde)} · hora por confirmar`;
-    const mismoMes = desde.slice(0, 7) === hasta.slice(0, 7);
-    return `Fin de semana ${diaCorto(desde, !mismoMes)}–${diaCorto(hasta)} · por confirmar`;
+    // "Finde 19–20 dic" (o "Finde 31 ene–1 feb" si cambia de mes).
+    const [, m1, d1] = desde.split("-").map(Number), [, m2, d2] = hasta.split("-").map(Number);
+    const rango = m1 === m2 ? `${d1}–${d2} ${MESES[m2 - 1]}` : `${d1} ${MESES[m1 - 1]}–${d2} ${MESES[m2 - 1]}`;
+    return `Finde ${rango} · por confirmar`;
   }
   if (!p.fecha) return "Fecha por confirmar";
   return `${diaCorto(p.fecha)}${p.hora && p.hora !== "00:00" ? " · " + p.hora : ""}`;
@@ -189,7 +191,7 @@ function listaPartidos(partidos, nombre, jugados) {
     const etiqueta = v2() && !jugados ? cuando(p) : "";
     return `<li class="partido${v2() && !jugados && i === 0 ? " destacado" : ""}">
   ${etiqueta ? `<span class="p-cuando">${esc(etiqueta)}</span>` : ""}<div class="p-fecha">${esc(fechaLarga(p))}${p.jornada ? `<span class="p-jor">J${p.jornada}</span>` : ""}</div>
-  <div class="p-rival"><span class="lv ${casa ? "local" : "visitante"}">${casa ? "Local" : "Visitante"}</span> <span class="p-lugar-tipo">vs</span> ${esc(r)}${res ? ` <span class="res ${res.clase}">${esc(res.txt)}</span>` : ""}</div>
+  <div class="p-rival"><span class="lv ${casa ? "local" : "visitante"}">${casa ? "En casa" : "Fuera"}</span> <span class="p-lugar-tipo">vs</span> ${esc(r)}${res ? ` <span class="res ${res.clase}">${esc(res.txt)}</span>` : ""}</div>
   ${!jugados && p.lugar ? `<div class="p-lugar">📍 <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(lugarCompleto(p.lugar))}" target="_blank" rel="noopener">${esc(lugarCompleto(p.lugar))}</a></div>` : ""}
 </li>`;
   }).join("")}</ul>`;
@@ -259,7 +261,7 @@ document.querySelectorAll("[data-copiar]").forEach(b => b.addEventListener("clic
   <span class="cab-pos"><b>${esc(posicion(eq).pos)}º</b><small>de ${posicion(eq).de}</small></span>` : ""}
 </header>
 <p class="actualizado arriba">Datos actualizados · ${sello(eq.fuente, actualizado)}</p>
-<section class="tarjeta"><h2>Próximos partidos</h2>${listaPartidos(eq.proximos, eq.nombre, false)}${eq.enlaceCalendario ? `<p class="fuente"><a href="${esc(eq.enlaceCalendario)}" target="_blank" rel="noopener">Calendario oficial completo ↗</a></p>` : ""}</section>
+<section class="tarjeta"><h2>Próximos partidos</h2>${listaPartidos((eq.proximos || []).slice(0, 2), eq.nombre, false)}${eq.enlaceCalendario ? `<p class="fuente"><a href="${esc(eq.enlaceCalendario)}" target="_blank" rel="noopener">Calendario oficial completo ↗</a></p>` : ""}</section>
 <section class="tarjeta"><h2>Últimos resultados</h2>${listaPartidos(eq.ultimos, eq.nombre, true)}</section>
 <section class="tarjeta"><h2>Clasificación</h2>${tablaClasificacion(eq)}<p class="fuente">
   <a href="${esc(eq.enlace)}" target="_blank" rel="noopener">Clasificación oficial ↗</a>${eq.enlaceCalendario ? ` · <a href="${esc(eq.enlaceCalendario)}" target="_blank" rel="noopener">Calendario oficial ↗</a>` : ""}
@@ -272,7 +274,7 @@ function filaIndice(eq, etiqueta) {
   const pos = posicion(eq);
   const prox = eq.proximos?.[0];
   const r = prox && rival(prox, eq.nombre);
-  const linea = prox ? `${fechaLarga(prox)} · ${r.casa ? "Local" : "Visitante"} vs ${r.rival}` : "Sin partidos programados";
+  const linea = prox ? `${fechaLarga(prox)} · ${r.casa ? "En casa" : "Fuera"} vs ${r.rival}` : "Sin partidos programados";
   const pronto = v2() && prox ? cuando(prox) : "";
   return `<li><a class="equipo" href="equipos/${eq.slug}.html"${v2() ? ` style="--c:${colorDe(eq.nombre)}"` : ""}>
   <img src="${icono(eq.nombre)}" alt="">
