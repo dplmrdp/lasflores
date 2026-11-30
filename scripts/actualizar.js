@@ -150,7 +150,16 @@ function volcar(fuente) {
     }
   }
 
-  if (args.has("--federado")) {
+  // --si-antiguo N: descargar el federado solo si los datos tienen más de N horas.
+  let federado = args.has("--federado");
+  const ia = process.argv.indexOf("--si-antiguo");
+  if (federado && ia > 0) {
+    const horas = Number(process.argv[ia + 1]) || 5;
+    const edad = datos.federado?.actualizado ? (Date.now() - Date.parse(datos.federado.actualizado)) / 36e5 : Infinity;
+    if (edad < horas) { log(`Federado: actualizado hace ${edad.toFixed(1)} h (< ${horas} h), no se descarga.`); federado = false; }
+  }
+
+  if (federado) {
     try {
       const fed = await recogerFederado(crearHttp((cfg.federado.pausaSegundos ?? 5) * 1000), cfg.federado, log, datos.federado);
       fed.equipos = protegerEquipos(fed.equipos, datos.federado?.equipos, e => e.slug, "Federado");

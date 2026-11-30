@@ -1,6 +1,7 @@
 # Descarga el federado (favoley.net sí responde desde GitHub) y publica la web en GitHub Pages.
 # - Programado: 3 veces al día (8, 13 y 18 h en invierno) descarga el federado y publica.
-# - Al subir datos del IMD desde el PC (data/imd.json) o cambiar el código: solo publica.
+# - Al subir datos del IMD desde el PC (data/imd.json) o cambiar el código: publica, y descarga
+#   también el federado si tiene más de 5 horas.
 name: Federado y web
 
 on:
@@ -43,11 +44,18 @@ jobs:
         with:
           node-version: 20
 
+      # Programado o a mano: siempre. Al llegar datos del IMD desde el PC (push): solo si el federado
+      # tiene más de 5 horas (las tareas programadas de GitHub se retrasan o se saltan a menudo).
       - name: Descargar federado
         id: federado
-        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.federado)
+        if: github.event_name != 'workflow_dispatch' || inputs.federado
         continue-on-error: true
-        run: node scripts/actualizar.js --federado
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            node scripts/actualizar.js --federado --si-antiguo 5
+          else
+            node scripts/actualizar.js --federado
+          fi
 
       - name: Guardar datos del federado
         if: steps.federado.conclusion == 'success' || steps.federado.outcome == 'failure'
