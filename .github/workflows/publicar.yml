@@ -53,6 +53,9 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "push" ]; then
             node scripts/actualizar.js --federado --si-antiguo 5
+          elif [ "${{ github.event_name }}" = "schedule" ]; then
+            # Respaldo: la tarea programada de Claude lo lanza a las 7:47, 13:47 y 19:47 (hora de Madrid).
+            node scripts/actualizar.js --federado --si-antiguo 3
           else
             node scripts/actualizar.js --federado
           fi
