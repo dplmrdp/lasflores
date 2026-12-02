@@ -46,6 +46,21 @@ async function recogerImd(http, cfg, log = console.log) {
   const pref = L.norm(cfg.prefijo || cfg.busqueda);
   const equipos = lista.filter(e => L.norm(e.nombre).startsWith(pref) && /VOLEI/i.test(e.deporte));
   log(`IMD: ${equipos.length} equipos (${lista.length} resultados de la búsqueda)`);
+
+  // Equipos del club con otro nombre (config.json → imd.equiposExtra), p. ej. "LAS FLORES DE PÍO XII".
+  for (const extra of cfg.equiposExtra || []) {
+    const N = L.norm(extra);
+    // Se busca por el nombre completo y, si no aparece, por su palabra más larga.
+    const palabra = N.split(" ").sort((a, b) => b.length - a.length)[0];
+    let encontrados = [];
+    for (const q of [extra, palabra]) {
+      const r = L.imdEquipos(await http.post(IMD_URL, { ...base, com, busqueda: q }));
+      encontrados = r.filter(e => L.norm(e.nombre) === N && /VOLEI/i.test(e.deporte));
+      if (encontrados.length) break;
+    }
+    if (!encontrados.length) log(`  aviso: no encuentro el equipo extra "${extra}" en el IMD`);
+    for (const e of encontrados) if (!equipos.some(x => x.id === e.id)) equipos.push(e);
+  }
   if (!equipos.length) throw new Error(`la búsqueda "${cfg.busqueda}" no devuelve equipos de voleibol`);
 
   const hoy = hoyISO();

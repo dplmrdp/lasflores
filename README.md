@@ -48,7 +48,8 @@ clic en **`instalar_tarea.cmd`** para crear la tarea programada.
 Todo está en `config.json`:
 
 - `imd.busqueda` / `imd.prefijo`: texto con el que se buscan los equipos en el IMD (ahora `LFS`).
-  `imd.competicion` vacío = la temporada más reciente.
+  `imd.competicion` vacío = la temporada más reciente. `imd.equiposExtra`: equipos del club con otro
+  nombre, escritos tal cual aparecen en el IMD (por ejemplo `"LAS FLORES DE PÍO XII"`).
 - `federado.competiciones`: un enlace de favoley.net por competición (`...&id=1300`). Se muestran
   todos los grupos de esa competición en los que aparece `federado.filtro` (`LAS FLORES`).
 

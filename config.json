@@ -9,13 +9,17 @@
     "ARCHIVO DE INDIAS": "granate",
     "ARCO DE LA MACARENA": "verde",
     "LA ALAMEDA": "naranja",
-    "PLAZA ESPAÑA": "turquesa"
+    "PLAZA ESPAÑA": "turquesa",
+    "PIO XII": "rojo"
   },
   "direcciones": {},
   "imd": {
     "busqueda": "LFS",
     "prefijo": "LFS ",
-    "competicion": ""
+    "competicion": "",
+    "equiposExtra": [
+      "LAS FLORES DE PÍO XII"
+    ]
   },
   "federado": {
     "filtro": "LAS FLORES",
