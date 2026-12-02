@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T15:09:12.296Z",
+ "actualizado": "2026-12-02T12:27:49.639Z",
  "competicion": "XLII JUEGOS DEPORTIVOS MUNICIPALES 2026-2027",
  "equipos": [
   {
@@ -56,6 +56,20 @@
      ],
      [
       "3",
+      "CD SALESIANOS TRINIDAD AZUL",
+      "4",
+      "3",
+      "0",
+      "1",
+      "0",
+      "9",
+      "3",
+      "281",
+      "201",
+      "7"
+     ],
+     [
+      "4",
       "GOLDEN TEAM",
       "4",
       "3",
@@ -69,7 +83,7 @@
       "7"
      ],
      [
-      "4",
+      "5",
       "CV ALJAVOLEY MVC AMARILLO",
       "4",
       "2",
@@ -83,49 +97,21 @@
       "6"
      ],
      [
-      "5",
-      "CD SALESIANOS TRINIDAD AZUL",
-      "4",
-      "2",
-      "1",
-      "1",
-      "0",
-      "6",
-      "3",
-      "206",
-      "166",
-      "5"
-     ],
-     [
       "6",
       "LFS ARCHIVO DE INDIAS",
       "4",
       "1",
-      "1",
-      "2",
+      "0",
+      "3",
       "0",
       "2",
-      "7",
-      "141",
-      "217",
-      "4"
-     ],
-     [
-      "7",
-      "CD ADRIANO C",
-      "4",
-      "0",
-      "0",
-      "4",
-      "0",
-      "1",
-      "11",
+      "10",
       "176",
-      "297",
-      "4"
+      "292",
+      "5"
      ],
      [
-      "8",
+      "7",
       "LA FÁBRICA VARA DE REY",
       "4",
       "0",
@@ -136,6 +122,20 @@
       "11",
       "180",
       "293",
+      "4"
+     ],
+     [
+      "8",
+      "CD ADRIANO C",
+      "4",
+      "0",
+      "0",
+      "4",
+      "0",
+      "1",
+      "11",
+      "176",
+      "297",
       "4"
      ]
     ]
@@ -177,7 +177,7 @@
      "hora": "18:30",
      "local": "LFS ARCHIVO DE INDIAS",
      "visitante": "CD SALESIANOS TRINIDAD AZUL",
-     "resultado": "",
+     "resultado": "0-3",
      "lugar": "COLEGIO SALESIANOS SANTISIMA TRINIDAD VB-C/ MARIA AUXILIADORA, Nº 18",
      "obs": "CC 3"
     },
@@ -284,16 +284,6 @@
    ],
    "proximos": [
     {
-     "jornada": 4,
-     "fecha": "2026-12-01",
-     "hora": "18:30",
-     "local": "LFS ARCHIVO DE INDIAS",
-     "visitante": "CD SALESIANOS TRINIDAD AZUL",
-     "resultado": "",
-     "lugar": "COLEGIO SALESIANOS SANTISIMA TRINIDAD VB-C/ MARIA AUXILIADORA, Nº 18",
-     "obs": "CC 3"
-    },
-    {
      "jornada": 5,
      "fecha": "2026-12-12",
      "hora": "09:00",
@@ -312,9 +302,29 @@
      "resultado": "",
      "lugar": "COLEGIO SANTA ANA-PEDRO PEREZ FERNANDEZ. 19-21",
      "obs": "VIERNES"
+    },
+    {
+     "jornada": 7,
+     "fecha": "2027-01-09",
+     "hora": "10:30",
+     "local": "LFS ARCHIVO DE INDIAS",
+     "visitante": "LA FÁBRICA VARA DE REY",
+     "resultado": "",
+     "lugar": "CD SAN JERONIMO PABELLON VB-2-C/ MEDINA Y GALNARES, 4",
+     "obs": "SABADO"
     }
    ],
    "ultimos": [
+    {
+     "jornada": 4,
+     "fecha": "2026-12-01",
+     "hora": "18:30",
+     "local": "LFS ARCHIVO DE INDIAS",
+     "visitante": "CD SALESIANOS TRINIDAD AZUL",
+     "resultado": "0-3",
+     "lugar": "COLEGIO SALESIANOS SANTISIMA TRINIDAD VB-C/ MARIA AUXILIADORA, Nº 18",
+     "obs": "CC 3"
+    },
     {
      "jornada": 3,
      "fecha": "2026-11-20",
@@ -324,20 +334,10 @@
      "resultado": "1-2",
      "lugar": "CEIP FRANCISCA ROMERO VB-1 EXT.-calle El Real de la Jara número 48, 41008 Sevilla",
      "obs": "VIERNES"
-    },
-    {
-     "jornada": 2,
-     "fecha": "2026-11-14",
-     "hora": "12:00",
-     "local": "LFS ARCHIVO DE INDIAS",
-     "visitante": "CV ALJAVOLEY MVC AMARILLO",
-     "resultado": "0-3",
-     "lugar": "CD SAN JERONIMO PABELLON VB-1-C/ MEDINA GALNARES, 4",
-     "obs": "SABADO"
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-01T15:09:12.296Z"
+   "visto": "2026-12-02T12:27:49.639Z"
   },
   {
    "fuente": "imd",
@@ -674,7 +674,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-01T15:09:12.296Z"
+   "visto": "2026-12-02T12:27:49.639Z"
   },
   {
    "fuente": "imd",
@@ -730,34 +730,20 @@
      ],
      [
       "3",
-      "LFS LA ALAMEDA",
-      "4",
-      "2",
-      "0",
-      "2",
-      "0",
-      "5",
-      "6",
-      "231",
-      "260",
-      "6"
-     ],
-     [
-      "4",
       "CD RECRESPORT C",
       "4",
       "3",
+      "0",
       "1",
       "0",
-      "0",
-      "6",
-      "3",
-      "207",
-      "175",
-      "6"
+      "7",
+      "5",
+      "271",
+      "247",
+      "7"
      ],
      [
-      "5",
+      "4",
       "CV ALJAVOLEY MVC AZUL",
       "4",
       "2",
@@ -771,18 +757,32 @@
       "6"
      ],
      [
-      "6",
-      "CD SALESIANOS TRINIDAD ROJO",
+      "5",
+      "LFS LA ALAMEDA",
       "4",
-      "1",
-      "1",
       "2",
       "0",
       "2",
-      "7",
-      "154",
-      "196",
-      "4"
+      "0",
+      "5",
+      "6",
+      "231",
+      "260",
+      "6"
+     ],
+     [
+      "6",
+      "CD SALESIANOS TRINIDAD ROJO",
+      "4",
+      "2",
+      "0",
+      "2",
+      "0",
+      "4",
+      "8",
+      "226",
+      "260",
+      "6"
      ],
      [
       "7",
@@ -1011,7 +1011,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-01T15:09:12.296Z"
+   "visto": "2026-12-02T12:27:49.639Z"
   },
   {
    "fuente": "imd",
@@ -1348,7 +1348,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-01T15:09:12.296Z"
+   "visto": "2026-12-02T12:27:49.639Z"
   },
   {
    "fuente": "imd",
@@ -1685,7 +1685,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-01T15:09:12.296Z"
+   "visto": "2026-12-02T12:27:49.639Z"
   },
   {
    "fuente": "imd",
@@ -2022,7 +2022,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-01T15:09:12.296Z"
+   "visto": "2026-12-02T12:27:49.639Z"
   },
   {
    "fuente": "imd",
@@ -2359,7 +2359,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-01T15:09:12.296Z"
+   "visto": "2026-12-02T12:27:49.639Z"
   },
   {
    "fuente": "imd",
@@ -2696,7 +2696,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-01T15:09:12.296Z"
+   "visto": "2026-12-02T12:27:49.639Z"
   },
   {
    "fuente": "imd",
@@ -3033,7 +3033,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-01T15:09:12.296Z"
+   "visto": "2026-12-02T12:27:49.639Z"
   },
   {
    "fuente": "imd",
@@ -3370,7 +3370,412 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-01T15:09:12.296Z"
+   "visto": "2026-12-02T12:27:49.639Z"
+  },
+  {
+   "fuente": "imd",
+   "id": "26C92739-9625-4594-83CC-B061CAA537D9",
+   "nombre": "LAS FLORES DE PÍO XII",
+   "categoria": "SENIOR",
+   "competicion": "SENIOR FEMENINO · Grupo M-DH",
+   "distrito": "MACARENA - NORTE",
+   "slug": "imd_senior_femenino_las_flores_de_pio_xii",
+   "clasificacion": {
+    "cabecera": [
+     "Pos.",
+     "Equipo",
+     "PJ",
+     "PG",
+     "PE",
+     "PP",
+     "PNP",
+     "JF",
+     "JC",
+     "TF",
+     "TC",
+     "Puntos"
+    ],
+    "filas": [
+     [
+      "1",
+      "CD COLEGIO CLARET",
+      "4",
+      "4",
+      "0",
+      "0",
+      "0",
+      "12",
+      "8",
+      "354",
+      "345",
+      "8"
+     ],
+     [
+      "2",
+      "FLORIN VB-SVS",
+      "4",
+      "3",
+      "0",
+      "1",
+      "0",
+      "11",
+      "6",
+      "309",
+      "279",
+      "7"
+     ],
+     [
+      "3",
+      "LAS FLORES DE PÍO XII",
+      "4",
+      "3",
+      "0",
+      "1",
+      "0",
+      "11",
+      "6",
+      "315",
+      "286",
+      "7"
+     ],
+     [
+      "4",
+      "CLUB VOLEIBOL YUSIHAYAS",
+      "4",
+      "3",
+      "0",
+      "1",
+      "0",
+      "11",
+      "5",
+      "307",
+      "270",
+      "7"
+     ],
+     [
+      "5",
+      "CV ROCHELAMBERT",
+      "4",
+      "3",
+      "0",
+      "1",
+      "0",
+      "11",
+      "5",
+      "303",
+      "271",
+      "7"
+     ],
+     [
+      "6",
+      "PALESTRA C.V.",
+      "4",
+      "2",
+      "0",
+      "2",
+      "0",
+      "7",
+      "8",
+      "270",
+      "268",
+      "6"
+     ],
+     [
+      "7",
+      "JVSEVILLA-SAMU",
+      "4",
+      "1",
+      "0",
+      "3",
+      "0",
+      "6",
+      "10",
+      "271",
+      "296",
+      "5"
+     ],
+     [
+      "8",
+      "CD PERUANOS EN SEVILLA",
+      "4",
+      "1",
+      "0",
+      "3",
+      "0",
+      "4",
+      "11",
+      "245",
+      "303",
+      "5"
+     ],
+     [
+      "9",
+      "CD CLASEV",
+      "4",
+      "0",
+      "0",
+      "4",
+      "0",
+      "5",
+      "12",
+      "291",
+      "314",
+      "4"
+     ],
+     [
+      "10",
+      "MECAM",
+      "4",
+      "0",
+      "0",
+      "4",
+      "0",
+      "5",
+      "12",
+      "290",
+      "323",
+      "4"
+     ]
+    ]
+   },
+   "partidos": [
+    {
+     "jornada": 1,
+     "fecha": "2026-11-07",
+     "hora": "19:00",
+     "local": "LAS FLORES DE PÍO XII",
+     "visitante": "PALESTRA C.V.",
+     "resultado": "3-1",
+     "lugar": "CD. PINO MONTANO VB-6-AVD CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 2,
+     "fecha": "2026-11-15",
+     "hora": "09:30",
+     "local": "JVSEVILLA-SAMU",
+     "visitante": "LAS FLORES DE PÍO XII",
+     "resultado": "0-3",
+     "lugar": "Colegio PORTACELI, Pabellón VB-2-AV/ EDUARDO DATO, 20",
+     "obs": "DOMINGO"
+    },
+    {
+     "jornada": 3,
+     "fecha": "2026-11-23",
+     "hora": "21:15",
+     "local": "CD COLEGIO CLARET",
+     "visitante": "LAS FLORES DE PÍO XII",
+     "resultado": "3-2",
+     "lugar": "COLEGIO CLARET - BALONCESTO-C/ MONZON, S/N",
+     "obs": "LUNES"
+    },
+    {
+     "jornada": 4,
+     "fecha": "2026-11-26",
+     "hora": "19:30",
+     "local": "LAS FLORES DE PÍO XII",
+     "visitante": "FLORIN VB-SVS",
+     "resultado": "3-2",
+     "lugar": "CD. PINO MONTANO VB-5-AVDA CORTIJO DE LAS CASILLAS S/N",
+     "obs": "CC 2"
+    },
+    {
+     "jornada": 5,
+     "fecha": "2026-12-13",
+     "hora": "09:00",
+     "local": "MECAM",
+     "visitante": "LAS FLORES DE PÍO XII",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-6-AVD CORTIJO DE LAS CASILLAS S/N",
+     "obs": "DOMINGO"
+    },
+    {
+     "jornada": 6,
+     "fecha": "2026-12-19",
+     "hora": "19:00",
+     "local": "LAS FLORES DE PÍO XII",
+     "visitante": "CD PERUANOS EN SEVILLA",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-6-AVD CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 8,
+     "fecha": "2027-01-20",
+     "hora": "20:30",
+     "local": "LAS FLORES DE PÍO XII",
+     "visitante": "CV ROCHELAMBERT",
+     "resultado": "",
+     "lugar": "CD. ROCHELAMBERT PABELLON VB/BC-AVENIDA DOÑA FRANCISQUITA S/N",
+     "obs": "CC 3"
+    },
+    {
+     "jornada": 7,
+     "fecha": "2027-01-20",
+     "hora": "21:30",
+     "local": "CD CLASEV",
+     "visitante": "LAS FLORES DE PÍO XII",
+     "resultado": "",
+     "lugar": "COLEGIO CLARET - BALONCESTO-C/ MONZON, S/N",
+     "obs": "CC 4"
+    },
+    {
+     "jornada": 9,
+     "fecha": "2027-01-23",
+     "hora": "19:30",
+     "local": "CLUB VOLEIBOL YUSIHAYAS",
+     "visitante": "LAS FLORES DE PÍO XII",
+     "resultado": "",
+     "lugar": "CD ALCOSA - PABELLON BC-2-AVENIDA DE SENECA, S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 10,
+     "fecha": "2027-01-30",
+     "hora": "15:00",
+     "local": "PALESTRA C.V.",
+     "visitante": "LAS FLORES DE PÍO XII",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-6-AVD CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 11,
+     "fecha": "2027-02-06",
+     "hora": "19:00",
+     "local": "LAS FLORES DE PÍO XII",
+     "visitante": "JVSEVILLA-SAMU",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-6-AVD CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 12,
+     "fecha": "2027-02-13",
+     "hora": "19:00",
+     "local": "LAS FLORES DE PÍO XII",
+     "visitante": "CD COLEGIO CLARET",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-6-AVD CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 13,
+     "fecha": "2027-02-21",
+     "hora": "09:00",
+     "local": "FLORIN VB-SVS",
+     "visitante": "LAS FLORES DE PÍO XII",
+     "resultado": "",
+     "lugar": "CD SAN JERONIMO PABELLON VB-1-C/ MEDINA GALNARES, 4",
+     "obs": "DOMINGO"
+    },
+    {
+     "jornada": 14,
+     "fecha": "2027-03-06",
+     "hora": "19:00",
+     "local": "LAS FLORES DE PÍO XII",
+     "visitante": "MECAM",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-6-AVD CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 15,
+     "fecha": "2027-03-13",
+     "hora": "19:00",
+     "local": "CD PERUANOS EN SEVILLA",
+     "visitante": "LAS FLORES DE PÍO XII",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-6-AVD CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 16,
+     "fecha": "2027-04-03",
+     "hora": "19:00",
+     "local": "LAS FLORES DE PÍO XII",
+     "visitante": "CD CLASEV",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-6-AVD CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 17,
+     "fecha": "2027-04-09",
+     "hora": "20:30",
+     "local": "CV ROCHELAMBERT",
+     "visitante": "LAS FLORES DE PÍO XII",
+     "resultado": "",
+     "lugar": "CD. ROCHELAMBERT PABELLON VB/BC-AVENIDA DOÑA FRANCISQUITA S/N",
+     "obs": "VIERNES"
+    },
+    {
+     "jornada": 18,
+     "fecha": "2027-04-24",
+     "hora": "19:00",
+     "local": "LAS FLORES DE PÍO XII",
+     "visitante": "CLUB VOLEIBOL YUSIHAYAS",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-6-AVD CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    }
+   ],
+   "proximos": [
+    {
+     "jornada": 5,
+     "fecha": "2026-12-13",
+     "hora": "09:00",
+     "local": "MECAM",
+     "visitante": "LAS FLORES DE PÍO XII",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-6-AVD CORTIJO DE LAS CASILLAS S/N",
+     "obs": "DOMINGO"
+    },
+    {
+     "jornada": 6,
+     "fecha": "2026-12-19",
+     "hora": "19:00",
+     "local": "LAS FLORES DE PÍO XII",
+     "visitante": "CD PERUANOS EN SEVILLA",
+     "resultado": "",
+     "lugar": "CD. PINO MONTANO VB-6-AVD CORTIJO DE LAS CASILLAS S/N",
+     "obs": "SABADO"
+    },
+    {
+     "jornada": 8,
+     "fecha": "2027-01-20",
+     "hora": "20:30",
+     "local": "LAS FLORES DE PÍO XII",
+     "visitante": "CV ROCHELAMBERT",
+     "resultado": "",
+     "lugar": "CD. ROCHELAMBERT PABELLON VB/BC-AVENIDA DOÑA FRANCISQUITA S/N",
+     "obs": "CC 3"
+    }
+   ],
+   "ultimos": [
+    {
+     "jornada": 4,
+     "fecha": "2026-11-26",
+     "hora": "19:30",
+     "local": "LAS FLORES DE PÍO XII",
+     "visitante": "FLORIN VB-SVS",
+     "resultado": "3-2",
+     "lugar": "CD. PINO MONTANO VB-5-AVDA CORTIJO DE LAS CASILLAS S/N",
+     "obs": "CC 2"
+    },
+    {
+     "jornada": 3,
+     "fecha": "2026-11-23",
+     "hora": "21:15",
+     "local": "CD COLEGIO CLARET",
+     "visitante": "LAS FLORES DE PÍO XII",
+     "resultado": "3-2",
+     "lugar": "COLEGIO CLARET - BALONCESTO-C/ MONZON, S/N",
+     "obs": "LUNES"
+    }
+   ],
+   "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
+   "visto": "2026-12-02T12:27:49.639Z"
   }
  ]
 }
