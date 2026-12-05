@@ -340,7 +340,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1274&vista=clasificacion&grupo=183&fase=261",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1274&vista=calendario&grupo=183&fase=261",
-   "visto": "2026-12-05T06:48:40.664Z"
+   "visto": "2026-12-05T12:50:03.335Z"
   },
   {
    "fuente": "federado",
@@ -770,7 +770,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1260&vista=clasificacion&grupo=154&fase=229",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1260&vista=calendario&grupo=154&fase=229",
-   "visto": "2026-12-05T06:48:40.664Z"
+   "visto": "2026-12-05T12:50:03.335Z"
   },
   {
    "fuente": "federado",
@@ -1200,7 +1200,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=clasificacion&grupo=24&fase=25",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=25",
-   "visto": "2026-12-05T06:48:40.664Z"
+   "visto": "2026-12-05T12:50:03.335Z"
   },
   {
    "fuente": "federado",
@@ -1630,7 +1630,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=clasificacion&grupo=24&fase=68",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=68",
-   "visto": "2026-12-05T06:48:40.664Z"
+   "visto": "2026-12-05T12:50:03.335Z"
   },
   {
    "fuente": "federado",
@@ -2016,7 +2016,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=clasificacion&grupo=118&fase=162",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=118&fase=162",
-   "visto": "2026-12-05T06:48:40.664Z"
+   "visto": "2026-12-05T12:50:03.335Z"
   },
   {
    "fuente": "federado",
@@ -2048,20 +2048,20 @@
      [
       "1",
       "EDM VOLEIBOL TOMARES",
-      "21",
-      "7",
-      "7",
+      "24",
+      "8",
+      "8",
       "0",
-      "7",
+      "8",
       "0",
       "0",
       "0",
-      "21",
+      "24",
       "0",
       "∞",
-      "525",
-      "269",
-      "1,952"
+      "600",
+      "300",
+      "2,000"
      ],
      [
       "2",
@@ -2157,19 +2157,19 @@
       "7",
       "KAIRÓS",
       "5",
-      "7",
+      "8",
       "1",
-      "6",
+      "7",
       "1",
       "0",
       "2",
-      "4",
+      "5",
       "8",
-      "18",
-      "0,444",
-      "427",
-      "596",
-      "0,716"
+      "21",
+      "0,381",
+      "458",
+      "671",
+      "0,683"
      ],
      [
       "8",
@@ -2446,7 +2446,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=clasificacion&grupo=51&fase=55",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=55",
-   "visto": "2026-12-05T06:48:40.664Z"
+   "visto": "2026-12-05T12:50:03.335Z"
   },
   {
    "fuente": "federado",
@@ -2920,7 +2920,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=clasificacion&grupo=52&fase=57",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=52&fase=57",
-   "visto": "2026-12-05T06:48:40.664Z"
+   "visto": "2026-12-05T12:50:03.335Z"
   },
   {
    "fuente": "federado",
@@ -2952,20 +2952,20 @@
      [
       "1",
       "F. CAJASOL ANDALUCÍA VERDE",
-      "17",
-      "6",
-      "6",
+      "20",
+      "7",
+      "7",
       "0",
-      "5",
+      "6",
       "1",
       "0",
       "0",
-      "18",
+      "21",
       "4",
-      "4,500",
-      "528",
-      "425",
-      "1,242"
+      "5,250",
+      "603",
+      "472",
+      "1,278"
      ],
      [
       "2",
@@ -3025,19 +3025,19 @@
       "5",
       "CV ALCORES",
       "7",
-      "6",
+      "7",
       "2",
-      "4",
+      "5",
       "2",
       "0",
       "1",
-      "3",
+      "4",
       "9",
-      "12",
-      "0,750",
-      "448",
-      "441",
-      "1,016"
+      "15",
+      "0,600",
+      "495",
+      "516",
+      "0,959"
      ],
      [
       "6",
@@ -3306,7 +3306,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1329&vista=clasificacion&grupo=19&fase=20",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1329&vista=calendario&grupo=19&fase=20",
-   "visto": "2026-12-05T06:48:40.664Z"
+   "visto": "2026-12-05T12:50:03.335Z"
   },
   {
    "fuente": "federado",
@@ -3692,7 +3692,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1338&vista=clasificacion&grupo=18&fase=19",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1338&vista=calendario&grupo=18&fase=19",
-   "visto": "2026-12-05T06:48:40.664Z"
+   "visto": "2026-12-05T12:50:03.335Z"
   },
   {
    "fuente": "federado",
@@ -4254,7 +4254,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=clasificacion&grupo=13&fase=14",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14",
-   "visto": "2026-12-05T06:48:40.664Z"
+   "visto": "2026-12-05T12:50:03.335Z"
   },
   {
    "fuente": "federado",
@@ -4286,20 +4286,20 @@
      [
       "1",
       "CV AMIGOS CÁDIZ A",
-      "12",
-      "4",
-      "4",
+      "15",
+      "5",
+      "5",
       "0",
-      "4",
+      "5",
       "0",
       "0",
       "0",
-      "12",
+      "15",
       "1",
-      "12,000",
-      "322",
-      "211",
-      "1,526"
+      "15,000",
+      "397",
+      "240",
+      "1,654"
      ],
      [
       "2",
@@ -4413,19 +4413,19 @@
       "8",
       "CV ALCORES",
       "0",
-      "3",
+      "4",
       "0",
-      "3",
+      "4",
       "0",
       "0",
       "0",
-      "3",
+      "4",
       "0",
-      "9",
+      "12",
       "0,000",
-      "156",
-      "226",
-      "0,690"
+      "185",
+      "301",
+      "0,615"
      ]
     ]
    },
@@ -4684,7 +4684,7 @@
    ],
    "enlace": "https://favoley.net/publico/competicion_imprimir.php?id_competicion=1366&modo=clasificacion",
    "enlaceCalendario": "https://favoley.net/publico/competicion_imprimir.php?id_competicion=1366&modo=calendario",
-   "visto": "2026-12-05T06:48:40.664Z"
+   "visto": "2026-12-05T12:50:03.335Z"
   }
  ],
  "pabellones": {
@@ -4979,7 +4979,7 @@
  },
  "gruposIds": {
   "1": {
-   "fecha": "2026-11-28T10:57:37.852Z",
+   "fecha": "2026-12-05T12:49:42.650Z",
    "mapa": {
     "": {
      "grupo": 13,
@@ -4992,7 +4992,7 @@
    }
   },
   "1260": {
-   "fecha": "2026-11-28T11:10:19.387Z",
+   "fecha": "2026-12-05T12:48:52.641Z",
    "mapa": {
     "LIGA PLATA · LIGA REGULAR GRUPO A": {
      "grupo": 153,
@@ -5017,7 +5017,7 @@
    }
   },
   "1274": {
-   "fecha": "2026-11-28T11:10:09.376Z",
+   "fecha": "2026-12-05T12:48:42.764Z",
    "mapa": {
     "": {
      "grupo": 183,
@@ -5030,7 +5030,7 @@
    }
   },
   "1300": {
-   "fecha": "2026-11-28T10:57:22.966Z",
+   "fecha": "2026-12-05T12:49:02.786Z",
    "mapa": {
     "LIGA ORO · LIGA REGULAR GRUPO A": {
      "grupo": 24,
@@ -5059,7 +5059,7 @@
    }
   },
   "1306": {
-   "fecha": "2026-11-28T10:57:27.761Z",
+   "fecha": "2026-12-05T12:49:12.781Z",
    "mapa": {
     "LIGA ORO · LIGA REGULAR GRUPO A": {
      "grupo": 51,
@@ -5084,7 +5084,7 @@
    }
   },
   "1329": {
-   "fecha": "2026-11-28T10:57:32.966Z",
+   "fecha": "2026-12-05T12:49:22.650Z",
    "mapa": {
     "LIGA ORO · LIGA REGULAR GRUPO A": {
      "grupo": 19,
@@ -5105,7 +5105,7 @@
    }
   },
   "1338": {
-   "fecha": "2026-11-28T11:10:43.992Z",
+   "fecha": "2026-12-05T12:49:32.783Z",
    "mapa": {
     "": {
      "grupo": 18,
@@ -5118,7 +5118,7 @@
    }
   },
   "1366": {
-   "fecha": "2026-11-28T10:57:43.137Z",
+   "fecha": "2026-12-05T12:49:52.950Z",
    "mapa": {
     "GRUPO 1 · LIGA REGULAR GRUPO 1A": {
      "grupo": 120,
@@ -5149,28 +5149,6 @@
  },
  "consultadas": {
   "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=55&jornada=7": "2026-12-01T12:47:11.592Z",
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14&jornada=10": "2026-11-28T11:42:45.416Z",
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=55&jornada=9": "2026-11-28T11:42:50.495Z",
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14&jornada=11": "2026-11-28T11:42:55.421Z",
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14&jornada=12": "2026-11-28T11:43:00.372Z",
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14&jornada=14": "2026-11-28T11:43:05.165Z",
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14&jornada=15": "2026-11-28T11:43:10.488Z",
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14&jornada=16": "2026-11-28T11:43:15.379Z",
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14&jornada=17": "2026-11-28T11:43:20.164Z",
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14&jornada=18": "2026-11-28T11:43:25.183Z",
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14&jornada=19": "2026-11-28T11:43:30.283Z",
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14&jornada=20": "2026-11-28T11:43:35.174Z",
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1274&vista=calendario&grupo=183&fase=261&jornada=1": "2026-11-28T11:45:41.677Z",
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1338&vista=calendario&grupo=18&fase=19&jornada=7": "2026-11-28T11:45:46.391Z",
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1260&vista=calendario&grupo=154&fase=229&jornada=2": "2026-11-28T11:45:51.348Z",
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14&jornada=8": "2026-11-28T11:45:56.313Z",
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=25&jornada=6": "2026-11-28T11:46:01.538Z",
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=68&jornada=7": "2026-11-28T11:46:06.366Z",
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=118&fase=162&jornada=4": "2026-11-28T11:46:11.473Z",
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=52&fase=57&jornada=4": "2026-11-28T11:46:16.354Z",
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1338&vista=calendario&grupo=18&fase=19&jornada=6": "2026-11-28T11:46:21.700Z",
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=52&fase=57&jornada=3": "2026-11-28T11:46:26.316Z",
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14&jornada=7": "2026-11-28T11:46:31.321Z",
   "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=118&fase=162&jornada=3": "2026-11-29T09:46:07.020Z",
   "https://favoley.net/publico/seccion.php?seccion=competicion&id=1260&vista=calendario&grupo=154&fase=229&jornada=1": "2026-11-29T09:46:11.869Z",
   "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=55&jornada=5": "2026-11-29T09:46:16.742Z",
@@ -5207,12 +5185,12 @@
   "https://favoley.net/publico/seccion.php?seccion=competicion&id=1338&vista=calendario&grupo=18&fase=19&jornada=1": "2026-11-30T13:41:17.126Z",
   "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14&jornada=21": "2026-11-30T13:41:22.142Z",
   "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14&jornada=22": "2026-11-30T13:41:27.164Z",
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1329&vista=calendario&grupo=19&fase=20&jornada=9": "2026-12-05T06:48:40.663Z",
+  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1329&vista=calendario&grupo=19&fase=20&jornada=9": "2026-12-05T12:50:03.334Z",
   "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=25&jornada=8": "2026-12-01T12:47:16.607Z",
   "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=118&fase=162&jornada=6": "2026-12-01T18:49:21.119Z",
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=55&jornada=8": "2026-12-05T06:48:35.651Z",
+  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=55&jornada=8": "2026-12-05T12:49:57.769Z",
   "https://favoley.net/publico/seccion.php?seccion=competicion&id=1260&vista=calendario&grupo=154&fase=229&jornada=3": "2026-12-03T12:50:42.438Z",
   "https://favoley.net/publico/seccion.php?seccion=competicion&id=1260&vista=calendario&grupo=154&fase=229&jornada=4": "2026-12-03T12:50:52.598Z"
  },
- "actualizado": "2026-12-05T06:48:40.664Z"
+ "actualizado": "2026-12-05T12:50:03.335Z"
 }
