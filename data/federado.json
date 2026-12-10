@@ -340,7 +340,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1274&vista=clasificacion&grupo=183&fase=261",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1274&vista=calendario&grupo=183&fase=261",
-   "visto": "2026-12-10T12:50:46.875Z"
+   "visto": "2026-12-10T18:50:55.610Z"
   },
   {
    "fuente": "federado",
@@ -770,7 +770,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1260&vista=clasificacion&grupo=154&fase=229",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1260&vista=calendario&grupo=154&fase=229",
-   "visto": "2026-12-10T12:50:46.875Z"
+   "visto": "2026-12-10T18:50:55.610Z"
   },
   {
    "fuente": "federado",
@@ -1200,7 +1200,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=clasificacion&grupo=24&fase=25",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=25",
-   "visto": "2026-12-10T12:50:46.875Z"
+   "visto": "2026-12-10T18:50:55.610Z"
   },
   {
    "fuente": "federado",
@@ -1630,7 +1630,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=clasificacion&grupo=24&fase=68",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=68",
-   "visto": "2026-12-10T12:50:46.875Z"
+   "visto": "2026-12-10T18:50:55.610Z"
   },
   {
    "fuente": "federado",
@@ -2016,7 +2016,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=clasificacion&grupo=118&fase=162",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=118&fase=162",
-   "visto": "2026-12-10T12:50:46.875Z"
+   "visto": "2026-12-10T18:50:55.610Z"
   },
   {
    "fuente": "federado",
@@ -2446,7 +2446,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=clasificacion&grupo=51&fase=55",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=55",
-   "visto": "2026-12-10T12:50:46.875Z"
+   "visto": "2026-12-10T18:50:55.610Z"
   },
   {
    "fuente": "federado",
@@ -2920,7 +2920,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=clasificacion&grupo=52&fase=57",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=52&fase=57",
-   "visto": "2026-12-10T12:50:46.875Z"
+   "visto": "2026-12-10T18:50:55.610Z"
   },
   {
    "fuente": "federado",
@@ -3157,19 +3157,6 @@
      "lugar": "CENTRO DEPORTIVO SAN JERONIMO - SEVILLA (Sevilla)"
     },
     {
-     "jornada": 8,
-     "finde": {
-      "desde": "2026-12-05",
-      "hasta": "2026-12-06"
-     },
-     "fecha": "",
-     "hora": "",
-     "local": "LAS FLORES SEVILLA",
-     "visitante": "CONDEQUINTO",
-     "resultado": "",
-     "lugar": ""
-    },
-    {
      "jornada": 9,
      "finde": {
       "desde": "2026-12-19",
@@ -3180,7 +3167,20 @@
      "local": "C.V. XTREM ESPARTINAS",
      "visitante": "LAS FLORES SEVILLA",
      "resultado": "",
-     "lugar": "Espartinas"
+     "lugar": "PABELLÓN CUBIERTO MUNICIPAL MANUEL ARCOS RODRIGUEZ (Espartinas)"
+    },
+    {
+     "jornada": 8,
+     "finde": {
+      "desde": "2026-12-05",
+      "hasta": "2026-12-06"
+     },
+     "fecha": "2027-01-09",
+     "hora": "19:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "CONDEQUINTO",
+     "resultado": "",
+     "lugar": "CENTRO DEPORTIVO SAN JERONIMO - SEVILLA (Sevilla)"
     },
     {
      "jornada": 10,
@@ -3247,7 +3247,20 @@
      "local": "C.V. XTREM ESPARTINAS",
      "visitante": "LAS FLORES SEVILLA",
      "resultado": "",
-     "lugar": "Espartinas"
+     "lugar": "PABELLÓN CUBIERTO MUNICIPAL MANUEL ARCOS RODRIGUEZ (Espartinas)"
+    },
+    {
+     "jornada": 8,
+     "finde": {
+      "desde": "2026-12-05",
+      "hasta": "2026-12-06"
+     },
+     "fecha": "2027-01-09",
+     "hora": "19:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "CONDEQUINTO",
+     "resultado": "",
+     "lugar": "CENTRO DEPORTIVO SAN JERONIMO - SEVILLA (Sevilla)"
     },
     {
      "jornada": 10,
@@ -3259,19 +3272,6 @@
      "hora": "",
      "local": "CEU SAN PABLO A",
      "visitante": "LAS FLORES SEVILLA",
-     "resultado": "",
-     "lugar": ""
-    },
-    {
-     "jornada": 11,
-     "finde": {
-      "desde": "2027-01-23",
-      "hasta": "2027-01-24"
-     },
-     "fecha": "",
-     "hora": "",
-     "local": "LAS FLORES SEVILLA",
-     "visitante": "CV ALCORES",
      "resultado": "",
      "lugar": ""
     }
@@ -3306,7 +3306,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1329&vista=clasificacion&grupo=19&fase=20",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1329&vista=calendario&grupo=19&fase=20",
-   "visto": "2026-12-10T12:50:46.875Z"
+   "visto": "2026-12-10T18:50:55.610Z"
   },
   {
    "fuente": "federado",
@@ -3692,7 +3692,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1338&vista=clasificacion&grupo=18&fase=19",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1338&vista=calendario&grupo=18&fase=19",
-   "visto": "2026-12-10T12:50:46.875Z"
+   "visto": "2026-12-10T18:50:55.610Z"
   },
   {
    "fuente": "federado",
@@ -4254,7 +4254,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=clasificacion&grupo=13&fase=14",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14",
-   "visto": "2026-12-10T12:50:46.875Z"
+   "visto": "2026-12-10T18:50:55.610Z"
   },
   {
    "fuente": "federado",
@@ -4684,7 +4684,7 @@
    ],
    "enlace": "https://favoley.net/publico/competicion_imprimir.php?id_competicion=1366&modo=clasificacion",
    "enlaceCalendario": "https://favoley.net/publico/competicion_imprimir.php?id_competicion=1366&modo=calendario",
-   "visto": "2026-12-10T12:50:46.875Z"
+   "visto": "2026-12-10T18:50:55.610Z"
   }
  ],
  "pabellones": {
@@ -4977,7 +4977,9 @@
   "1260|TRISUR CLUB VOLEIBOL UBV|CD COLEGIO CLARET B|4|2026-12-20|11:55": "PABELLÓN ENTRETORRES – P3 (Dos Hermanas)",
   "1260|C.D. ADRIANO|TRISUR CLUB VOLEIBOL UBV|4|2026-12-20|13:00": "PABELLÓN ENTRETORRES – P3 (Dos Hermanas)",
   "1306|C.D. ADRIANO B|SITTING VOLLEY SEVILLA|6|2026-12-12|11:30": "CENTRO DEPORTIVO PINO MONTANO (Sevilla)",
-  "1306|F. CAJASOL ANDALUCIA BLANCO|LAS FLORES SEVILLA PURPURA|6|2026-12-12|13:30": "C.D. MUN. MONTEQUINTO – P1 (Dos Hermanas)"
+  "1306|F. CAJASOL ANDALUCIA BLANCO|LAS FLORES SEVILLA PURPURA|6|2026-12-12|13:30": "C.D. MUN. MONTEQUINTO – P1 (Dos Hermanas)",
+  "1329|LAS FLORES SEVILLA|CONDEQUINTO|8|2027-01-09|19:00": "CENTRO DEPORTIVO SAN JERONIMO - SEVILLA (Sevilla)",
+  "1329|C.V. XTREM ESPARTINAS|LAS FLORES SEVILLA|9|2026-12-18|19:00": "PABELLÓN CUBIERTO MUNICIPAL MANUEL ARCOS RODRIGUEZ (Espartinas)"
  },
  "gruposIds": {
   "1": {
@@ -5150,11 +5152,10 @@
   }
  },
  "consultadas": {
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1329&vista=calendario&grupo=19&fase=20&jornada=9": "2026-12-10T12:50:46.873Z",
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=55&jornada=8": "2026-12-10T12:50:41.510Z",
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1260&vista=calendario&grupo=154&fase=229&jornada=3": "2026-12-03T12:50:42.438Z",
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1260&vista=calendario&grupo=154&fase=229&jornada=4": "2026-12-03T12:50:52.598Z",
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=52&fase=57&jornada=6": "2026-12-07T12:50:18.854Z"
+  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1329&vista=calendario&grupo=19&fase=20&jornada=9": "2026-12-10T18:50:50.474Z",
+  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=55&jornada=8": "2026-12-10T18:50:45.362Z",
+  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=52&fase=57&jornada=6": "2026-12-07T12:50:18.854Z",
+  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1329&vista=calendario&grupo=19&fase=20&jornada=8": "2026-12-10T18:50:55.608Z"
  },
- "actualizado": "2026-12-10T12:50:46.875Z"
+ "actualizado": "2026-12-10T18:50:55.610Z"
 }
