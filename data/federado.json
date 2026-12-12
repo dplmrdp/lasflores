@@ -340,7 +340,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1274&vista=clasificacion&grupo=183&fase=261",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1274&vista=calendario&grupo=183&fase=261",
-   "visto": "2026-12-12T06:50:50.744Z"
+   "visto": "2026-12-12T12:18:18.510Z"
   },
   {
    "fuente": "federado",
@@ -770,7 +770,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1260&vista=clasificacion&grupo=154&fase=229",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1260&vista=calendario&grupo=154&fase=229",
-   "visto": "2026-12-12T06:50:50.744Z"
+   "visto": "2026-12-12T12:18:18.510Z"
   },
   {
    "fuente": "federado",
@@ -1200,7 +1200,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=clasificacion&grupo=24&fase=25",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=25",
-   "visto": "2026-12-12T06:50:50.744Z"
+   "visto": "2026-12-12T12:18:18.510Z"
   },
   {
    "fuente": "federado",
@@ -1630,7 +1630,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=clasificacion&grupo=24&fase=68",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=68",
-   "visto": "2026-12-12T06:50:50.744Z"
+   "visto": "2026-12-12T12:18:18.510Z"
   },
   {
    "fuente": "federado",
@@ -1679,6 +1679,42 @@
      ],
      [
       "2",
+      "CVA L",
+      "10",
+      "5",
+      "3",
+      "2",
+      "2",
+      "1",
+      "2",
+      "0",
+      "13",
+      "9",
+      "1,444",
+      "461",
+      "451",
+      "1,022"
+     ],
+     [
+      "3",
+      "C.V. HPR LOS PALACIOS",
+      "9",
+      "5",
+      "3",
+      "2",
+      "2",
+      "1",
+      "1",
+      "1",
+      "12",
+      "8",
+      "1,500",
+      "434",
+      "365",
+      "1,189"
+     ],
+     [
+      "4",
       "KAIRÓS TURQUESA",
       "9",
       "5",
@@ -1696,58 +1732,22 @@
       "1,167"
      ],
      [
-      "3",
+      "5",
       "CLUDECA",
       "8",
-      "5",
-      "2",
-      "3",
-      "1",
-      "1",
-      "3",
-      "0",
-      "12",
-      "11",
-      "1,091",
-      "461",
-      "415",
-      "1,111"
-     ],
-     [
-      "4",
-      "CVA L",
-      "7",
-      "4",
-      "2",
-      "2",
-      "1",
-      "1",
-      "2",
-      "0",
-      "10",
-      "8",
-      "1,250",
-      "366",
-      "368",
-      "0,995"
-     ],
-     [
-      "5",
-      "C.V. HPR LOS PALACIOS",
       "6",
+      "2",
       "4",
-      "2",
-      "2",
       "1",
       "1",
+      "3",
       "1",
-      "1",
-      "9",
-      "8",
-      "1,125",
-      "359",
-      "333",
-      "1,078"
+      "13",
+      "14",
+      "0,929",
+      "544",
+      "510",
+      "1,067"
      ],
      [
       "6",
@@ -1771,19 +1771,19 @@
       "7",
       "F. CAJASOL ANDALUCÍA BLANCO",
       "0",
-      "4",
+      "5",
       "0",
-      "4",
+      "5",
       "0",
       "0",
       "0",
-      "4",
+      "5",
       "1",
-      "12",
-      "0,083",
-      "175",
-      "325",
-      "0,538"
+      "15",
+      "0,067",
+      "207",
+      "400",
+      "0,518"
      ]
     ]
    },
@@ -2016,7 +2016,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=clasificacion&grupo=118&fase=162",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=118&fase=162",
-   "visto": "2026-12-12T06:50:50.744Z"
+   "visto": "2026-12-12T12:18:18.510Z"
   },
   {
    "fuente": "federado",
@@ -2446,7 +2446,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=clasificacion&grupo=51&fase=55",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=55",
-   "visto": "2026-12-12T06:50:50.744Z"
+   "visto": "2026-12-12T12:18:18.510Z"
   },
   {
    "fuente": "federado",
@@ -2920,7 +2920,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=clasificacion&grupo=52&fase=57",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=52&fase=57",
-   "visto": "2026-12-12T06:50:50.744Z"
+   "visto": "2026-12-12T12:18:18.510Z"
   },
   {
    "fuente": "federado",
@@ -3306,7 +3306,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1329&vista=clasificacion&grupo=19&fase=20",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1329&vista=calendario&grupo=19&fase=20",
-   "visto": "2026-12-12T06:50:50.744Z"
+   "visto": "2026-12-12T12:18:18.510Z"
   },
   {
    "fuente": "federado",
@@ -3692,7 +3692,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1338&vista=clasificacion&grupo=18&fase=19",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1338&vista=calendario&grupo=18&fase=19",
-   "visto": "2026-12-12T06:50:50.744Z"
+   "visto": "2026-12-12T12:18:18.510Z"
   },
   {
    "fuente": "federado",
@@ -3724,20 +3724,20 @@
      [
       "1",
       "LAS FLORES SEVILLA",
-      "21",
+      "24",
+      "9",
       "8",
-      "7",
       "1",
-      "7",
+      "8",
       "0",
       "0",
       "1",
-      "22",
+      "25",
       "10",
-      "2,200",
-      "754",
-      "660",
-      "1,142"
+      "2,500",
+      "833",
+      "725",
+      "1,149"
      ],
      [
       "2",
@@ -3833,19 +3833,19 @@
       "7",
       "CV CIUDAD DE MÁLAGA",
       "11",
-      "8",
+      "9",
       "4",
-      "4",
+      "5",
       "3",
       "1",
       "0",
-      "4",
+      "5",
       "14",
-      "15",
-      "0,933",
-      "619",
-      "634",
-      "0,976"
+      "18",
+      "0,778",
+      "684",
+      "713",
+      "0,959"
      ],
      [
       "8",
@@ -4036,7 +4036,7 @@
      "hora": "11:00",
      "local": "CV CIUDAD DE MÁLAGA",
      "visitante": "LAS FLORES SEVILLA",
-     "resultado": "",
+     "resultado": "0-3",
      "lugar": "COMPLEJO DEPORTIVO UNIVERSITARIO MALAGA (Málaga)"
     },
     {
@@ -4185,19 +4185,6 @@
    ],
    "proximos": [
     {
-     "jornada": 10,
-     "finde": {
-      "desde": "2026-12-12",
-      "hasta": "2026-12-13"
-     },
-     "fecha": "2026-12-12",
-     "hora": "11:00",
-     "local": "CV CIUDAD DE MÁLAGA",
-     "visitante": "LAS FLORES SEVILLA",
-     "resultado": "",
-     "lugar": "COMPLEJO DEPORTIVO UNIVERSITARIO MALAGA (Málaga)"
-    },
-    {
      "jornada": 11,
      "finde": {
       "desde": "2026-12-19",
@@ -4222,9 +4209,35 @@
      "visitante": "FUNDACIÓN CAJASOL ANDALUCÍA 1AF",
      "resultado": "",
      "lugar": "CENTRO DEPORTIVO MENDIGORRIA (Sevilla)"
+    },
+    {
+     "jornada": 14,
+     "finde": {
+      "desde": "2027-01-30",
+      "hasta": "2027-01-31"
+     },
+     "fecha": "2027-01-30",
+     "hora": "18:00",
+     "local": "AL-BAYYANA ROQUETAS",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": "C.D.U. JUAN GONZALEZ FERNANDEZ (El Parador)"
     }
    ],
    "ultimos": [
+    {
+     "jornada": 10,
+     "finde": {
+      "desde": "2026-12-12",
+      "hasta": "2026-12-13"
+     },
+     "fecha": "2026-12-12",
+     "hora": "11:00",
+     "local": "CV CIUDAD DE MÁLAGA",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "0-3",
+     "lugar": "COMPLEJO DEPORTIVO UNIVERSITARIO MALAGA (Málaga)"
+    },
     {
      "jornada": 9,
      "finde": {
@@ -4237,24 +4250,11 @@
      "visitante": "CDU ATARFE 1AF",
      "resultado": "3-1",
      "lugar": "CENTRO DEPORTIVO MENDIGORRIA (Sevilla)"
-    },
-    {
-     "jornada": 8,
-     "finde": {
-      "desde": "2026-11-21",
-      "hasta": "2026-11-22"
-     },
-     "fecha": "2026-11-22",
-     "hora": "10:30",
-     "local": "ACADEMIA VC ISONDA",
-     "visitante": "LAS FLORES SEVILLA",
-     "resultado": "1-3",
-     "lugar": "INSTALACIONES DEPORTIVAS EL NARANJO – P2 (Córdoba)"
     }
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=clasificacion&grupo=13&fase=14",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14",
-   "visto": "2026-12-12T06:50:50.744Z"
+   "visto": "2026-12-12T12:18:18.510Z"
   },
   {
    "fuente": "federado",
@@ -4684,7 +4684,7 @@
    ],
    "enlace": "https://favoley.net/publico/competicion_imprimir.php?id_competicion=1366&modo=clasificacion",
    "enlaceCalendario": "https://favoley.net/publico/competicion_imprimir.php?id_competicion=1366&modo=calendario",
-   "visto": "2026-12-12T06:50:50.744Z"
+   "visto": "2026-12-12T12:18:18.510Z"
   }
  ],
  "pabellones": {
@@ -5153,9 +5153,9 @@
  },
  "consultadas": {
   "https://favoley.net/publico/seccion.php?seccion=competicion&id=1329&vista=calendario&grupo=19&fase=20&jornada=9": "2026-12-10T18:50:50.474Z",
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=55&jornada=8": "2026-12-12T06:50:50.742Z",
+  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=55&jornada=8": "2026-12-12T12:18:18.509Z",
   "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=52&fase=57&jornada=6": "2026-12-07T12:50:18.854Z",
   "https://favoley.net/publico/seccion.php?seccion=competicion&id=1329&vista=calendario&grupo=19&fase=20&jornada=8": "2026-12-10T18:50:55.608Z"
  },
- "actualizado": "2026-12-12T06:50:50.744Z"
+ "actualizado": "2026-12-12T12:18:18.510Z"
 }
