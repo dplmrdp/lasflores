@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T09:39:21.555Z",
+ "actualizado": "2026-12-13T11:01:57.589Z",
  "competicion": "XLII JUEGOS DEPORTIVOS MUNICIPALES 2026-2027",
  "equipos": [
   {
@@ -337,7 +337,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-13T09:39:21.555Z"
+   "visto": "2026-12-13T11:01:57.589Z"
   },
   {
    "fuente": "imd",
@@ -674,7 +674,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-13T09:39:21.555Z"
+   "visto": "2026-12-13T11:01:57.589Z"
   },
   {
    "fuente": "imd",
@@ -1011,7 +1011,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-13T09:39:21.555Z"
+   "visto": "2026-12-13T11:01:57.589Z"
   },
   {
    "fuente": "imd",
@@ -1348,7 +1348,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-13T09:39:21.555Z"
+   "visto": "2026-12-13T11:01:57.589Z"
   },
   {
    "fuente": "imd",
@@ -1685,7 +1685,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-13T09:39:21.555Z"
+   "visto": "2026-12-13T11:01:57.589Z"
   },
   {
    "fuente": "imd",
@@ -2022,7 +2022,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-13T09:39:21.555Z"
+   "visto": "2026-12-13T11:01:57.589Z"
   },
   {
    "fuente": "imd",
@@ -2359,7 +2359,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-13T09:39:21.555Z"
+   "visto": "2026-12-13T11:01:57.589Z"
   },
   {
    "fuente": "imd",
@@ -2696,7 +2696,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-13T09:39:21.555Z"
+   "visto": "2026-12-13T11:01:57.589Z"
   },
   {
    "fuente": "imd",
@@ -2752,6 +2752,20 @@
      ],
      [
       "3",
+      "CD ADRIANO",
+      "5",
+      "4",
+      "1",
+      "0",
+      "0",
+      "12",
+      "0",
+      "300",
+      "148",
+      "8"
+     ],
+     [
+      "4",
       "SITTING VOLLEY SEVILLA",
       "5",
       "2",
@@ -2763,20 +2777,6 @@
       "288",
       "316",
       "7"
-     ],
-     [
-      "4",
-      "CD ADRIANO",
-      "5",
-      "3",
-      "2",
-      "0",
-      "0",
-      "9",
-      "0",
-      "225",
-      "112",
-      "6"
      ],
      [
       "5",
@@ -2811,14 +2811,14 @@
       "CV ALJAVOLEY",
       "5",
       "0",
-      "1",
-      "4",
+      "0",
+      "5",
       "0",
       "1",
-      "11",
-      "201",
-      "290",
-      "4"
+      "14",
+      "237",
+      "365",
+      "5"
      ],
      [
       "8",
@@ -3033,7 +3033,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-13T09:39:21.555Z"
+   "visto": "2026-12-13T11:01:57.589Z"
   },
   {
    "fuente": "imd",
@@ -3370,7 +3370,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-13T09:39:21.555Z"
+   "visto": "2026-12-13T11:01:57.589Z"
   },
   {
    "fuente": "imd",
@@ -3775,7 +3775,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-13T09:39:21.555Z"
+   "visto": "2026-12-13T11:01:57.589Z"
   }
  ]
 }
