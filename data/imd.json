@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T12:17:23.948Z",
+ "actualizado": "2026-12-13T09:39:21.555Z",
  "competicion": "XLII JUEGOS DEPORTIVOS MUNICIPALES 2026-2027",
  "equipos": [
   {
@@ -87,17 +87,31 @@
       "CV ALJAVOLEY MVC AMARILLO",
       "5",
       "2",
-      "1",
-      "2",
       "0",
-      "6",
-      "6",
-      "226",
-      "239",
-      "6"
+      "3",
+      "0",
+      "7",
+      "8",
+      "281",
+      "310",
+      "7"
      ],
      [
       "6",
+      "LA FÁBRICA VARA DE REY",
+      "5",
+      "1",
+      "0",
+      "4",
+      "0",
+      "3",
+      "12",
+      "251",
+      "348",
+      "6"
+     ],
+     [
+      "7",
       "LFS ARCHIVO DE INDIAS",
       "5",
       "1",
@@ -111,7 +125,7 @@
       "6"
      ],
      [
-      "7",
+      "8",
       "CD ADRIANO C",
       "5",
       "0",
@@ -123,20 +137,6 @@
       "204",
       "372",
       "5"
-     ],
-     [
-      "8",
-      "LA FÁBRICA VARA DE REY",
-      "5",
-      "0",
-      "1",
-      "4",
-      "0",
-      "1",
-      "11",
-      "180",
-      "293",
-      "4"
      ]
     ]
    },
@@ -337,7 +337,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-12T12:17:23.948Z"
+   "visto": "2026-12-13T09:39:21.555Z"
   },
   {
    "fuente": "imd",
@@ -393,6 +393,20 @@
      ],
      [
       "3",
+      "C.D.MARISTAS SEVILLA",
+      "5",
+      "3",
+      "1",
+      "1",
+      "0",
+      "9",
+      "5",
+      "251",
+      "217",
+      "7"
+     ],
+     [
+      "4",
       "CD RECRESPORT",
       "5",
       "3",
@@ -406,7 +420,7 @@
       "7"
      ],
      [
-      "4",
+      "5",
       "COLEGIO SANTA ANA A",
       "5",
       "2",
@@ -420,32 +434,18 @@
       "7"
      ],
      [
-      "5",
+      "6",
       "CV ALJAVOLEY MVC AZUL",
       "5",
       "2",
-      "1",
-      "2",
       "0",
-      "6",
-      "6",
-      "210",
-      "191",
-      "6"
-     ],
-     [
-      "6",
-      "C.D.MARISTAS SEVILLA",
-      "5",
-      "2",
-      "2",
-      "1",
-      "0",
-      "6",
       "3",
-      "158",
-      "128",
-      "5"
+      "0",
+      "8",
+      "9",
+      "299",
+      "284",
+      "7"
      ],
      [
       "7",
@@ -674,7 +674,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-12T12:17:23.948Z"
+   "visto": "2026-12-13T09:39:21.555Z"
   },
   {
    "fuente": "imd",
@@ -1011,7 +1011,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-12T12:17:23.948Z"
+   "visto": "2026-12-13T09:39:21.555Z"
   },
   {
    "fuente": "imd",
@@ -1039,6 +1039,20 @@
     "filas": [
      [
       "1",
+      "JVSEVILLA-SAMU",
+      "6",
+      "5",
+      "1",
+      "0",
+      "0",
+      "15",
+      "1",
+      "331",
+      "194",
+      "10"
+     ],
+     [
+      "2",
       "SITTING VOLLEY SEVILLA",
       "6",
       "4",
@@ -1052,88 +1066,74 @@
       "9"
      ],
      [
-      "2",
-      "JVSEVILLA-SAMU",
+      "3",
+      "CD RECRESPORT B",
       "6",
       "4",
       "2",
       "0",
       "0",
       "12",
-      "0",
-      "252",
-      "140",
+      "4",
+      "294",
+      "235",
       "8"
      ],
      [
-      "3",
+      "4",
       "GOLDEN TEAM",
       "6",
       "3",
-      "2",
       "1",
-      "0",
-      "9",
-      "3",
-      "231",
-      "156",
-      "7"
-     ],
-     [
-      "4",
-      "CD RECRESPORT B",
-      "6",
-      "3",
-      "3",
-      "0",
-      "0",
-      "9",
       "2",
-      "205",
-      "150",
-      "6"
+      "0",
+      "10",
+      "6",
+      "285",
+      "235",
+      "8"
      ],
      [
       "5",
-      "ALL SPORTS ADALUCIA",
+      "CD ARBOLEDA NEGRO",
       "6",
+      "2",
       "1",
-      "1",
-      "4",
-      "0",
       "3",
-      "14",
-      "203",
-      "337",
-      "6"
+      "0",
+      "9",
+      "9",
+      "323",
+      "280",
+      "7"
      ],
      [
       "6",
-      "CD ARBOLEDA NEGRO",
+      "ALL SPORTS ADALUCIA",
       "6",
       "1",
-      "2",
-      "3",
       "0",
-      "6",
-      "9",
-      "260",
-      "263",
-      "5"
+      "5",
+      "0",
+      "3",
+      "17",
+      "220",
+      "400",
+      "7"
      ],
      [
       "7",
       "CV ALJAVOLEY MVC ROSA",
       "6",
       "1",
-      "2",
-      "3",
+      "1",
+      "4",
       "0",
-      "5",
-      "10",
-      "256",
-      "292",
-      "5"
+      "7",
+      "13",
+      "341",
+      "381",
+      "6"
      ],
      [
       "8",
@@ -1348,7 +1348,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-12T12:17:23.948Z"
+   "visto": "2026-12-13T09:39:21.555Z"
   },
   {
    "fuente": "imd",
@@ -1685,7 +1685,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-12T12:17:23.948Z"
+   "visto": "2026-12-13T09:39:21.555Z"
   },
   {
    "fuente": "imd",
@@ -2022,7 +2022,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-12T12:17:23.948Z"
+   "visto": "2026-12-13T09:39:21.555Z"
   },
   {
    "fuente": "imd",
@@ -2050,6 +2050,20 @@
     "filas": [
      [
       "1",
+      "CD ARBOLEDA BLANCO",
+      "5",
+      "4",
+      "0",
+      "1",
+      "0",
+      "13",
+      "2",
+      "357",
+      "196",
+      "9"
+     ],
+     [
+      "2",
       "PSV NERVIÓN",
       "5",
       "4",
@@ -2063,21 +2077,21 @@
       "8"
      ],
      [
-      "2",
-      "CD ARBOLEDA BLANCO",
+      "3",
+      "CD SALESIANOS TRINIDAD ROSA",
       "5",
       "3",
-      "1",
-      "1",
+      "0",
+      "2",
       "0",
       "10",
-      "2",
-      "282",
-      "155",
-      "7"
+      "5",
+      "328",
+      "288",
+      "8"
      ],
      [
-      "3",
+      "4",
       "LFS PUENTE DE TRIANA",
       "4",
       "3",
@@ -2091,74 +2105,60 @@
       "7"
      ],
      [
-      "4",
-      "CD SALESIANOS TRINIDAD ROSA",
+      "5",
+      "CV ALJAVOLEY MVC VERDE",
       "5",
       "2",
-      "1",
-      "2",
+      "0",
+      "3",
       "0",
       "7",
-      "5",
-      "253",
-      "257",
-      "6"
-     ],
-     [
-      "5",
-      "C.D. SANEL BLANCO",
-      "5",
-      "1",
-      "1",
-      "3",
-      "0",
-      "3",
-      "9",
-      "231",
-      "269",
-      "5"
+      "8",
+      "274",
+      "318",
+      "7"
      ],
      [
       "6",
-      "CV ALJAVOLEY MVC VERDE",
+      "C.D. SANEL BLANCO",
       "5",
       "1",
-      "1",
-      "3",
       "0",
       "4",
-      "8",
-      "199",
-      "273",
-      "5"
+      "0",
+      "3",
+      "12",
+      "272",
+      "344",
+      "6"
      ],
      [
       "7",
       "V CENTENARIO",
       "5",
       "1",
-      "1",
-      "3",
+      "0",
+      "4",
       "0",
       "3",
-      "9",
-      "192",
-      "276",
-      "5"
+      "12",
+      "223",
+      "351",
+      "6"
      ],
      [
       "8",
       "PORTACELI",
       "4",
       "0",
-      "2",
-      "2",
+      "1",
+      "3",
       "0",
       "0",
-      "6",
-      "69",
-      "150",
-      "2"
+      "9",
+      "114",
+      "225",
+      "3"
      ]
     ]
    },
@@ -2359,7 +2359,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-12T12:17:23.948Z"
+   "visto": "2026-12-13T09:39:21.555Z"
   },
   {
    "fuente": "imd",
@@ -2387,6 +2387,20 @@
     "filas": [
      [
       "1",
+      "VOLEIBOL MIGUEL SERVET",
+      "5",
+      "5",
+      "0",
+      "0",
+      "0",
+      "13",
+      "2",
+      "358",
+      "207",
+      "10"
+     ],
+     [
+      "2",
       "ALJAVOLEY CVP ROJO",
       "5",
       "4",
@@ -2400,35 +2414,7 @@
       "9"
      ],
      [
-      "2",
-      "C.D. SANTA AURELIA FISIONEXT",
-      "5",
       "3",
-      "0",
-      "2",
-      "0",
-      "11",
-      "4",
-      "353",
-      "231",
-      "8"
-     ],
-     [
-      "3",
-      "VOLEIBOL MIGUEL SERVET",
-      "5",
-      "4",
-      "1",
-      "0",
-      "0",
-      "10",
-      "2",
-      "283",
-      "186",
-      "8"
-     ],
-     [
-      "4",
       "CD SALESIANOS TRINIDAD VERDE",
       "5",
       "3",
@@ -2442,21 +2428,49 @@
       "8"
      ],
      [
+      "4",
+      "C.D. SANTA AURELIA FISIONEXT",
+      "5",
+      "3",
+      "0",
+      "2",
+      "0",
+      "11",
+      "4",
+      "353",
+      "231",
+      "8"
+     ],
+     [
       "5",
       "JVSEVILLA-BEATERIO 1",
       "5",
-      "2",
-      "1",
+      "3",
+      "0",
       "2",
       "0",
-      "6",
-      "6",
-      "228",
-      "242",
-      "6"
+      "8",
+      "7",
+      "301",
+      "295",
+      "8"
      ],
      [
       "6",
+      "LFS REAL ALCÁZAR",
+      "5",
+      "1",
+      "0",
+      "4",
+      "0",
+      "4",
+      "11",
+      "218",
+      "340",
+      "6"
+     ],
+     [
+      "7",
       "CV ROCHELAMBERT BLANCO",
       "5",
       "1",
@@ -2470,32 +2484,18 @@
       "6"
      ],
      [
-      "7",
-      "LFS REAL ALCÁZAR",
-      "5",
-      "1",
-      "1",
-      "3",
-      "0",
-      "3",
-      "9",
-      "165",
-      "267",
-      "5"
-     ],
-     [
       "8",
       "ALL SPORTS ANDALUCIA",
       "5",
       "0",
-      "1",
-      "4",
+      "0",
+      "5",
       "0",
       "1",
-      "11",
-      "160",
-      "290",
-      "4"
+      "14",
+      "181",
+      "365",
+      "5"
      ]
     ]
    },
@@ -2546,7 +2546,7 @@
      "hora": "12:00",
      "local": "LFS REAL ALCÁZAR",
      "visitante": "JVSEVILLA-BEATERIO 1",
-     "resultado": "",
+     "resultado": "1-2",
      "lugar": "CD SAN JERONIMO PABELLON VB-1-C/ MEDINA GALNARES, 4",
      "obs": "SABADO"
     },
@@ -2643,16 +2643,6 @@
    ],
    "proximos": [
     {
-     "jornada": 5,
-     "fecha": "2026-12-12",
-     "hora": "12:00",
-     "local": "LFS REAL ALCÁZAR",
-     "visitante": "JVSEVILLA-BEATERIO 1",
-     "resultado": "",
-     "lugar": "CD SAN JERONIMO PABELLON VB-1-C/ MEDINA GALNARES, 4",
-     "obs": "SABADO"
-    },
-    {
      "jornada": 6,
      "fecha": "2026-12-19",
      "hora": "10:30",
@@ -2671,9 +2661,29 @@
      "resultado": "",
      "lugar": "CD SAN JERONIMO PABELLON VB-1-C/ MEDINA GALNARES, 4",
      "obs": "SABADO"
+    },
+    {
+     "jornada": 8,
+     "fecha": "2027-01-16",
+     "hora": "11:30",
+     "local": "C.D. SANTA AURELIA FISIONEXT",
+     "visitante": "LFS REAL ALCÁZAR",
+     "resultado": "",
+     "lugar": "CCD. SANTA AURELIA-C/ SATSUMA S/N",
+     "obs": "SABADO"
     }
    ],
    "ultimos": [
+    {
+     "jornada": 5,
+     "fecha": "2026-12-12",
+     "hora": "12:00",
+     "local": "LFS REAL ALCÁZAR",
+     "visitante": "JVSEVILLA-BEATERIO 1",
+     "resultado": "1-2",
+     "lugar": "CD SAN JERONIMO PABELLON VB-1-C/ MEDINA GALNARES, 4",
+     "obs": "SABADO"
+    },
     {
      "jornada": 4,
      "fecha": "2026-11-27",
@@ -2683,20 +2693,10 @@
      "resultado": "0-3",
      "lugar": "CD AMATE - BASKET/VOLEY EXTERIOR-AVDA DE LA REVOLTOSA S/N",
      "obs": "VIERNES"
-    },
-    {
-     "jornada": 3,
-     "fecha": "2026-11-24",
-     "hora": "17:00",
-     "local": "LFS REAL ALCÁZAR",
-     "visitante": "CD SALESIANOS TRINIDAD VERDE",
-     "resultado": "0-3",
-     "lugar": "COLEGIO SALESIANOS SANTISIMA TRINIDAD VB-C/ MARIA AUXILIADORA, Nº 18",
-     "obs": "CC 3"
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-12T12:17:23.948Z"
+   "visto": "2026-12-13T09:39:21.555Z"
   },
   {
    "fuente": "imd",
@@ -3033,7 +3033,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-12T12:17:23.948Z"
+   "visto": "2026-12-13T09:39:21.555Z"
   },
   {
    "fuente": "imd",
@@ -3061,6 +3061,34 @@
     "filas": [
      [
       "1",
+      "LFS TORRE DEL ORO",
+      "5",
+      "5",
+      "0",
+      "0",
+      "0",
+      "15",
+      "0",
+      "375",
+      "176",
+      "10"
+     ],
+     [
+      "2",
+      "VOLEIBOL MIGUEL SERVET",
+      "5",
+      "4",
+      "0",
+      "1",
+      "0",
+      "10",
+      "5",
+      "320",
+      "281",
+      "9"
+     ],
+     [
+      "3",
       "C.D. SANEL CELESTE",
       "5",
       "4",
@@ -3074,7 +3102,7 @@
       "9"
      ],
      [
-      "2",
+      "4",
       "C.D.MARISTAS SEVILLA C",
       "5",
       "3",
@@ -3085,34 +3113,6 @@
       "7",
       "343",
       "305",
-      "8"
-     ],
-     [
-      "3",
-      "LFS TORRE DEL ORO",
-      "5",
-      "4",
-      "1",
-      "0",
-      "0",
-      "12",
-      "0",
-      "300",
-      "142",
-      "8"
-     ],
-     [
-      "4",
-      "VOLEIBOL MIGUEL SERVET",
-      "5",
-      "4",
-      "1",
-      "0",
-      "0",
-      "10",
-      "2",
-      "286",
-      "206",
       "8"
      ],
      [
@@ -3220,7 +3220,7 @@
      "hora": "17:30",
      "local": "LFS TORRE DEL ORO",
      "visitante": "VOLEIBOL MIGUEL SERVET",
-     "resultado": "",
+     "resultado": "3-0",
      "lugar": "C.D. MENDIGORRIA VB/BC 3-CLAVIJO Nº 11",
      "obs": "VIERNES"
     },
@@ -3349,6 +3349,16 @@
    ],
    "ultimos": [
     {
+     "jornada": 5,
+     "fecha": "2026-12-11",
+     "hora": "17:30",
+     "local": "LFS TORRE DEL ORO",
+     "visitante": "VOLEIBOL MIGUEL SERVET",
+     "resultado": "3-0",
+     "lugar": "C.D. MENDIGORRIA VB/BC 3-CLAVIJO Nº 11",
+     "obs": "VIERNES"
+    },
+    {
      "jornada": 4,
      "fecha": "2026-11-27",
      "hora": "19:00",
@@ -3357,20 +3367,10 @@
      "resultado": "0-3",
      "lugar": "CLUB SOCIAL EPOPEYA-C/ PENELOPE Nº1",
      "obs": "VIERNES"
-    },
-    {
-     "jornada": 3,
-     "fecha": "2026-11-20",
-     "hora": "17:30",
-     "local": "LFS TORRE DEL ORO",
-     "visitante": "COLEGIO SANTA ANA A",
-     "resultado": "3-0",
-     "lugar": "C.D. MENDIGORRIA VB/BC 3-CLAVIJO Nº 11",
-     "obs": ""
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-12T12:17:23.948Z"
+   "visto": "2026-12-13T09:39:21.555Z"
   },
   {
    "fuente": "imd",
@@ -3398,6 +3398,20 @@
     "filas": [
      [
       "1",
+      "LAS FLORES DE PÍO XII",
+      "5",
+      "4",
+      "0",
+      "1",
+      "0",
+      "14",
+      "7",
+      "388",
+      "356",
+      "9"
+     ],
+     [
+      "2",
       "CD COLEGIO CLARET",
       "5",
       "4",
@@ -3411,7 +3425,7 @@
       "8"
      ],
      [
-      "2",
+      "3",
       "FLORIN VB-SVS",
       "5",
       "3",
@@ -3425,35 +3439,7 @@
       "7"
      ],
      [
-      "3",
-      "LAS FLORES DE PÍO XII",
-      "5",
-      "3",
-      "1",
-      "1",
-      "0",
-      "11",
-      "6",
-      "315",
-      "286",
-      "7"
-     ],
-     [
       "4",
-      "PALESTRA C.V.",
-      "5",
-      "2",
-      "0",
-      "3",
-      "0",
-      "9",
-      "11",
-      "359",
-      "359",
-      "7"
-     ],
-     [
-      "5",
       "CLUB VOLEIBOL YUSIHAYAS",
       "5",
       "3",
@@ -3467,7 +3453,35 @@
       "7"
      ],
      [
+      "5",
+      "JVSEVILLA-SAMU",
+      "5",
+      "2",
+      "0",
+      "3",
+      "0",
+      "9",
+      "10",
+      "334",
+      "331",
+      "7"
+     ],
+     [
       "6",
+      "PALESTRA C.V.",
+      "5",
+      "2",
+      "0",
+      "3",
+      "0",
+      "9",
+      "11",
+      "359",
+      "359",
+      "7"
+     ],
+     [
+      "7",
       "CV ROCHELAMBERT",
       "5",
       "3",
@@ -3481,7 +3495,21 @@
       "7"
      ],
      [
-      "7",
+      "8",
+      "CD PERUANOS EN SEVILLA",
+      "5",
+      "1",
+      "0",
+      "4",
+      "0",
+      "4",
+      "14",
+      "280",
+      "366",
+      "6"
+     ],
+     [
+      "9",
       "CD CLASEV",
       "5",
       "1",
@@ -3495,46 +3523,18 @@
       "6"
      ],
      [
-      "8",
-      "JVSEVILLA-SAMU",
-      "5",
-      "1",
-      "1",
-      "3",
-      "0",
-      "6",
-      "10",
-      "271",
-      "296",
-      "5"
-     ],
-     [
-      "9",
-      "CD PERUANOS EN SEVILLA",
-      "5",
-      "1",
-      "1",
-      "3",
-      "0",
-      "4",
-      "11",
-      "245",
-      "303",
-      "5"
-     ],
-     [
       "10",
       "MECAM",
       "5",
       "0",
-      "1",
-      "4",
       "0",
       "5",
-      "12",
-      "290",
-      "323",
-      "4"
+      "0",
+      "6",
+      "15",
+      "360",
+      "396",
+      "5"
      ]
     ]
    },
@@ -3585,7 +3585,7 @@
      "hora": "09:00",
      "local": "MECAM",
      "visitante": "LAS FLORES DE PÍO XII",
-     "resultado": "",
+     "resultado": "1-3",
      "lugar": "CD. PINO MONTANO VB-6-AVD CORTIJO DE LAS CASILLAS S/N",
      "obs": "DOMINGO"
     },
@@ -3722,16 +3722,6 @@
    ],
    "proximos": [
     {
-     "jornada": 5,
-     "fecha": "2026-12-13",
-     "hora": "09:00",
-     "local": "MECAM",
-     "visitante": "LAS FLORES DE PÍO XII",
-     "resultado": "",
-     "lugar": "CD. PINO MONTANO VB-6-AVD CORTIJO DE LAS CASILLAS S/N",
-     "obs": "DOMINGO"
-    },
-    {
      "jornada": 6,
      "fecha": "2026-12-19",
      "hora": "19:00",
@@ -3750,9 +3740,29 @@
      "resultado": "",
      "lugar": "CD. ROCHELAMBERT PABELLON VB/BC-AVENIDA DOÑA FRANCISQUITA S/N",
      "obs": "CC 3"
+    },
+    {
+     "jornada": 9,
+     "fecha": "2027-01-23",
+     "hora": "19:30",
+     "local": "CLUB VOLEIBOL YUSIHAYAS",
+     "visitante": "LAS FLORES DE PÍO XII",
+     "resultado": "",
+     "lugar": "CD ALCOSA - PABELLON BC-2-AVENIDA DE SENECA, S/N",
+     "obs": "SABADO"
     }
    ],
    "ultimos": [
+    {
+     "jornada": 5,
+     "fecha": "2026-12-13",
+     "hora": "09:00",
+     "local": "MECAM",
+     "visitante": "LAS FLORES DE PÍO XII",
+     "resultado": "1-3",
+     "lugar": "CD. PINO MONTANO VB-6-AVD CORTIJO DE LAS CASILLAS S/N",
+     "obs": "DOMINGO"
+    },
     {
      "jornada": 4,
      "fecha": "2026-11-26",
@@ -3762,20 +3772,10 @@
      "resultado": "3-2",
      "lugar": "CD. PINO MONTANO VB-5-AVDA CORTIJO DE LAS CASILLAS S/N",
      "obs": "CC 2"
-    },
-    {
-     "jornada": 3,
-     "fecha": "2026-11-23",
-     "hora": "21:15",
-     "local": "CD COLEGIO CLARET",
-     "visitante": "LAS FLORES DE PÍO XII",
-     "resultado": "3-2",
-     "lugar": "COLEGIO CLARET - BALONCESTO-C/ MONZON, S/N",
-     "obs": "LUNES"
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-12T12:17:23.948Z"
+   "visto": "2026-12-13T09:39:21.555Z"
   }
  ]
 }
