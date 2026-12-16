@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T16:03:10.628Z",
+ "actualizado": "2026-12-16T13:05:54.520Z",
  "competicion": "XLII JUEGOS DEPORTIVOS MUNICIPALES 2026-2027",
  "equipos": [
   {
@@ -337,7 +337,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-14T16:03:10.628Z"
+   "visto": "2026-12-16T13:05:54.520Z"
   },
   {
    "fuente": "imd",
@@ -366,23 +366,23 @@
      [
       "1",
       "CD COLEGIO CLARET",
-      "5",
-      "5",
+      "6",
+      "6",
       "0",
       "0",
       "0",
-      "15",
+      "18",
       "1",
-      "333",
-      "209",
-      "10"
+      "396",
+      "251",
+      "12"
      ],
      [
       "2",
       "LFS ARCO DE LA MACARENA",
-      "5",
+      "6",
       "4",
-      "0",
+      "1",
       "1",
       "0",
       "13",
@@ -394,23 +394,23 @@
      [
       "3",
       "C.D.MARISTAS SEVILLA",
-      "5",
+      "6",
       "3",
       "1",
-      "1",
+      "2",
       "0",
       "9",
-      "5",
-      "251",
-      "217",
-      "7"
+      "8",
+      "293",
+      "280",
+      "8"
      ],
      [
       "4",
       "CD RECRESPORT",
-      "5",
+      "6",
       "3",
-      "1",
+      "2",
       "1",
       "0",
       "9",
@@ -422,9 +422,9 @@
      [
       "5",
       "COLEGIO SANTA ANA A",
-      "5",
+      "6",
       "2",
-      "0",
+      "1",
       "3",
       "0",
       "6",
@@ -436,9 +436,9 @@
      [
       "6",
       "CV ALJAVOLEY MVC AZUL",
-      "5",
+      "6",
       "2",
-      "0",
+      "1",
       "3",
       "0",
       "8",
@@ -450,9 +450,9 @@
      [
       "7",
       "CD ARBOLEDA BLUE",
-      "5",
+      "6",
       "0",
-      "0",
+      "1",
       "5",
       "0",
       "2",
@@ -464,9 +464,9 @@
      [
       "8",
       "PALESTRA B C.V.",
-      "5",
+      "6",
       "0",
-      "0",
+      "1",
       "5",
       "0",
       "0",
@@ -674,7 +674,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-14T16:03:10.628Z"
+   "visto": "2026-12-16T13:05:54.520Z"
   },
   {
    "fuente": "imd",
@@ -1011,7 +1011,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-14T16:03:10.628Z"
+   "visto": "2026-12-16T13:05:54.520Z"
   },
   {
    "fuente": "imd",
@@ -1348,7 +1348,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-14T16:03:10.628Z"
+   "visto": "2026-12-16T13:05:54.520Z"
   },
   {
    "fuente": "imd",
@@ -1390,6 +1390,20 @@
      ],
      [
       "2",
+      "COLEGIO SANTA ANA B",
+      "5",
+      "4",
+      "0",
+      "1",
+      "0",
+      "11",
+      "4",
+      "342",
+      "260",
+      "9"
+     ],
+     [
+      "3",
       "A.D.C. EPOPEYA",
       "5",
       "3",
@@ -1403,7 +1417,7 @@
       "8"
      ],
      [
-      "3",
+      "4",
       "CD SALESIANOS TRINIDAD AMARILLO",
       "5",
       "3",
@@ -1417,21 +1431,21 @@
       "8"
      ],
      [
-      "4",
-      "COLEGIO SANTA ANA B",
       "5",
-      "3",
-      "1",
-      "1",
+      "LFS PLAZA ESPAÑA",
+      "5",
+      "2",
       "0",
-      "8",
-      "4",
-      "267",
-      "215",
+      "3",
+      "0",
+      "5",
+      "10",
+      "279",
+      "330",
       "7"
      ],
      [
-      "5",
+      "6",
       "C.D. SANTA AURELIA FISIONEXT",
       "5",
       "2",
@@ -1443,20 +1457,6 @@
       "276",
       "320",
       "7"
-     ],
-     [
-      "6",
-      "LFS PLAZA ESPAÑA",
-      "5",
-      "2",
-      "1",
-      "2",
-      "0",
-      "5",
-      "7",
-      "234",
-      "255",
-      "6"
      ],
      [
       "7",
@@ -1535,7 +1535,7 @@
      "hora": "16:00",
      "local": "LFS PLAZA ESPAÑA",
      "visitante": "COLEGIO SANTA ANA B",
-     "resultado": "",
+     "resultado": "0-3",
      "lugar": "COLEGIO SANTA ANA-PEDRO PEREZ FERNANDEZ. 19-21",
      "obs": "CC 2"
     },
@@ -1632,16 +1632,6 @@
    ],
    "proximos": [
     {
-     "jornada": 5,
-     "fecha": "2026-12-15",
-     "hora": "16:00",
-     "local": "LFS PLAZA ESPAÑA",
-     "visitante": "COLEGIO SANTA ANA B",
-     "resultado": "",
-     "lugar": "COLEGIO SANTA ANA-PEDRO PEREZ FERNANDEZ. 19-21",
-     "obs": "CC 2"
-    },
-    {
      "jornada": 6,
      "fecha": "2026-12-18",
      "hora": "18:00",
@@ -1660,9 +1650,29 @@
      "resultado": "",
      "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
      "obs": "VIERNES"
+    },
+    {
+     "jornada": 8,
+     "fecha": "2027-01-15",
+     "hora": "19:00",
+     "local": "LFS PLAZA ESPAÑA",
+     "visitante": "A.D.C. EPOPEYA",
+     "resultado": "",
+     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
+     "obs": "VIERNES"
     }
    ],
    "ultimos": [
+    {
+     "jornada": 5,
+     "fecha": "2026-12-15",
+     "hora": "16:00",
+     "local": "LFS PLAZA ESPAÑA",
+     "visitante": "COLEGIO SANTA ANA B",
+     "resultado": "0-3",
+     "lugar": "COLEGIO SANTA ANA-PEDRO PEREZ FERNANDEZ. 19-21",
+     "obs": "CC 2"
+    },
     {
      "jornada": 4,
      "fecha": "2026-11-28",
@@ -1672,20 +1682,10 @@
      "resultado": "3-0",
      "lugar": "COLEGIO SALESIANOS SANTISIMA TRINIDAD VB-C/ MARIA AUXILIADORA, Nº 18",
      "obs": "SABADO"
-    },
-    {
-     "jornada": 3,
-     "fecha": "2026-11-20",
-     "hora": "19:00",
-     "local": "LFS PLAZA ESPAÑA",
-     "visitante": "ADC DELFINES",
-     "resultado": "2-1",
-     "lugar": "C.D. MENDIGORRIA VB/BC 2-CLAVIJO Nº 11",
-     "obs": "VIERNES"
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-14T16:03:10.628Z"
+   "visto": "2026-12-16T13:05:54.520Z"
   },
   {
    "fuente": "imd",
@@ -2022,7 +2022,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-14T16:03:10.628Z"
+   "visto": "2026-12-16T13:05:54.520Z"
   },
   {
    "fuente": "imd",
@@ -2359,7 +2359,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-14T16:03:10.628Z"
+   "visto": "2026-12-16T13:05:54.520Z"
   },
   {
    "fuente": "imd",
@@ -2696,7 +2696,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-14T16:03:10.628Z"
+   "visto": "2026-12-16T13:05:54.520Z"
   },
   {
    "fuente": "imd",
@@ -2909,13 +2909,13 @@
     },
     {
      "jornada": 8,
-     "fecha": "2027-01-15",
-     "hora": "20:00",
+     "fecha": "2027-01-17",
+     "hora": "12:00",
      "local": "CD ARBOLEDA BLANCO",
      "visitante": "LFS TORRE DEL ORO",
      "resultado": "",
      "lugar": "COLEGIO ARBOLEDA FS - PISTA 1-AVENIDA REINA VICTORIA, 2",
-     "obs": "VIERNES"
+     "obs": "CC 7"
     },
     {
      "jornada": 9,
@@ -3001,13 +3001,13 @@
     },
     {
      "jornada": 8,
-     "fecha": "2027-01-15",
-     "hora": "20:00",
+     "fecha": "2027-01-17",
+     "hora": "12:00",
      "local": "CD ARBOLEDA BLANCO",
      "visitante": "LFS TORRE DEL ORO",
      "resultado": "",
      "lugar": "COLEGIO ARBOLEDA FS - PISTA 1-AVENIDA REINA VICTORIA, 2",
-     "obs": "VIERNES"
+     "obs": "CC 7"
     }
    ],
    "ultimos": [
@@ -3033,7 +3033,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-14T16:03:10.628Z"
+   "visto": "2026-12-16T13:05:54.520Z"
   },
   {
    "fuente": "imd",
@@ -3370,7 +3370,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-14T16:03:10.628Z"
+   "visto": "2026-12-16T13:05:54.520Z"
   },
   {
    "fuente": "imd",
@@ -3398,6 +3398,20 @@
     "filas": [
      [
       "1",
+      "CD COLEGIO CLARET",
+      "5",
+      "5",
+      "0",
+      "0",
+      "0",
+      "15",
+      "8",
+      "417",
+      "393",
+      "10"
+     ],
+     [
+      "2",
       "CV ROCHELAMBERT",
       "5",
       "4",
@@ -3411,7 +3425,7 @@
       "9"
      ],
      [
-      "2",
+      "3",
       "LAS FLORES DE PÍO XII",
       "5",
       "4",
@@ -3425,7 +3439,21 @@
       "9"
      ],
      [
+      "4",
+      "FLORIN VB-SVS",
+      "5",
       "3",
+      "0",
+      "2",
+      "0",
+      "11",
+      "9",
+      "357",
+      "342",
+      "8"
+     ],
+     [
+      "5",
       "CLUB VOLEIBOL YUSIHAYAS",
       "5",
       "3",
@@ -3437,34 +3465,6 @@
       "380",
       "349",
       "8"
-     ],
-     [
-      "4",
-      "CD COLEGIO CLARET",
-      "5",
-      "4",
-      "1",
-      "0",
-      "0",
-      "12",
-      "8",
-      "354",
-      "345",
-      "8"
-     ],
-     [
-      "5",
-      "FLORIN VB-SVS",
-      "5",
-      "3",
-      "1",
-      "1",
-      "0",
-      "11",
-      "6",
-      "309",
-      "279",
-      "7"
      ],
      [
       "6",
@@ -3775,7 +3775,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-14T16:03:10.628Z"
+   "visto": "2026-12-16T13:05:54.520Z"
   }
  ]
 }
