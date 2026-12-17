@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T13:05:54.520Z",
+ "actualizado": "2026-12-17T17:08:21.333Z",
  "competicion": "XLII JUEGOS DEPORTIVOS MUNICIPALES 2026-2027",
  "equipos": [
   {
@@ -337,7 +337,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-16T13:05:54.520Z"
+   "visto": "2026-12-17T17:08:21.333Z"
   },
   {
    "fuente": "imd",
@@ -674,7 +674,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-16T13:05:54.520Z"
+   "visto": "2026-12-17T17:08:21.333Z"
   },
   {
    "fuente": "imd",
@@ -1011,7 +1011,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-16T13:05:54.520Z"
+   "visto": "2026-12-17T17:08:21.333Z"
   },
   {
    "fuente": "imd",
@@ -1348,7 +1348,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-16T13:05:54.520Z"
+   "visto": "2026-12-17T17:08:21.333Z"
   },
   {
    "fuente": "imd",
@@ -1685,7 +1685,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-16T13:05:54.520Z"
+   "visto": "2026-12-17T17:08:21.333Z"
   },
   {
    "fuente": "imd",
@@ -2022,7 +2022,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-16T13:05:54.520Z"
+   "visto": "2026-12-17T17:08:21.333Z"
   },
   {
    "fuente": "imd",
@@ -2285,13 +2285,13 @@
     },
     {
      "jornada": 13,
-     "fecha": "2027-03-06",
-     "hora": "12:30",
+     "fecha": "2027-03-05",
+     "hora": "18:30",
      "local": "CD ARBOLEDA BLANCO",
      "visitante": "LFS PUENTE DE TRIANA",
      "resultado": "",
      "lugar": "COLEGIO ARBOLEDA FS - PISTA 1-AVENIDA REINA VICTORIA, 2",
-     "obs": "SABADO"
+     "obs": "CC 8"
     },
     {
      "jornada": 14,
@@ -2359,7 +2359,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-16T13:05:54.520Z"
+   "visto": "2026-12-17T17:08:21.333Z"
   },
   {
    "fuente": "imd",
@@ -2696,7 +2696,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-16T13:05:54.520Z"
+   "visto": "2026-12-17T17:08:21.333Z"
   },
   {
    "fuente": "imd",
@@ -3033,7 +3033,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-16T13:05:54.520Z"
+   "visto": "2026-12-17T17:08:21.333Z"
   },
   {
    "fuente": "imd",
@@ -3370,7 +3370,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-16T13:05:54.520Z"
+   "visto": "2026-12-17T17:08:21.333Z"
   },
   {
    "fuente": "imd",
@@ -3775,7 +3775,7 @@
     }
    ],
    "enlace": "https://imd.sevilla.org/apps/jjddmm_resultados/",
-   "visto": "2026-12-16T13:05:54.520Z"
+   "visto": "2026-12-17T17:08:21.333Z"
   }
  ]
 }
