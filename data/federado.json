@@ -340,7 +340,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1274&vista=clasificacion&grupo=183&fase=261",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1274&vista=calendario&grupo=183&fase=261",
-   "visto": "2026-12-19T06:50:50.007Z"
+   "visto": "2026-12-19T12:47:18.320Z"
   },
   {
    "fuente": "federado",
@@ -770,7 +770,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1260&vista=clasificacion&grupo=154&fase=229",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1260&vista=calendario&grupo=154&fase=229",
-   "visto": "2026-12-19T06:50:50.007Z"
+   "visto": "2026-12-19T12:47:18.320Z"
   },
   {
    "fuente": "federado",
@@ -856,74 +856,74 @@
      [
       "4",
       "CEU SAN PABLO B",
-      "12",
-      "7",
-      "4",
+      "15",
+      "8",
+      "5",
       "3",
-      "4",
+      "5",
       "0",
       "0",
       "3",
-      "12",
+      "15",
       "11",
-      "1,091",
-      "493",
-      "472",
-      "1,044"
+      "1,364",
+      "570",
+      "528",
+      "1,080"
      ],
      [
       "5",
       "MAIRENA VOLEY CLUB-MAIRENA ALJ",
-      "11",
-      "7",
+      "14",
+      "8",
+      "5",
+      "3",
       "4",
-      "3",
-      "3",
       "1",
       "0",
       "3",
+      "16",
       "13",
-      "13",
-      "1,000",
-      "535",
-      "536",
-      "0,998"
+      "1,231",
+      "610",
+      "574",
+      "1,063"
      ],
      [
       "6",
       "CONDEQUINTO A",
       "6",
-      "7",
+      "8",
       "2",
-      "5",
+      "6",
       "2",
       "0",
       "0",
-      "5",
+      "6",
       "7",
-      "16",
-      "0,438",
-      "380",
-      "541",
-      "0,702"
+      "19",
+      "0,368",
+      "436",
+      "618",
+      "0,706"
      ],
      [
       "7",
       "CLUB VOLEIBOL UBV",
       "3",
+      "8",
+      "1",
       "7",
       "1",
-      "6",
-      "1",
       "0",
       "0",
+      "7",
       "6",
-      "6",
-      "19",
-      "0,316",
-      "436",
-      "579",
-      "0,753"
+      "22",
+      "0,273",
+      "474",
+      "654",
+      "0,725"
      ],
      [
       "8",
@@ -1200,7 +1200,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=clasificacion&grupo=24&fase=25",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=25",
-   "visto": "2026-12-19T06:50:50.007Z"
+   "visto": "2026-12-19T12:47:18.320Z"
   },
   {
    "fuente": "federado",
@@ -1250,38 +1250,38 @@
      [
       "2",
       "LA PARAITA",
-      "18",
+      "21",
+      "8",
       "7",
-      "6",
       "1",
-      "6",
+      "7",
       "0",
       "0",
       "1",
-      "18",
-      "4",
-      "4,500",
-      "534",
-      "331",
-      "1,613"
+      "21",
+      "5",
+      "4,200",
+      "631",
+      "418",
+      "1,510"
      ],
      [
       "3",
       "CVA S",
-      "14",
-      "7",
-      "5",
+      "17",
+      "8",
+      "6",
       "2",
-      "4",
+      "5",
       "1",
       "0",
       "2",
-      "16",
-      "8",
-      "2,000",
-      "506",
-      "451",
-      "1,122"
+      "19",
+      "9",
+      "2,111",
+      "606",
+      "525",
+      "1,154"
      ],
      [
       "4",
@@ -1305,19 +1305,19 @@
       "5",
       "CD ARBOLEDA BLANCO",
       "8",
-      "7",
+      "8",
       "2",
-      "5",
+      "6",
       "2",
       "0",
       "2",
-      "3",
-      "11",
-      "16",
-      "0,688",
-      "523",
-      "563",
-      "0,929"
+      "4",
+      "12",
+      "19",
+      "0,632",
+      "610",
+      "660",
+      "0,924"
      ],
      [
       "6",
@@ -1359,19 +1359,19 @@
       "8",
       "GOLDEN TEAM",
       "3",
-      "7",
+      "8",
       "1",
-      "6",
+      "7",
       "0",
       "1",
       "1",
-      "5",
       "6",
-      "20",
-      "0,300",
-      "394",
-      "596",
-      "0,661"
+      "7",
+      "23",
+      "0,304",
+      "468",
+      "696",
+      "0,672"
      ]
     ]
    },
@@ -1630,7 +1630,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=clasificacion&grupo=24&fase=68",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=68",
-   "visto": "2026-12-19T06:50:50.007Z"
+   "visto": "2026-12-19T12:47:18.320Z"
   },
   {
    "fuente": "federado",
@@ -1681,37 +1681,37 @@
       "2",
       "LAS FLORES SEVILLA PURPURA",
       "12",
+      "6",
       "5",
-      "5",
-      "0",
+      "1",
       "2",
       "3",
       "0",
-      "0",
+      "1",
       "15",
-      "6",
-      "2,500",
-      "462",
-      "384",
-      "1,203"
+      "9",
+      "1,667",
+      "521",
+      "459",
+      "1,135"
      ],
      [
       "3",
       "C.V. HPR LOS PALACIOS",
-      "9",
-      "5",
-      "3",
-      "2",
-      "2",
-      "1",
-      "1",
-      "1",
       "12",
+      "6",
+      "4",
+      "2",
+      "3",
+      "1",
+      "1",
+      "1",
+      "15",
       "8",
-      "1,500",
-      "434",
-      "365",
-      "1,189"
+      "1,875",
+      "509",
+      "424",
+      "1,200"
      ],
      [
       "4",
@@ -1863,7 +1863,7 @@
      "hora": "12:00",
      "local": "C.V. HPR LOS PALACIOS",
      "visitante": "LAS FLORES SEVILLA PURPURA",
-     "resultado": "",
+     "resultado": "3-0",
      "lugar": "PABELLON POLIDEPORTIVO JOSE MORAL LOS PALACIOS – Central (Los Palacios y Villafranca)"
     },
     {
@@ -1947,19 +1947,6 @@
    ],
    "proximos": [
     {
-     "jornada": 7,
-     "finde": {
-      "desde": "2026-12-19",
-      "hasta": "2026-12-20"
-     },
-     "fecha": "2026-12-19",
-     "hora": "12:00",
-     "local": "C.V. HPR LOS PALACIOS",
-     "visitante": "LAS FLORES SEVILLA PURPURA",
-     "resultado": "",
-     "lugar": "PABELLON POLIDEPORTIVO JOSE MORAL LOS PALACIOS – Central (Los Palacios y Villafranca)"
-    },
-    {
      "jornada": 8,
      "finde": {
       "desde": "2027-01-09",
@@ -1984,9 +1971,35 @@
      "visitante": "LAS FLORES SEVILLA PURPURA",
      "resultado": "",
      "lugar": ""
+    },
+    {
+     "jornada": 10,
+     "finde": {
+      "desde": "2027-01-23",
+      "hasta": "2027-01-24"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA PURPURA",
+     "visitante": "F. CAJASOL ANDALUCÍA BLANCO",
+     "resultado": "",
+     "lugar": ""
     }
    ],
    "ultimos": [
+    {
+     "jornada": 7,
+     "finde": {
+      "desde": "2026-12-19",
+      "hasta": "2026-12-20"
+     },
+     "fecha": "2026-12-19",
+     "hora": "12:00",
+     "local": "C.V. HPR LOS PALACIOS",
+     "visitante": "LAS FLORES SEVILLA PURPURA",
+     "resultado": "3-0",
+     "lugar": "PABELLON POLIDEPORTIVO JOSE MORAL LOS PALACIOS – Central (Los Palacios y Villafranca)"
+    },
     {
      "jornada": 6,
      "finde": {
@@ -1999,24 +2012,11 @@
      "visitante": "KAIRÓS TURQUESA",
      "resultado": "3-0",
      "lugar": "CENTRO DEPORTIVO MENDIGORRIA (Sevilla)"
-    },
-    {
-     "jornada": 4,
-     "finde": {
-      "desde": "2026-11-21",
-      "hasta": "2026-11-22"
-     },
-     "fecha": "2026-11-21",
-     "hora": "10:30",
-     "local": "CLUDECA",
-     "visitante": "LAS FLORES SEVILLA PURPURA",
-     "resultado": "2-3",
-     "lugar": "PABELLON MUNICIPAL LA LUISIANA (LA LUISIANA)"
     }
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=clasificacion&grupo=118&fase=162",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=118&fase=162",
-   "visto": "2026-12-19T06:50:50.007Z"
+   "visto": "2026-12-19T12:47:18.320Z"
   },
   {
    "fuente": "federado",
@@ -2066,38 +2066,38 @@
      [
       "2",
       "C.D. ADRIANO",
-      "18",
-      "7",
+      "19",
+      "8",
       "6",
-      "1",
+      "2",
       "6",
       "0",
-      "0",
       "1",
-      "18",
-      "5",
-      "3,600",
-      "526",
-      "449",
-      "1,171"
+      "1",
+      "20",
+      "8",
+      "2,500",
+      "622",
+      "539",
+      "1,154"
      ],
      [
       "3",
       "LAS FLORES SEVILLA",
-      "15",
-      "8",
-      "5",
-      "3",
-      "5",
-      "0",
-      "0",
-      "3",
-      "16",
+      "17",
       "9",
-      "1,778",
-      "593",
-      "454",
-      "1,306"
+      "6",
+      "3",
+      "5",
+      "1",
+      "0",
+      "3",
+      "19",
+      "11",
+      "1,727",
+      "683",
+      "550",
+      "1,242"
      ],
      [
       "4",
@@ -2120,20 +2120,20 @@
      [
       "5",
       "AGROCULTIVA. DESCUBRE FUENTES",
+      "11",
       "8",
-      "7",
-      "3",
       "4",
-      "2",
+      "4",
+      "3",
       "1",
       "0",
       "4",
-      "11",
       "14",
-      "0,786",
-      "492",
-      "530",
-      "0,928"
+      "14",
+      "1,000",
+      "567",
+      "578",
+      "0,981"
      ],
      [
       "6",
@@ -2157,19 +2157,19 @@
       "7",
       "KAIRÓS",
       "5",
-      "8",
+      "9",
       "1",
-      "7",
+      "8",
       "1",
       "0",
       "2",
-      "5",
+      "6",
       "8",
-      "21",
-      "0,381",
-      "458",
-      "671",
-      "0,683"
+      "24",
+      "0,333",
+      "506",
+      "746",
+      "0,678"
      ],
      [
       "8",
@@ -2306,7 +2306,7 @@
      "hora": "11:30",
      "local": "C.D. ADRIANO",
      "visitante": "LAS FLORES SEVILLA",
-     "resultado": "",
+     "resultado": "2-3",
      "lugar": "CENTRO DEPORTIVO PINO MONTANO (Sevilla)"
     },
     {
@@ -2377,19 +2377,6 @@
    ],
    "proximos": [
     {
-     "jornada": 9,
-     "finde": {
-      "desde": "2026-12-19",
-      "hasta": "2026-12-20"
-     },
-     "fecha": "2026-12-19",
-     "hora": "11:30",
-     "local": "C.D. ADRIANO",
-     "visitante": "LAS FLORES SEVILLA",
-     "resultado": "",
-     "lugar": "CENTRO DEPORTIVO PINO MONTANO (Sevilla)"
-    },
-    {
      "jornada": 10,
      "finde": {
       "desde": "2027-01-16",
@@ -2414,9 +2401,35 @@
      "visitante": "VOLEY ALCORES",
      "resultado": "",
      "lugar": ""
+    },
+    {
+     "jornada": 12,
+     "finde": {
+      "desde": "2027-01-30",
+      "hasta": "2027-01-31"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "CV ROCHELAMBERT",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "",
+     "lugar": ""
     }
    ],
    "ultimos": [
+    {
+     "jornada": 9,
+     "finde": {
+      "desde": "2026-12-19",
+      "hasta": "2026-12-20"
+     },
+     "fecha": "2026-12-19",
+     "hora": "11:30",
+     "local": "C.D. ADRIANO",
+     "visitante": "LAS FLORES SEVILLA",
+     "resultado": "2-3",
+     "lugar": "CENTRO DEPORTIVO PINO MONTANO (Sevilla)"
+    },
     {
      "jornada": 8,
      "finde": {
@@ -2429,24 +2442,11 @@
      "visitante": "CD COLEGIO CLARET A",
      "resultado": "1-3",
      "lugar": "Sevilla"
-    },
-    {
-     "jornada": 7,
-     "finde": {
-      "desde": "2026-11-28",
-      "hasta": "2026-11-29"
-     },
-     "fecha": "2026-11-28",
-     "hora": "17:30",
-     "local": "LAS FLORES SEVILLA",
-     "visitante": "CV ROCHELAMBERT",
-     "resultado": "3-0",
-     "lugar": "CENTRO DEPORTIVO SAN JERONIMO - SEVILLA (Sevilla)"
     }
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=clasificacion&grupo=51&fase=55",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=55",
-   "visto": "2026-12-19T06:50:50.007Z"
+   "visto": "2026-12-19T12:47:18.320Z"
   },
   {
    "fuente": "federado",
@@ -2513,6 +2513,24 @@
      ],
      [
       "3",
+      "CVA G",
+      "13",
+      "6",
+      "4",
+      "2",
+      "4",
+      "0",
+      "1",
+      "1",
+      "15",
+      "7",
+      "2,143",
+      "521",
+      "435",
+      "1,198"
+     ],
+     [
+      "4",
       "C.D. ADRIANO B",
       "10",
       "6",
@@ -2530,25 +2548,25 @@
       "1,139"
      ],
      [
-      "4",
-      "CVA G",
-      "10",
       "5",
-      "3",
-      "2",
-      "3",
-      "0",
-      "1",
-      "1",
-      "12",
+      "SITTING VOLLEY SEVILLA",
+      "9",
       "7",
-      "1,714",
-      "445",
-      "374",
-      "1,190"
+      "3",
+      "4",
+      "2",
+      "1",
+      "1",
+      "3",
+      "12",
+      "15",
+      "0,800",
+      "559",
+      "565",
+      "0,989"
      ],
      [
-      "5",
+      "6",
       "CLUB VOLEIBOL GUADAIRA",
       "8",
       "5",
@@ -2566,58 +2584,40 @@
       "0,997"
      ],
      [
-      "6",
-      "SITTING VOLLEY SEVILLA",
-      "6",
-      "6",
-      "2",
-      "4",
-      "1",
-      "1",
-      "1",
-      "3",
-      "9",
-      "14",
-      "0,643",
-      "460",
-      "486",
-      "0,947"
-     ],
-     [
       "7",
       "CV ALCORES CELESTE",
       "5",
-      "6",
+      "7",
       "1",
-      "5",
+      "6",
       "1",
       "0",
       "2",
-      "3",
-      "7",
-      "15",
-      "0,467",
-      "414",
-      "487",
-      "0,850"
+      "4",
+      "8",
+      "18",
+      "0,444",
+      "493",
+      "586",
+      "0,841"
      ],
      [
       "8",
       "CLUB VOLEIBOL LA UNIÓN",
       "3",
-      "5",
+      "6",
       "1",
-      "4",
+      "5",
       "0",
       "1",
       "1",
-      "3",
+      "4",
       "5",
-      "14",
-      "0,357",
-      "357",
-      "432",
-      "0,826"
+      "17",
+      "0,294",
+      "418",
+      "508",
+      "0,823"
      ],
      [
       "9",
@@ -2920,7 +2920,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=clasificacion&grupo=52&fase=57",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=52&fase=57",
-   "visto": "2026-12-19T06:50:50.007Z"
+   "visto": "2026-12-19T12:47:18.320Z"
   },
   {
    "fuente": "federado",
@@ -3306,7 +3306,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1329&vista=clasificacion&grupo=19&fase=20",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1329&vista=calendario&grupo=19&fase=20",
-   "visto": "2026-12-19T06:50:50.007Z"
+   "visto": "2026-12-19T12:47:18.320Z"
   },
   {
    "fuente": "federado",
@@ -3692,7 +3692,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1338&vista=clasificacion&grupo=18&fase=19",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1338&vista=calendario&grupo=18&fase=19",
-   "visto": "2026-12-19T06:50:50.007Z"
+   "visto": "2026-12-19T12:47:18.320Z"
   },
   {
    "fuente": "federado",
@@ -4254,7 +4254,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=clasificacion&grupo=13&fase=14",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14",
-   "visto": "2026-12-19T06:50:50.007Z"
+   "visto": "2026-12-19T12:47:18.320Z"
   },
   {
    "fuente": "federado",
@@ -4684,7 +4684,7 @@
    ],
    "enlace": "https://favoley.net/publico/competicion_imprimir.php?id_competicion=1366&modo=clasificacion",
    "enlaceCalendario": "https://favoley.net/publico/competicion_imprimir.php?id_competicion=1366&modo=calendario",
-   "visto": "2026-12-19T06:50:50.007Z"
+   "visto": "2026-12-19T12:47:18.320Z"
   }
  ],
  "pabellones": {
@@ -5171,5 +5171,5 @@
   "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=52&fase=57&jornada=7": "2026-12-14T18:50:50.645Z",
   "https://favoley.net/publico/seccion.php?seccion=competicion&id=1338&vista=calendario&grupo=18&fase=19&jornada=8": "2026-12-14T18:50:56.395Z"
  },
- "actualizado": "2026-12-19T06:50:50.007Z"
+ "actualizado": "2026-12-19T12:47:18.321Z"
 }
