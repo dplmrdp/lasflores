@@ -340,7 +340,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1274&vista=clasificacion&grupo=183&fase=261",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1274&vista=calendario&grupo=183&fase=261",
-   "visto": "2026-12-20T06:50:51.520Z"
+   "visto": "2026-12-20T12:21:30.780Z"
   },
   {
    "fuente": "federado",
@@ -372,146 +372,146 @@
      [
       "1",
       "EDM VOLEIBOL TOMARES",
-      "12",
-      "6",
-      "6",
+      "16",
+      "8",
+      "8",
       "0",
       "0",
-      "6",
+      "8",
       "0",
       "0",
-      "12",
+      "16",
       "0",
       "∞",
-      "300",
-      "145",
-      "2,069"
+      "400",
+      "205",
+      "1,951"
      ],
      [
       "2",
-      "C.D. ADRIANO",
-      "12",
-      "6",
-      "6",
-      "0",
-      "0",
-      "6",
-      "0",
-      "0",
-      "12",
-      "0",
-      "∞",
-      "300",
-      "160",
-      "1,875"
-     ],
-     [
-      "3",
       "F. CAJASOL ANDALUCÍA VERDE",
-      "10",
-      "6",
-      "4",
-      "2",
-      "0",
-      "4",
-      "2",
-      "0",
+      "14",
       "8",
+      "6",
+      "2",
+      "0",
+      "6",
+      "2",
+      "0",
+      "12",
       "5",
-      "1,600",
-      "272",
-      "237",
-      "1,148"
+      "2,400",
+      "372",
+      "278",
+      "1,338"
+     ],
+     [
+      "3",
+      "C.D. ADRIANO",
+      "13",
+      "7",
+      "6",
+      "1",
+      "0",
+      "6",
+      "1",
+      "0",
+      "12",
+      "2",
+      "6,000",
+      "334",
+      "210",
+      "1,590"
      ],
      [
       "4",
-      "MARISTAS CLUB DEPORTIVO",
-      "9",
-      "6",
-      "3",
-      "3",
-      "0",
-      "3",
-      "3",
-      "0",
-      "7",
+      "KAIRÓS",
+      "11",
       "8",
-      "0,875",
-      "285",
-      "297",
-      "0,960"
+      "3",
+      "5",
+      "0",
+      "3",
+      "5",
+      "0",
+      "8",
+      "11",
+      "0,727",
+      "361",
+      "383",
+      "0,943"
      ],
      [
       "5",
       "CD COLEGIO CLARET B",
-      "8",
-      "6",
-      "2",
-      "4",
-      "0",
-      "2",
-      "4",
-      "0",
-      "5",
-      "8",
-      "0,625",
-      "214",
-      "262",
-      "0,817"
-     ],
-     [
-      "6",
-      "TRISUR CLUB VOLEIBOL UBV",
-      "8",
-      "6",
-      "2",
-      "4",
-      "0",
-      "2",
-      "4",
-      "0",
-      "5",
-      "9",
-      "0,556",
-      "218",
-      "281",
-      "0,776"
-     ],
-     [
-      "7",
-      "KAIRÓS",
-      "7",
-      "6",
-      "1",
-      "5",
-      "0",
-      "1",
-      "5",
-      "0",
-      "4",
       "11",
-      "0,364",
-      "261",
-      "316",
+      "8",
+      "3",
+      "5",
+      "0",
+      "3",
+      "5",
+      "0",
+      "7",
+      "10",
+      "0,700",
+      "290",
+      "351",
       "0,826"
+     ],
+     [
+      "6",
+      "MARISTAS CLUB DEPORTIVO",
+      "11",
+      "8",
+      "3",
+      "5",
+      "0",
+      "3",
+      "5",
+      "0",
+      "7",
+      "12",
+      "0,583",
+      "345",
+      "397",
+      "0,869"
+     ],
+     [
+      "7",
+      "TRISUR CLUB VOLEIBOL UBV",
+      "9",
+      "7",
+      "2",
+      "5",
+      "0",
+      "2",
+      "5",
+      "0",
+      "5",
+      "11",
+      "0,455",
+      "257",
+      "331",
+      "0,776"
      ],
      [
       "8",
       "LAS FLORES SEVILLA",
-      "6",
-      "6",
+      "8",
+      "8",
       "0",
-      "6",
-      "0",
-      "0",
-      "6",
+      "8",
       "0",
       "0",
-      "12",
+      "8",
+      "0",
+      "0",
+      "16",
       "0,000",
-      "148",
-      "300",
-      "0,493"
+      "196",
+      "400",
+      "0,490"
      ]
     ]
    },
@@ -604,7 +604,7 @@
      "hora": "09:45",
      "local": "LAS FLORES SEVILLA",
      "visitante": "KAIRÓS",
-     "resultado": "",
+     "resultado": "0-2",
      "lugar": "PABELLÓN ENTRETORRES – P2 (Dos Hermanas)"
     },
     {
@@ -617,7 +617,7 @@
      "hora": "10:50",
      "local": "F. CAJASOL ANDALUCÍA VERDE",
      "visitante": "LAS FLORES SEVILLA",
-     "resultado": "",
+     "resultado": "2-0",
      "lugar": "PABELLÓN ENTRETORRES – P1 (Dos Hermanas)"
     },
     {
@@ -701,32 +701,6 @@
    ],
    "proximos": [
     {
-     "jornada": 4,
-     "finde": {
-      "desde": "2026-12-20",
-      "hasta": "2026-12-20"
-     },
-     "fecha": "2026-12-20",
-     "hora": "09:45",
-     "local": "LAS FLORES SEVILLA",
-     "visitante": "KAIRÓS",
-     "resultado": "",
-     "lugar": "PABELLÓN ENTRETORRES – P2 (Dos Hermanas)"
-    },
-    {
-     "jornada": 4,
-     "finde": {
-      "desde": "2026-12-20",
-      "hasta": "2026-12-20"
-     },
-     "fecha": "2026-12-20",
-     "hora": "10:50",
-     "local": "F. CAJASOL ANDALUCÍA VERDE",
-     "visitante": "LAS FLORES SEVILLA",
-     "resultado": "",
-     "lugar": "PABELLÓN ENTRETORRES – P1 (Dos Hermanas)"
-    },
-    {
      "jornada": 5,
      "finde": {
       "desde": "2027-01-17",
@@ -738,39 +712,65 @@
      "visitante": "LAS FLORES SEVILLA",
      "resultado": "",
      "lugar": ""
+    },
+    {
+     "jornada": 5,
+     "finde": {
+      "desde": "2027-01-17",
+      "hasta": "2027-01-17"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "TRISUR CLUB VOLEIBOL UBV",
+     "resultado": "",
+     "lugar": ""
+    },
+    {
+     "jornada": 6,
+     "finde": {
+      "desde": "2027-01-31",
+      "hasta": "2027-01-31"
+     },
+     "fecha": "",
+     "hora": "",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "EDM VOLEIBOL TOMARES",
+     "resultado": "",
+     "lugar": ""
     }
    ],
    "ultimos": [
     {
-     "jornada": 3,
+     "jornada": 4,
      "finde": {
-      "desde": "2026-12-13",
-      "hasta": "2026-12-13"
+      "desde": "2026-12-20",
+      "hasta": "2026-12-20"
      },
-     "fecha": "2026-12-13",
-     "hora": "13:00",
-     "local": "LAS FLORES SEVILLA",
-     "visitante": "C.D. ADRIANO",
-     "resultado": "0-2",
-     "lugar": "PABELLÓN CUBIERTO MASCARETA – P2 (Tomares)"
-    },
-    {
-     "jornada": 3,
-     "finde": {
-      "desde": "2026-12-13",
-      "hasta": "2026-12-13"
-     },
-     "fecha": "2026-12-13",
-     "hora": "11:55",
-     "local": "EDM VOLEIBOL TOMARES",
+     "fecha": "2026-12-20",
+     "hora": "10:50",
+     "local": "F. CAJASOL ANDALUCÍA VERDE",
      "visitante": "LAS FLORES SEVILLA",
      "resultado": "2-0",
-     "lugar": "PABELLÓN CUBIERTO MASCARETA – P1 (Tomares)"
+     "lugar": "PABELLÓN ENTRETORRES – P1 (Dos Hermanas)"
+    },
+    {
+     "jornada": 4,
+     "finde": {
+      "desde": "2026-12-20",
+      "hasta": "2026-12-20"
+     },
+     "fecha": "2026-12-20",
+     "hora": "09:45",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "KAIRÓS",
+     "resultado": "0-2",
+     "lugar": "PABELLÓN ENTRETORRES – P2 (Dos Hermanas)"
     }
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1260&vista=clasificacion&grupo=154&fase=229",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1260&vista=calendario&grupo=154&fase=229",
-   "visto": "2026-12-20T06:50:51.520Z"
+   "visto": "2026-12-20T12:21:30.780Z"
   },
   {
    "fuente": "federado",
@@ -1200,7 +1200,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=clasificacion&grupo=24&fase=25",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=25",
-   "visto": "2026-12-20T06:50:51.520Z"
+   "visto": "2026-12-20T12:21:30.780Z"
   },
   {
    "fuente": "federado",
@@ -1630,7 +1630,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=clasificacion&grupo=24&fase=68",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=68",
-   "visto": "2026-12-20T06:50:51.520Z"
+   "visto": "2026-12-20T12:21:30.780Z"
   },
   {
    "fuente": "federado",
@@ -2016,7 +2016,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=clasificacion&grupo=118&fase=162",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=118&fase=162",
-   "visto": "2026-12-20T06:50:51.520Z"
+   "visto": "2026-12-20T12:21:30.780Z"
   },
   {
    "fuente": "federado",
@@ -2446,7 +2446,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=clasificacion&grupo=51&fase=55",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=55",
-   "visto": "2026-12-20T06:50:51.520Z"
+   "visto": "2026-12-20T12:21:30.780Z"
   },
   {
    "fuente": "federado",
@@ -2920,7 +2920,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=clasificacion&grupo=52&fase=57",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=52&fase=57",
-   "visto": "2026-12-20T06:50:51.520Z"
+   "visto": "2026-12-20T12:21:30.780Z"
   },
   {
    "fuente": "federado",
@@ -3306,7 +3306,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1329&vista=clasificacion&grupo=19&fase=20",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1329&vista=calendario&grupo=19&fase=20",
-   "visto": "2026-12-20T06:50:51.520Z"
+   "visto": "2026-12-20T12:21:30.780Z"
   },
   {
    "fuente": "federado",
@@ -3692,7 +3692,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1338&vista=clasificacion&grupo=18&fase=19",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1338&vista=calendario&grupo=18&fase=19",
-   "visto": "2026-12-20T06:50:51.520Z"
+   "visto": "2026-12-20T12:21:30.780Z"
   },
   {
    "fuente": "federado",
@@ -3778,20 +3778,20 @@
      [
       "4",
       "ACADEMIA VC ISONDA",
-      "18",
-      "9",
-      "6",
+      "21",
+      "10",
+      "7",
       "3",
-      "6",
+      "7",
       "0",
       "0",
       "3",
-      "19",
+      "22",
       "11",
-      "1,727",
-      "700",
-      "648",
-      "1,080"
+      "2,000",
+      "775",
+      "702",
+      "1,104"
      ],
      [
       "5",
@@ -3867,24 +3867,6 @@
      ],
      [
       "9",
-      "GRANAVOLEY ESPAGRUAS",
-      "8",
-      "9",
-      "2",
-      "7",
-      "2",
-      "0",
-      "2",
-      "5",
-      "12",
-      "22",
-      "0,545",
-      "688",
-      "766",
-      "0,898"
-     ],
-     [
-      "10",
       "VOLEIBOL SAN PEDRO",
       "8",
       "10",
@@ -3900,6 +3882,24 @@
       "741",
       "839",
       "0,883"
+     ],
+     [
+      "10",
+      "GRANAVOLEY ESPAGRUAS",
+      "8",
+      "10",
+      "2",
+      "8",
+      "2",
+      "0",
+      "2",
+      "6",
+      "12",
+      "25",
+      "0,480",
+      "742",
+      "841",
+      "0,882"
      ],
      [
       "11",
@@ -4254,7 +4254,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=clasificacion&grupo=13&fase=14",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14",
-   "visto": "2026-12-20T06:50:51.520Z"
+   "visto": "2026-12-20T12:21:30.780Z"
   },
   {
    "fuente": "federado",
@@ -4684,7 +4684,7 @@
    ],
    "enlace": "https://favoley.net/publico/competicion_imprimir.php?id_competicion=1366&modo=clasificacion",
    "enlaceCalendario": "https://favoley.net/publico/competicion_imprimir.php?id_competicion=1366&modo=calendario",
-   "visto": "2026-12-20T06:50:51.520Z"
+   "visto": "2026-12-20T12:21:30.780Z"
   }
  ],
  "pabellones": {
@@ -5171,5 +5171,5 @@
   "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=52&fase=57&jornada=7": "2026-12-14T18:50:50.645Z",
   "https://favoley.net/publico/seccion.php?seccion=competicion&id=1338&vista=calendario&grupo=18&fase=19&jornada=8": "2026-12-14T18:50:56.395Z"
  },
- "actualizado": "2026-12-20T06:50:51.520Z"
+ "actualizado": "2026-12-20T12:21:30.780Z"
 }
