@@ -340,7 +340,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1274&vista=clasificacion&grupo=183&fase=261",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1274&vista=calendario&grupo=183&fase=261",
-   "visto": "2026-12-20T12:21:30.780Z"
+   "visto": "2026-12-20T12:50:43.235Z"
   },
   {
    "fuente": "federado",
@@ -389,6 +389,24 @@
      ],
      [
       "2",
+      "C.D. ADRIANO",
+      "15",
+      "8",
+      "7",
+      "1",
+      "0",
+      "7",
+      "1",
+      "0",
+      "14",
+      "2",
+      "7,000",
+      "384",
+      "237",
+      "1,620"
+     ],
+     [
+      "3",
       "F. CAJASOL ANDALUCÍA VERDE",
       "14",
       "8",
@@ -404,24 +422,6 @@
       "372",
       "278",
       "1,338"
-     ],
-     [
-      "3",
-      "C.D. ADRIANO",
-      "13",
-      "7",
-      "6",
-      "1",
-      "0",
-      "6",
-      "1",
-      "0",
-      "12",
-      "2",
-      "6,000",
-      "334",
-      "210",
-      "1,590"
      ],
      [
       "4",
@@ -480,20 +480,20 @@
      [
       "7",
       "TRISUR CLUB VOLEIBOL UBV",
-      "9",
-      "7",
+      "10",
+      "8",
       "2",
-      "5",
+      "6",
       "0",
       "2",
-      "5",
+      "6",
       "0",
       "5",
-      "11",
-      "0,455",
-      "257",
-      "331",
-      "0,776"
+      "13",
+      "0,385",
+      "284",
+      "381",
+      "0,745"
      ],
      [
       "8",
@@ -770,7 +770,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1260&vista=clasificacion&grupo=154&fase=229",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1260&vista=calendario&grupo=154&fase=229",
-   "visto": "2026-12-20T12:21:30.780Z"
+   "visto": "2026-12-20T12:50:43.235Z"
   },
   {
    "fuente": "federado",
@@ -1200,7 +1200,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=clasificacion&grupo=24&fase=25",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=25",
-   "visto": "2026-12-20T12:21:30.780Z"
+   "visto": "2026-12-20T12:50:43.235Z"
   },
   {
    "fuente": "federado",
@@ -1630,7 +1630,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=clasificacion&grupo=24&fase=68",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=68",
-   "visto": "2026-12-20T12:21:30.780Z"
+   "visto": "2026-12-20T12:50:43.235Z"
   },
   {
    "fuente": "federado",
@@ -2016,7 +2016,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=clasificacion&grupo=118&fase=162",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=118&fase=162",
-   "visto": "2026-12-20T12:21:30.780Z"
+   "visto": "2026-12-20T12:50:43.235Z"
   },
   {
    "fuente": "federado",
@@ -2446,7 +2446,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=clasificacion&grupo=51&fase=55",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=55",
-   "visto": "2026-12-20T12:21:30.780Z"
+   "visto": "2026-12-20T12:50:43.235Z"
   },
   {
    "fuente": "federado",
@@ -2920,7 +2920,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=clasificacion&grupo=52&fase=57",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=52&fase=57",
-   "visto": "2026-12-20T12:21:30.780Z"
+   "visto": "2026-12-20T12:50:43.235Z"
   },
   {
    "fuente": "federado",
@@ -3306,7 +3306,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1329&vista=clasificacion&grupo=19&fase=20",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1329&vista=calendario&grupo=19&fase=20",
-   "visto": "2026-12-20T12:21:30.780Z"
+   "visto": "2026-12-20T12:50:43.235Z"
   },
   {
    "fuente": "federado",
@@ -3356,20 +3356,20 @@
      [
       "2",
       "INMUV FORMACION. DESCUBRE FTES",
-      "15",
+      "18",
+      "7",
       "6",
-      "5",
       "1",
-      "5",
+      "6",
       "0",
       "0",
       "1",
-      "16",
+      "19",
       "5",
-      "3,200",
-      "496",
-      "398",
-      "1,246"
+      "3,800",
+      "571",
+      "443",
+      "1,289"
      ],
      [
       "3",
@@ -3429,19 +3429,19 @@
       "6",
       "CLUB VOLEIBOL LA UNIÓN",
       "3",
+      "7",
+      "1",
       "6",
       "1",
-      "5",
-      "1",
       "0",
       "0",
-      "5",
+      "6",
       "3",
-      "16",
-      "0,188",
-      "322",
-      "466",
-      "0,691"
+      "19",
+      "0,158",
+      "367",
+      "541",
+      "0,678"
      ],
      [
       "7",
@@ -3692,7 +3692,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1338&vista=clasificacion&grupo=18&fase=19",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1338&vista=calendario&grupo=18&fase=19",
-   "visto": "2026-12-20T12:21:30.780Z"
+   "visto": "2026-12-20T12:50:43.235Z"
   },
   {
    "fuente": "federado",
@@ -3724,20 +3724,20 @@
      [
       "1",
       "LAS FLORES SEVILLA",
-      "24",
-      "9",
-      "8",
-      "1",
-      "8",
-      "0",
-      "0",
-      "1",
-      "25",
+      "27",
       "10",
-      "2,500",
-      "833",
-      "725",
-      "1,149"
+      "9",
+      "1",
+      "9",
+      "0",
+      "0",
+      "1",
+      "28",
+      "11",
+      "2,545",
+      "928",
+      "796",
+      "1,166"
      ],
      [
       "2",
@@ -3905,19 +3905,19 @@
       "11",
       "SIERRA ELVIRA",
       "0",
-      "9",
+      "10",
       "0",
-      "9",
+      "10",
       "0",
       "0",
       "0",
-      "9",
-      "2",
-      "27",
-      "0,074",
-      "498",
-      "714",
-      "0,697"
+      "10",
+      "3",
+      "30",
+      "0,100",
+      "569",
+      "809",
+      "0,703"
      ]
     ]
    },
@@ -4049,7 +4049,7 @@
      "hora": "12:00",
      "local": "LAS FLORES SEVILLA",
      "visitante": "SIERRA ELVIRA",
-     "resultado": "",
+     "resultado": "3-1",
      "lugar": "CENTRO DEPORTIVO MENDIGORRIA (Sevilla)"
     },
     {
@@ -4185,19 +4185,6 @@
    ],
    "proximos": [
     {
-     "jornada": 11,
-     "finde": {
-      "desde": "2026-12-19",
-      "hasta": "2026-12-20"
-     },
-     "fecha": "2026-12-20",
-     "hora": "12:00",
-     "local": "LAS FLORES SEVILLA",
-     "visitante": "SIERRA ELVIRA",
-     "resultado": "",
-     "lugar": "CENTRO DEPORTIVO MENDIGORRIA (Sevilla)"
-    },
-    {
      "jornada": 12,
      "finde": {
       "desde": "2027-01-16",
@@ -4222,9 +4209,35 @@
      "visitante": "LAS FLORES SEVILLA",
      "resultado": "",
      "lugar": "C.D.U. JUAN GONZALEZ FERNANDEZ (El Parador)"
+    },
+    {
+     "jornada": 15,
+     "finde": {
+      "desde": "2027-02-06",
+      "hasta": "2027-02-07"
+     },
+     "fecha": "2027-02-07",
+     "hora": "12:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "AKUMAL SPORT NUTRITION CVSA",
+     "resultado": "",
+     "lugar": "CENTRO DEPORTIVO MENDIGORRIA (Sevilla)"
     }
    ],
    "ultimos": [
+    {
+     "jornada": 11,
+     "finde": {
+      "desde": "2026-12-19",
+      "hasta": "2026-12-20"
+     },
+     "fecha": "2026-12-20",
+     "hora": "12:00",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "SIERRA ELVIRA",
+     "resultado": "3-1",
+     "lugar": "CENTRO DEPORTIVO MENDIGORRIA (Sevilla)"
+    },
     {
      "jornada": 10,
      "finde": {
@@ -4237,24 +4250,11 @@
      "visitante": "LAS FLORES SEVILLA",
      "resultado": "0-3",
      "lugar": "COMPLEJO DEPORTIVO UNIVERSITARIO MALAGA (Málaga)"
-    },
-    {
-     "jornada": 9,
-     "finde": {
-      "desde": "2026-11-28",
-      "hasta": "2026-11-29"
-     },
-     "fecha": "2026-11-29",
-     "hora": "12:00",
-     "local": "LAS FLORES SEVILLA",
-     "visitante": "CDU ATARFE 1AF",
-     "resultado": "3-1",
-     "lugar": "CENTRO DEPORTIVO MENDIGORRIA (Sevilla)"
     }
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=clasificacion&grupo=13&fase=14",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14",
-   "visto": "2026-12-20T12:21:30.780Z"
+   "visto": "2026-12-20T12:50:43.235Z"
   },
   {
    "fuente": "federado",
@@ -4684,7 +4684,7 @@
    ],
    "enlace": "https://favoley.net/publico/competicion_imprimir.php?id_competicion=1366&modo=clasificacion",
    "enlaceCalendario": "https://favoley.net/publico/competicion_imprimir.php?id_competicion=1366&modo=calendario",
-   "visto": "2026-12-20T12:21:30.780Z"
+   "visto": "2026-12-20T12:50:43.235Z"
   }
  ],
  "pabellones": {
@@ -5171,5 +5171,5 @@
   "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=52&fase=57&jornada=7": "2026-12-14T18:50:50.645Z",
   "https://favoley.net/publico/seccion.php?seccion=competicion&id=1338&vista=calendario&grupo=18&fase=19&jornada=8": "2026-12-14T18:50:56.395Z"
  },
- "actualizado": "2026-12-20T12:21:30.780Z"
+ "actualizado": "2026-12-20T12:50:43.235Z"
 }
