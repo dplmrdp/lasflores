@@ -249,3 +249,21 @@ footer { margin-top: 1.6rem; text-align: center; color: var(--suave); font-size:
 .lv { font-size: .64rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; padding: .02rem .35rem; border-radius: 5px; vertical-align: 1px; }
 .lv.local { background: color-mix(in srgb, var(--verde) 14%, var(--tarjeta)); color: var(--verde); }
 .lv.visitante { background: var(--fondo); color: var(--suave); border: 1px solid var(--borde); }
+
+/* ---------- Copa de España ---------- */
+.aviso-copa {
+  display: flex; align-items: center; gap: .7rem; text-decoration: none; color: inherit;
+  margin-top: .7rem; padding: .65rem .85rem;
+  background: linear-gradient(135deg, color-mix(in srgb, #d4a017 16%, var(--tarjeta)), var(--tarjeta) 70%);
+  border-color: color-mix(in srgb, #d4a017 40%, var(--borde));
+}
+.aviso-copa > span:nth-child(2) { flex: 1; display: flex; flex-direction: column; }
+.aviso-copa b { font-size: .95rem; }
+.aviso-copa small { color: var(--suave); font-size: .78rem; }
+.copa-trofeo { font-size: 1.6rem; }
+.copa-flecha { font-size: 1.6rem; color: var(--suave); }
+.copa-cats { font-weight: 500; font-size: .78rem; color: var(--suave); }
+.copa-nota { margin: 0 0 .3rem; font-size: .8rem; }
+.copa-posible summary { font-size: .88rem; }
+.copa-posible .partidos { margin-top: .3rem; }
+.cabecera-copa { --c: #d4a017; }

@@ -1,6 +1,8 @@
 // scripts/actualizar.js  (Node 18 o superior, sin dependencias)
 //   node scripts/actualizar.js --imd        → descarga el IMD y guarda data/imd.json        (en el PC)
 //   node scripts/actualizar.js --federado   → descarga el federado y guarda data/federado.json (en GitHub)
+//   node scripts/actualizar.js --copa       → descarga la Copa de España y guarda data/copa.json (en GitHub;
+//                                  solo en las fechas de config.json → copa, salvo con --forzar)
 //   node scripts/actualizar.js --web [dir]  → genera la web en `dir` (por defecto, _site) con los datos guardados
 //                                  (añadir --tema v2 para usar otro diseño; por defecto, el de config.json)
 // Se pueden combinar. Si una descarga falla, se conservan los datos anteriores de esa fuente.
@@ -9,9 +11,10 @@ const fs = require("fs");
 const path = require("path");
 const { recogerImd, recogerFederado } = require("./fuentes.js");
 const { construirWeb } = require("./web.js");
+const { recogerCopa } = require("./copa.js");
 
 const RAIZ = path.join(__dirname, "..");
-const DATOS = { imd: path.join(RAIZ, "data", "imd.json"), federado: path.join(RAIZ, "data", "federado.json") };
+const DATOS = { imd: path.join(RAIZ, "data", "imd.json"), federado: path.join(RAIZ, "data", "federado.json"), copa: path.join(RAIZ, "data", "copa.json") };
 const cfg = JSON.parse(fs.readFileSync(path.join(RAIZ, "config.json"), "utf8"));
 const args = new Set(process.argv.slice(2));
 
@@ -127,8 +130,8 @@ function volcar(fuente) {
 }
 
 (async () => {
-  const datos = { imd: null, federado: null };
-  for (const k of ["imd", "federado"]) { try { datos[k] = JSON.parse(fs.readFileSync(DATOS[k], "utf8")); } catch {} }
+  const datos = { imd: null, federado: null, copa: null };
+  for (const k of ["imd", "federado", "copa"]) { try { datos[k] = JSON.parse(fs.readFileSync(DATOS[k], "utf8")); } catch {} }
   // Datos de la versión anterior (un solo archivo).
   try {
     const viejo = JSON.parse(fs.readFileSync(path.join(RAIZ, "data", "datos.json"), "utf8"));
@@ -175,14 +178,34 @@ function volcar(fuente) {
     }
   }
 
+  // Copa de España: se descarga desde 3 días antes hasta el día siguiente al último (o con --forzar).
+  if (args.has("--copa") && cfg.copa) {
+    const hoy = new Date(Date.now() + 3600e3).toISOString().slice(0, 10);
+    const dia = (iso, n) => new Date(Date.parse(iso + "T12:00:00Z") + n * 864e5).toISOString().slice(0, 10);
+    const enFechas = !cfg.copa.desde || (hoy >= dia(cfg.copa.desde, -3) && hoy <= dia(cfg.copa.hasta || cfg.copa.desde, 1));
+    if (!enFechas && !args.has("--forzar")) log(`Copa: fuera de fechas (${cfg.copa.desde} – ${cfg.copa.hasta}), no se descarga.`);
+    else {
+      try {
+        const copa = await recogerCopa(cfg.copa, log);
+        if (!copa.equipos.length && datos.copa?.equipos?.length) throw new Error("no aparece ningún equipo del club; se conservan los datos anteriores");
+        copa.equipos = protegerEquipos(copa.equipos, datos.copa?.equipos, e => e.id, "Copa");
+        datos.copa = { actualizado: new Date().toISOString(), ...copa };
+        guardar("copa");
+      } catch (e) {
+        fallos++;
+        log(`❌ Copa: ${e.message}. Se mantienen los datos anteriores.`);
+      }
+    }
+  }
+
   if (args.has("--web")) {
     const i = process.argv.indexOf("--web");
     const destino = path.resolve(RAIZ, process.argv[i + 1] && !process.argv[i + 1].startsWith("--") ? process.argv[i + 1] : "_site");
     const t = process.argv.indexOf("--tema");
     const n = construirWeb(destino, RAIZ, datos, cfg, t > 0 ? { tema: process.argv[t + 1] || "" } : {});
-    log(`✅ Web generada en ${path.relative(RAIZ, destino) || "."}: ${n.equipos} equipos, ${n.calendarios} calendarios.`);
+    log(`✅ Web generada en ${path.relative(RAIZ, destino) || "."}: ${n.equipos} equipos, ${n.calendarios} calendarios${n.copa ? `, ${n.copa} equipos en la Copa` : ""}.`);
   }
 
-  if (!["--imd", "--federado", "--web"].some(a => args.has(a))) log("Uso: node scripts/actualizar.js [--imd] [--federado] [--web [carpeta]]");
+  if (!["--imd", "--federado", "--copa", "--web"].some(a => args.has(a))) log("Uso: node scripts/actualizar.js [--imd] [--federado] [--copa [--forzar]] [--web [carpeta]]");
   process.exitCode = fallos ? 1 : 0;
 })().catch(e => { log("❌ " + (e.stack || e)); process.exitCode = 1; });

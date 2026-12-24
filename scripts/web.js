@@ -3,7 +3,7 @@
 
 const fs = require("fs");
 const path = require("path");
-const { norm } = require("./lib.js");
+const { norm, slug } = require("./lib.js");
 
 const ORDEN = ["BENJAMIN", "ALEVIN", "INFANTIL", "CADETE", "JUVENIL", "JUNIOR", "SENIOR"];
 const NOMBRE_CAT = { BENJAMIN: "Benjamín", ALEVIN: "Alevín", INFANTIL: "Infantil", CADETE: "Cadete",
@@ -41,16 +41,17 @@ function fechaActualizado(iso) {
 }
 
 // Fecha de última actualización de una fuente, con aviso si lleva demasiado tiempo sin actualizarse.
-const LIMITE_HORAS = { imd: 36, federado: 30 };
+const LIMITE_HORAS = { imd: 36, federado: 30, copa: 4 };
+const NOMBRE_FUENTE = { imd: "IMD", federado: "Federado", copa: "Copa de España" };
 function sello(fuente, iso) {
-  const nombre = fuente === "imd" ? "IMD" : "Federado";
+  const nombre = NOMBRE_FUENTE[fuente];
   const horas = iso ? (Date.now() - Date.parse(iso)) / 36e5 : Infinity;
   const viejo = horas > LIMITE_HORAS[fuente];
   return `<span class="sello${viejo ? " viejo" : ""}" title="${viejo ? "Hace tiempo que no se actualiza: los datos pueden no estar al día" : ""}">${viejo ? "⚠ " : ""}${nombre}: ${esc(fechaActualizado(iso))}</span>`;
 }
 
 // Color del icono: primero los nombres de config.json ("colores"), luego el color del propio nombre.
-let COLORES = {}, DIRECCIONES = {}, TEMA = "", VERSION_CSS = "";
+let COLORES = {}, DIRECCIONES = {}, COPA_CFG = {}, TEMA = "", VERSION_CSS = "";
 const HEX = { morado: "#6600cc", amarillo: "#cccc33", purpura: "#cc00ff", albero: "#cccc99", granate: "#8c1c3a",
   verde: "#1f9a4b", naranja: "#f07c1a", turquesa: "#12a7b3", rojo: "#d62f3a", rosa: "#e64f9d", gris: "#7a7f87", azul: "#3366cc" };
 const v2 = () => TEMA === "v2";
@@ -126,14 +127,16 @@ const diaSiguiente = iso => new Date(Date.parse(iso + "T12:00:00Z") + 864e5).toI
 
 function ics(eq) {
   const ahora = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d+Z$/, "Z");
-  const etiqueta = eq.fuente === "imd" ? "IMD" : "Federado";
+  const etiqueta = NOMBRE_FUENTE[eq.fuente];
   const L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Las Flores//Calendarios//ES", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
     `X-WR-CALNAME:${icsTexto(`${eq.nombre} (${etiqueta}${eq.fuente === "federado" ? " " + (NOMBRE_CAT[eq.categoria] || "") : ""})`)}`,
     "X-WR-TIMEZONE:Europe/Madrid", "REFRESH-INTERVAL;VALUE=DURATION:PT6H", ...VTIMEZONE];
   for (const p of eq.partidos || []) {
     if (!p.fecha && !p.finde) continue;
     // UID estable (no depende de la fecha): al ponerle fecha a un partido, se actualiza el mismo evento.
-    const uid = `${eq.fuente}-${eq.id || eq.slug}-j${p.jornada}-${norm(p.local + "-" + p.visitante).replace(/[^A-Z0-9]+/g, "")}@lasflores`;
+    // (Copa: el id del partido en la RFEVB, que no cambia al conocerse los equipos de un cruce.)
+    const uid = p.id ? `${eq.fuente}-${eq.id}-${p.id}@lasflores`
+      : `${eq.fuente}-${eq.id || eq.slug}-j${p.jornada}-${norm(p.local + "-" + p.visitante).replace(/[^A-Z0-9]+/g, "")}@lasflores`;
     L.push("BEGIN:VEVENT", `UID:${uid}`, `DTSTAMP:${ahora}`);
     if (!p.fecha) {
       // Sin fecha concreta: evento de día completo durante el fin de semana de la jornada.
@@ -147,10 +150,11 @@ function ics(eq) {
     } else {
       L.push(`DTSTART;VALUE=DATE:${p.fecha.replace(/-/g, "")}`, `DTEND;VALUE=DATE:${diaSiguiente(p.fecha)}`);
     }
-    const desc = [`${eq.competicion}`, `Jornada ${p.jornada ?? "?"}`, !p.fecha && "Fecha y hora por confirmar",
+    const desc = [`${eq.competicion}`, p.fase ? [p.fase, p.grupo].filter(Boolean).join(" · ") : `Jornada ${p.jornada ?? "?"}`,
+      p.sets && `Sets: ${p.sets}`, !p.fecha && "Fecha y hora por confirmar",
       p.resultado && `Resultado: ${p.resultado}`, p.obs && `Obs.: ${p.obs}`].filter(Boolean).join("\n");
     L.push(`SUMMARY:${icsTexto(`🏐 ${p.local} vs ${p.visitante}${p.resultado ? ` (${p.resultado})` : !p.fecha ? " (por confirmar)" : ""}`)}`,
-      `LOCATION:${icsTexto(lugarCompleto(p.lugar) || "Por confirmar")}`, `DESCRIPTION:${icsTexto(desc)}`, "END:VEVENT");
+      `LOCATION:${icsTexto((p.lugarIcs || lugarCompleto(p.lugar)) || "Por confirmar")}`, `DESCRIPTION:${icsTexto(desc)}`, "END:VEVENT");
   }
   L.push("END:VCALENDAR");
   return L.map(plegar).join("\r\n") + "\r\n";
@@ -158,7 +162,8 @@ function ics(eq) {
 
 // ------------------------------------------------------------------ HTML
 
-function pagina(titulo, cuerpo, raiz = "") {
+const PIE = "Datos del IMD de Sevilla y de la Federación Andaluza de Voleibol. Los horarios pueden cambiar: consulta siempre la información oficial del club.";
+function pagina(titulo, cuerpo, raiz = "", pie = PIE) {
   return `<!DOCTYPE html>
 <html lang="es">
 <head>
@@ -176,7 +181,7 @@ function pagina(titulo, cuerpo, raiz = "") {
 <body>
 <div class="contenedor">
 ${cuerpo}
-<footer>Datos del IMD de Sevilla y de la Federación Andaluza de Voleibol. Los horarios pueden cambiar: consulta siempre la información oficial del club.</footer>
+<footer>${pie}</footer>
 </div>
 </body>
 </html>
@@ -211,13 +216,12 @@ function tablaClasificacion(eq) {
 </table></div>`;
 }
 
-function paginaEquipo(eq, cfg, actualizado) {
-  const fuente = eq.fuente === "imd" ? "IMD · Juegos Deportivos Municipales" : "Federado";
-  let suscribir = "";
-  if (eq.partidos?.length) {
+function bloqueCalendario(eq, cfg) {
+  if (!eq.partidos?.length) return "";
+  {
     const url = new URL(`calendarios/${eq.slug}.ics`, cfg.web).href;
     const webcal = url.replace(/^https?:/, "webcal:");
-    suscribir = `<section class="tarjeta">
+    return `<section class="tarjeta">
   <h2>Calendario</h2>
   <p>Suscríbete y los partidos aparecerán en tu calendario; se actualizan solos.</p>
   <div class="botones">
@@ -254,6 +258,11 @@ document.querySelectorAll("[data-copiar]").forEach(b => b.addEventListener("clic
 }));
 </script>`;
   }
+}
+
+function paginaEquipo(eq, cfg, actualizado) {
+  const fuente = eq.fuente === "imd" ? "IMD · Juegos Deportivos Municipales" : "Federado";
+  const suscribir = bloqueCalendario(eq, cfg);
   const cuerpo = `<a class="volver" href="../index.html">← Todos los equipos</a>
 <header class="cabecera-equipo"${v2() ? ` style="--c:${colorDe(eq.nombre)}"` : ""}>
   <img src="../${icono(eq.nombre)}" alt="">
@@ -337,11 +346,143 @@ if (!HTMLElement.prototype.hasOwnProperty("popover")) {
 }
 </script>` : ""}
 ${instalar}
+${avisoCopa(datos.copa && { ...COPA_CFG, ...datos.copa })}
 <p class="actualizado arriba">Actualizado · ${sello("imd", datos.imd?.actualizado)} · ${sello("federado", datos.federado?.actualizado)}</p>
 ${nav}
 ${secciones || `<p class="vacio">Todavía no hay datos.</p>`}
 <p class="actualizado">Última actualización · ${sello("imd", datos.imd?.actualizado)} · ${sello("federado", datos.federado?.actualizado)}</p>`;
   return pagina("C.D. Las Flores Sevilla · Calendarios", cuerpo);
+}
+
+// ------------------------------------------------------------------ Copa de España
+
+const MAPS = q => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
+const pabellonCopa = (p, ciudad) => p.lugar ? `${p.lugar}${p.pista ? " · pista " + p.pista : ""}` : "";
+const mapaCopa = (p, ciudad) => MAPS(`Pabellón ${p.lugar}, ${ciudad}`);
+const faseTexto = (fase, grupo) => {
+  const f = String(fase || "").toLowerCase().replace(/^\p{L}/u, l => l.toUpperCase());
+  const g = String(grupo || "").trim();
+  return /^GRUPO\s/i.test(g) ? `${f} · ${g.replace(/^GRUPO\s+/i, "grupo ")}` : f;
+};
+const grupoActual = eq => eq.grupos?.[eq.grupos.length - 1];
+function posCopa(eq) {
+  const g = grupoActual(eq);
+  const f = g?.clasificacion?.find(c => c.nuestro);
+  // Solo cuando ya han jugado: antes, el orden de la tabla no significa nada.
+  return f && f.pj > 0 && g.clasificacion.length > 1 ? { pos: f.pos, de: g.clasificacion.length } : null;
+}
+// Visto desde nuestro equipo.
+function ladoCopa(p, eq) {
+  const local = p.localId === eq.id || p.nosotros === "local";
+  const m = (p.resultado || "").match(/(\d+)-(\d+)/);
+  const res = m ? (local ? [+m[1], +m[2]] : [+m[2], +m[1]]) : null;
+  const sets = p.sets ? p.sets.split(", ").map(s => { const [a, b] = s.split("-"); return local ? `${a}-${b}` : `${b}-${a}`; }).join(", ") : "";
+  return { rival: local ? p.visitante : p.local, res, sets };
+}
+
+function listaCopa(partidos, eq, ciudad, opciones = {}) {
+  if (!partidos?.length) return `<p class="vacio">${opciones.vacio || "No hay partidos."}</p>`;
+  return `<ul class="partidos">${partidos.map((p, i) => {
+    const { rival: r, res, sets } = ladoCopa(p, eq);
+    const etiqueta = !res && !opciones.posible ? cuando(p) : "";
+    return `<li class="partido${opciones.destacar && i === 0 ? " destacado" : ""}">
+  ${etiqueta ? `<span class="p-cuando">${esc(etiqueta)}</span>` : ""}<div class="p-fecha">${esc(fechaLarga(p))}${opciones.sinFase ? "" : `<span class="p-jor">${esc(faseTexto(p.fase, p.grupo))}</span>`}</div>
+  <div class="p-rival"><span class="p-lugar-tipo">vs</span> ${esc(r)}${res ? ` <span class="res ${res[0] > res[1] ? "gana" : res[0] < res[1] ? "pierde" : ""}">${res[0]}-${res[1]}</span>` : ""}${p.aplazado ? ` <span class="lv visitante">Aplazado</span>` : ""}</div>
+  ${sets ? `<div class="p-lugar">Sets: ${esc(sets)}</div>` : ""}
+  ${!res && p.lugar ? `<div class="p-lugar">📍 <a href="${esc(mapaCopa(p, ciudad))}" target="_blank" rel="noopener">${esc(pabellonCopa(p))}</a></div>` : ""}
+</li>`;
+  }).join("")}</ul>`;
+}
+
+function tablaCopa(g) {
+  if (!g?.clasificacion?.length) return `<p class="vacio">Clasificación no disponible todavía.</p>`;
+  return `<div class="tabla-scroll"><table class="clasif">
+<thead><tr><th>#</th><th>Equipo</th><th>Pts</th><th>PJ</th><th>PG</th><th>PP</th><th class="extra">SF</th><th class="extra">SC</th></tr></thead>
+<tbody>${g.clasificacion.map(c => `<tr class="${c.nuestro ? "nuestro" : ""}"><td>${c.pos}</td><td>${esc(c.nombre)}</td><td>${c.pts}</td><td>${c.pj}</td><td>${c.pg}</td><td>${c.pp}</td><td class="extra">${c.sf}</td><td class="extra">${c.sc}</td></tr>`).join("")}</tbody>
+</table></div>`;
+}
+
+const CAT_ORDEN = n => { const i = ORDEN.findIndex(c => norm(n).includes(c)); return i < 0 ? 99 : i; };
+const ordenCopa = (a, b) => CAT_ORDEN(a.categoria) - CAT_ORDEN(b.categoria) || a.division.localeCompare(b.division) || a.nombre.localeCompare(b.nombre, "es");
+const PIE_COPA = "Datos de la Real Federación Española de Voleibol (esvoley.es). Los horarios pueden cambiar: consulta siempre la información oficial.";
+
+function paginaEquipoCopa(eq, copa, cfg) {
+  const sede = copa.sedes.find(s => s.nombre === eq.sede) || { ciudad: eq.sede, web: "" };
+  const hoy = new Date(Date.now() + 3600e3).toISOString().slice(0, 10);
+  const jugados = eq.partidos.filter(p => p.resultado).reverse();
+  const pendientes = eq.partidos.filter(p => !p.resultado && (p.fecha || "9999") >= hoy);
+  const g = grupoActual(eq);
+  const pos = posCopa(eq);
+  // Siguiente fase según el puesto: solo mientras el grupo actual no ha terminado.
+  const grupoAbierto = g && eq.partidos.some(p => p.fase === g.fase && p.grupo === g.grupo && !p.resultado);
+  const posibles = grupoAbierto && eq.posibles?.length ? `<section class="tarjeta"><h2>Siguiente fase</h2>
+<p class="meta copa-nota">Depende de cómo terminen en ${esc(faseTexto(g.fase, g.grupo).replace(/^\p{L}/u, l => l.toLowerCase()))}. Cuando se sepa, los partidos aparecerán en «Próximos partidos».</p>
+${eq.posibles.map(b => `<details class="ayuda copa-posible"><summary>Si quedan ${b.pos}º → ${esc(faseTexto(b.fase, b.grupo))}</summary>${listaCopa(b.partidos, eq, sede.ciudad, { posible: true, sinFase: true })}</details>`).join("")}
+</section>` : "";
+  const enlaces = [`<a href="${esc(eq.enlace)}" target="_blank" rel="noopener">Cuadro oficial (${esc(eq.categoria.toLowerCase())} ${esc(eq.division)}) ↗</a>`,
+    sede.web && `<a href="${esc(sede.web)}/info-general" target="_blank" rel="noopener">Información de la sede ↗</a>`,
+    sede.web && `<a href="${esc(sede.web)}/pabellones" target="_blank" rel="noopener">Pabellones ↗</a>`].filter(Boolean).join(" · ");
+  const ics = { ...eq, partidos: eq.partidos.map(p => ({ ...p, lugarIcs: p.lugar ? `${pabellonCopa(p)}, ${sede.ciudad}` : "" })) };
+  const cuerpo = `<a class="volver" href="index.html">← Copa de España</a>
+<header class="cabecera-equipo"${v2() ? ` style="--c:${colorDe(eq.nombre)}"` : ""}>
+  <img src="../${icono(eq.nombre)}" alt="">
+  <div><h1>${esc(eq.nombre)}</h1><p class="meta">${esc(copa.nombre || "Copa de España")} · ${esc(eq.sede)}<br>${esc(eq.categoria)} · División ${esc(eq.division)}</p></div>${v2() && pos ? `
+  <span class="cab-pos"><b>${pos.pos}º</b><small>de ${pos.de}</small></span>` : ""}
+</header>
+<p class="actualizado arriba">Datos actualizados · ${sello("copa", copa.actualizado)}</p>
+<section class="tarjeta"><h2>Próximos partidos</h2>${listaCopa(pendientes, eq, sede.ciudad, { destacar: v2(), vacio: eq.puestoFinal ? `Competición terminada: ${eq.puestoFinal}º puesto.` : "No hay más partidos confirmados por ahora." })}</section>
+${posibles}
+${jugados.length ? `<section class="tarjeta"><h2>Resultados</h2>${listaCopa(jugados, eq, sede.ciudad)}</section>` : ""}
+<section class="tarjeta"><h2>Clasificación${g ? ` · ${esc(faseTexto(g.fase, g.grupo))}` : ""}</h2>${tablaCopa(g)}<p class="fuente">${enlaces}</p></section>
+${bloqueCalendario(ics, cfg)}`;
+  return { html: pagina(`${eq.nombre} · Copa de España`, cuerpo, "../", PIE_COPA), ics };
+}
+
+function filaCopa(eq) {
+  const hoy = new Date(Date.now() + 3600e3).toISOString().slice(0, 10);
+  const prox = eq.partidos.find(p => !p.resultado && (p.fecha || "9999") >= hoy);
+  const ult = eq.partidos.filter(p => p.resultado).pop();
+  let linea = "Sin partidos pendientes";
+  if (prox) linea = `${fechaLarga(prox)} · vs ${ladoCopa(prox, eq).rival}`;
+  else if (ult) { const l = ladoCopa(ult, eq); linea = `Último: ${l.res[0]}-${l.res[1]} vs ${l.rival}`; }
+  const pos = posCopa(eq);
+  const pronto = v2() && prox ? cuando(prox) : "";
+  return `<li><a class="equipo" href="${eq.slug}.html"${v2() ? ` style="--c:${colorDe(eq.nombre)}"` : ""}>
+  <img src="../${icono(eq.nombre)}" alt="">
+  <span class="e-texto"><span class="e-nombre">${esc(eq.nombre)} <span class="e-etiqueta">${esc(eq.categoria)} · División ${esc(eq.division)}</span></span><span class="e-prox">${pronto ? `<span class="e-cuando">${esc(pronto)}</span> ` : ""}${esc(linea)}</span></span>
+  ${pos ? `<span class="e-pos" title="Posición en el grupo">${pos.pos}º<small>/${pos.de}</small></span>` : ""}
+</a></li>`;
+}
+
+function paginaCopa(copa) {
+  const sedes = copa.sedes.filter(s => copa.equipos.some(e => e.sede === s.nombre));
+  const nav = sedes.length > 1 ? `<nav class="cats">${sedes.map(s => `<a href="#${slug(s.nombre)}">${esc(s.nombre)}</a>`).join("")}</nav>` : "";
+  const secciones = sedes.map(s => {
+    const lista = copa.equipos.filter(e => e.sede === s.nombre).sort(ordenCopa);
+    const cats = [...new Set(lista.map(e => e.categoria.replace(/\s+(Femenino|Masculino)$/i, "")))].join(", ");
+    return `<section class="tarjeta categoria" id="${slug(s.nombre)}"><h2>${esc(s.nombre)} <small class="copa-cats">${esc(cats)}</small></h2>
+<div class="bloque bloque-federado"><ul class="equipos">${lista.map(filaCopa).join("")}</ul></div>
+<p class="fuente">${s.web ? `<a href="${esc(s.web)}/resultados" target="_blank" rel="noopener">Resultados oficiales ↗</a> · <a href="${esc(s.web)}/info-general" target="_blank" rel="noopener">Información ↗</a> · <a href="${esc(s.web)}/pabellones" target="_blank" rel="noopener">Pabellones ↗</a>` : ""}</p>
+</section>`;
+  }).join("\n");
+  const fechas = copa.desde && copa.hasta ? `${diaCorto(copa.desde)} – ${diaCorto(copa.hasta)}` : "";
+  const cuerpo = `<a class="volver" href="../index.html">← Todos los equipos</a>
+<header class="cabecera-equipo cabecera-copa">
+  <span class="copa-trofeo">🏆</span>
+  <div><h1>${esc(copa.nombre || "Copa de España")}</h1><p class="meta">${esc(fechas)}${fechas ? " · " : ""}${copa.equipos.length} equipos de Las Flores</p></div>
+</header>
+<p class="actualizado arriba">Actualizado · ${sello("copa", copa.actualizado)}</p>
+${nav}
+${secciones || `<p class="vacio">Todavía no hay equipos de Las Flores en la Copa.</p>`}`;
+  return pagina(`${copa.nombre || "Copa de España"} · Las Flores`, cuerpo, "../", PIE_COPA);
+}
+
+// Aviso en la portada: desde que hay datos hasta dos semanas después de la Copa.
+function avisoCopa(copa) {
+  if (!copa?.equipos?.length) return "";
+  if (copa.hasta && Date.now() > Date.parse(copa.hasta) + 15 * 864e5) return "";
+  const fechas = copa.desde && copa.hasta ? `${diaCorto(copa.desde)} – ${diaCorto(copa.hasta)} · ` : "";
+  return `<a class="tarjeta aviso-copa" href="copa/index.html"><span class="copa-trofeo">🏆</span><span><b>${esc(copa.nombre || "Copa de España")}</b><small>${esc(fechas)}${copa.equipos.length} equipos · horarios, resultados y cruces</small></span><span class="copa-flecha">›</span></a>`;
 }
 
 // ------------------------------------------------------------------ escritura
@@ -351,6 +492,7 @@ function construirWeb(destino, raiz, datos, cfg, opciones = {}) {
   TEMA = opciones.tema ?? cfg.tema ?? "";
   COLORES = cfg.colores || {};
   DIRECCIONES = cfg.direcciones || {};
+  COPA_CFG = cfg.copa || {};
   fs.rmSync(destino, { recursive: true, force: true });
   const dirEq = path.join(destino, "equipos"), dirCal = path.join(destino, "calendarios");
   fs.mkdirSync(dirEq, { recursive: true });
@@ -370,6 +512,20 @@ function construirWeb(destino, raiz, datos, cfg, opciones = {}) {
       calendarios.add(eq.slug + ".ics");
     }
   }
+  // Copa de España: copa/index.html, una página por equipo y su calendario.
+  let nCopa = 0;
+  if (datos.copa?.equipos?.length) {
+    const copa = { ...cfg.copa, ...datos.copa };
+    const dirCopa = path.join(destino, "copa");
+    fs.mkdirSync(dirCopa, { recursive: true });
+    fs.writeFileSync(path.join(dirCopa, "index.html"), paginaCopa(copa));
+    for (const eq of copa.equipos) {
+      const { html, ics: eqIcs } = paginaEquipoCopa(eq, copa, cfg);
+      fs.writeFileSync(path.join(dirCopa, eq.slug + ".html"), html);
+      if (eq.partidos?.length) { fs.writeFileSync(path.join(dirCal, eq.slug + ".ics"), ics(eqIcs)); calendarios.add(eq.slug + ".ics"); }
+      nCopa++;
+    }
+  }
   fs.writeFileSync(path.join(destino, "index.html"), paginaIndice(datos));
   // Para poder guardar la web como app en el móvil.
   fs.writeFileSync(path.join(destino, "manifest.webmanifest"), JSON.stringify({
@@ -378,7 +534,7 @@ function construirWeb(destino, raiz, datos, cfg, opciones = {}) {
     icons: [192, 512].map(n => ({ src: `calendarios/icons/app-${n}.png`, sizes: `${n}x${n}`, type: "image/png", purpose: "any" }))
   }, null, 1));
   fs.writeFileSync(path.join(destino, ".nojekyll"), "");
-  return { equipos: equipos.length, calendarios: calendarios.size };
+  return { equipos: equipos.length, calendarios: calendarios.size, copa: nCopa };
 }
 
 module.exports = { construirWeb, ics };

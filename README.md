@@ -60,6 +60,14 @@ Todo está en `config.json`:
   quieres que aparezca la dirección, añádela aquí por pabellón, por ejemplo
   `"PABELLÓN ENTRETORRES": "C/ Ejemplo 1, Dos Hermanas"`; se mostrará en la web y en los calendarios.
 
+- `copa` (Copa de España de menores, RFEVB): `nombre`, fechas (`desde`, `hasta`) y una entrada por sede con
+  su número de `agrupacion` en la web esvoley.es y el enlace a su web. Se buscan solos, en todas las categorías
+  y divisiones de cada sede, los equipos cuyo nombre contiene `copa.filtro` (`LAS FLORES`). Solo se descarga
+  desde 3 días antes hasta el día siguiente al último (`--copa --forzar` para descargar fuera de fechas);
+  durante la Copa, GitHub la descarga cada media hora. La web la muestra en `/copa/`, con un aviso en la
+  portada hasta dos semanas después. Para otra edición, cambiar nombre, fechas y sedes (el número de
+  agrupación aparece en las peticiones que hace la página «Resultados» de cada sede).
+
 - `tema` (opcional): `"v2"` activa el diseño nuevo (`style-v2.css`). Sin esta línea se usa el original
   (`style.css`). La vista previa del diseño v2 siempre está en `/preview/`.
 
@@ -69,6 +77,7 @@ Todo está en `config.json`:
 |---|---|
 | `scripts/lib.js` | Lectura del HTML del IMD y de favoley.net |
 | `scripts/fuentes.js` | Descarga y organización de los datos |
-| `scripts/web.js` | Generación de `index.html`, `equipos/*.html` y `calendarios/*.ics` |
-| `scripts/actualizar.js` | Programa principal (`--imd`, `--federado`, `--web`) |
-| `data/imd.json`, `data/federado.json` | Últimos datos descargados |
+| `scripts/copa.js` | Descarga y organización de la Copa de España (API de esvoley.es) |
+| `scripts/web.js` | Generación de `index.html`, `equipos/*.html`, `copa/*.html` y `calendarios/*.ics` |
+| `scripts/actualizar.js` | Programa principal (`--imd`, `--federado`, `--copa`, `--web`) |
+| `data/imd.json`, `data/federado.json`, `data/copa.json` | Últimos datos descargados |
