@@ -1,0 +1,2213 @@
+{
+ "actualizado": "2026-12-24T11:54:24.931Z",
+ "sedes": [
+  {
+   "nombre": "Valladolid",
+   "ciudad": "Valladolid",
+   "web": "https://esvoley.es/voleibol/competiciones-de-menores/copas-de-espana/copa-de-espana-2026-valladolid",
+   "titulo": "Copa de España 2026 Valladolid"
+  },
+  {
+   "nombre": "Almería",
+   "ciudad": "Almería",
+   "web": "https://esvoley.es/voleibol/competiciones-de-menores/copas-de-espana/copa-de-espana-2026-almeria",
+   "titulo": "Copa de España 2026 Almería"
+  },
+  {
+   "nombre": "Guadalajara",
+   "ciudad": "Guadalajara",
+   "web": "https://esvoley.es/voleibol/competiciones-de-menores/copas-de-espana/copa-de-espana-2026-guadalajara",
+   "titulo": "Copa de España 2026 Guadalajara"
+  }
+ ],
+ "equipos": [
+  {
+   "fuente": "copa",
+   "id": 78734,
+   "slug": "copa_las_flores_torre_del_oro_infantil_femenino",
+   "nombre": "Las Flores Torre del Oro",
+   "categoria": "Infantil Femenino",
+   "division": "B",
+   "divisionId": 214,
+   "sede": "Valladolid",
+   "competicion": "Copa de España 2026 Valladolid · Infantil Femenino · División B",
+   "enlace": "https://esvoley.es/voleibol/competiciones-de-menores/copas-de-espana/copa-de-espana-2026-valladolid/resultados?division=214",
+   "grupos": [
+    {
+     "fase": "FASE DE GRUPOS",
+     "grupo": "GRUPO E",
+     "clasificacion": [
+      {
+       "pos": 1,
+       "nombre": "CVB Barça Blau",
+       "nuestro": false,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      },
+      {
+       "pos": 2,
+       "nombre": "MARISTAS BURGOS A",
+       "nuestro": false,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      },
+      {
+       "pos": 3,
+       "nombre": "Las Flores Torre del Oro",
+       "nuestro": true,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      },
+      {
+       "pos": 4,
+       "nombre": "Voleibol Plaza Castilla",
+       "nuestro": false,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      }
+     ]
+    }
+   ],
+   "partidos": [
+    {
+     "id": 5655,
+     "fase": "FASE DE GRUPOS",
+     "grupo": "GRUPO E",
+     "fecha": "2026-12-27",
+     "hora": "13:30",
+     "lugar": "GREGORIO FERNÁNDEZ",
+     "pista": "2",
+     "localId": 78734,
+     "visitanteId": 78739,
+     "local": "Las Flores Torre del Oro",
+     "visitante": "Voleibol Plaza Castilla",
+     "resultado": "",
+     "sets": "",
+     "aplazado": false
+    },
+    {
+     "id": 5656,
+     "fase": "FASE DE GRUPOS",
+     "grupo": "GRUPO E",
+     "fecha": "2026-12-27",
+     "hora": "16:30",
+     "lugar": "GREGORIO FERNÁNDEZ",
+     "pista": "2",
+     "localId": 78173,
+     "visitanteId": 78734,
+     "local": "CVB Barça Blau",
+     "visitante": "Las Flores Torre del Oro",
+     "resultado": "",
+     "sets": "",
+     "aplazado": false
+    },
+    {
+     "id": 5659,
+     "fase": "FASE DE GRUPOS",
+     "grupo": "GRUPO E",
+     "fecha": "2026-12-28",
+     "hora": "13:00",
+     "lugar": "RONDILLA",
+     "pista": "2",
+     "localId": 78734,
+     "visitanteId": 78664,
+     "local": "Las Flores Torre del Oro",
+     "visitante": "MARISTAS BURGOS A",
+     "resultado": "",
+     "sets": "",
+     "aplazado": false
+    }
+   ],
+   "posibles": [
+    {
+     "pos": 1,
+     "fase": "PUESTOS 1-6",
+     "grupo": "GRUPO 1",
+     "partidos": [
+      {
+       "id": 5668,
+       "fase": "PUESTOS 1-6",
+       "grupo": "GRUPO 1",
+       "fecha": "2026-12-29",
+       "hora": "13:00",
+       "lugar": "CANTERAC",
+       "pista": "2",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "1º grupo A",
+       "visitante": "1º grupo E",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "visitante"
+      },
+      {
+       "id": 5670,
+       "fase": "PUESTOS 1-6",
+       "grupo": "GRUPO 1",
+       "fecha": "2026-12-29",
+       "hora": "17:30",
+       "lugar": "CANTERAC",
+       "pista": "3",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "1º grupo E",
+       "visitante": "1º grupo C",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      }
+     ]
+    },
+    {
+     "pos": 2,
+     "fase": "PUESTOS 7-12",
+     "grupo": "GRUPO 3",
+     "partidos": [
+      {
+       "id": 5682,
+       "fase": "PUESTOS 7-12",
+       "grupo": "GRUPO 3",
+       "fecha": "2026-12-29",
+       "hora": "08:30",
+       "lugar": "CANTERAC",
+       "pista": "3",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "2º grupo E",
+       "visitante": "2º grupo C",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      },
+      {
+       "id": 5680,
+       "fase": "PUESTOS 7-12",
+       "grupo": "GRUPO 3",
+       "fecha": "2026-12-29",
+       "hora": "16:00",
+       "lugar": "CANTERAC",
+       "pista": "2",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "2º grupo A",
+       "visitante": "2º grupo E",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "visitante"
+      }
+     ]
+    },
+    {
+     "pos": 3,
+     "fase": "PUESTOS 13-18",
+     "grupo": "GRUPO 5",
+     "partidos": [
+      {
+       "id": 5698,
+       "fase": "PUESTOS 13-18",
+       "grupo": "GRUPO 5",
+       "fecha": "2026-12-29",
+       "hora": "08:30",
+       "lugar": "CANTERAC",
+       "pista": "2",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "3º grupo A",
+       "visitante": "3º grupo E",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "visitante"
+      },
+      {
+       "id": 5700,
+       "fase": "PUESTOS 13-18",
+       "grupo": "GRUPO 5",
+       "fecha": "2026-12-29",
+       "hora": "13:00",
+       "lugar": "CANTERAC",
+       "pista": "3",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "3º grupo E",
+       "visitante": "3º grupo C",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      }
+     ]
+    },
+    {
+     "pos": 4,
+     "fase": "PUESTOS 19-24",
+     "grupo": "GRUPO 7",
+     "partidos": [
+      {
+       "id": 5704,
+       "fase": "PUESTOS 19-24",
+       "grupo": "GRUPO 7",
+       "fecha": "2026-12-29",
+       "hora": "10:00",
+       "lugar": "CANTERAC",
+       "pista": "2",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "4º grupo A",
+       "visitante": "4º grupo E",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "visitante"
+      },
+      {
+       "id": 5706,
+       "fase": "PUESTOS 19-24",
+       "grupo": "GRUPO 7",
+       "fecha": "2026-12-29",
+       "hora": "14:30",
+       "lugar": "CANTERAC",
+       "pista": "3",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "4º grupo E",
+       "visitante": "4º grupo C",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      }
+     ]
+    }
+   ],
+   "puestoFinal": null,
+   "visto": "2026-12-24T11:54:24.931Z"
+  },
+  {
+   "fuente": "copa",
+   "id": 78740,
+   "slug": "copa_las_flores_archivo_de_indias_infantil_femenino",
+   "nombre": "Las Flores Archivo de Indias",
+   "categoria": "Infantil Femenino",
+   "division": "D",
+   "divisionId": 216,
+   "sede": "Valladolid",
+   "competicion": "Copa de España 2026 Valladolid · Infantil Femenino · División D",
+   "enlace": "https://esvoley.es/voleibol/competiciones-de-menores/copas-de-espana/copa-de-espana-2026-valladolid/resultados?division=216",
+   "grupos": [
+    {
+     "fase": "FASE DE GRUPOS",
+     "grupo": "GRUPO C",
+     "clasificacion": [
+      {
+       "pos": 1,
+       "nombre": "VOLEIBOL EL ESCORIAL",
+       "nuestro": false,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      },
+      {
+       "pos": 2,
+       "nombre": "MARISTAS BURGOS B",
+       "nuestro": false,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      },
+      {
+       "pos": 3,
+       "nombre": "Las Flores Archivo de Indias",
+       "nuestro": true,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      },
+      {
+       "pos": 4,
+       "nombre": "Metrikamedia EECCVB",
+       "nuestro": false,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      }
+     ]
+    }
+   ],
+   "partidos": [
+    {
+     "id": 5834,
+     "fase": "FASE DE GRUPOS",
+     "grupo": "GRUPO C",
+     "fecha": "2026-12-27",
+     "hora": "09:00",
+     "lugar": "CANTERAC",
+     "pista": "3",
+     "localId": 78137,
+     "visitanteId": 78740,
+     "local": "VOLEIBOL EL ESCORIAL",
+     "visitante": "Las Flores Archivo de Indias",
+     "resultado": "",
+     "sets": "",
+     "aplazado": false
+    },
+    {
+     "id": 5837,
+     "fase": "FASE DE GRUPOS",
+     "grupo": "GRUPO C",
+     "fecha": "2026-12-27",
+     "hora": "18:00",
+     "lugar": "CANTERAC",
+     "pista": "3",
+     "localId": 78748,
+     "visitanteId": 78740,
+     "local": "Metrikamedia EECCVB",
+     "visitante": "Las Flores Archivo de Indias",
+     "resultado": "",
+     "sets": "",
+     "aplazado": false
+    },
+    {
+     "id": 5839,
+     "fase": "FASE DE GRUPOS",
+     "grupo": "GRUPO C",
+     "fecha": "2026-12-28",
+     "hora": "11:30",
+     "lugar": "SAN ISIDRO",
+     "pista": "3",
+     "localId": 78665,
+     "visitanteId": 78740,
+     "local": "MARISTAS BURGOS B",
+     "visitante": "Las Flores Archivo de Indias",
+     "resultado": "",
+     "sets": "",
+     "aplazado": false
+    }
+   ],
+   "posibles": [
+    {
+     "pos": 1,
+     "fase": "PUESTOS 1-6",
+     "grupo": "GRUPO 1",
+     "partidos": [
+      {
+       "id": 5858,
+       "fase": "PUESTOS 1-6",
+       "grupo": "GRUPO 1",
+       "fecha": "2026-12-29",
+       "hora": "08:30",
+       "lugar": "PARQUESOL",
+       "pista": "1",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "1º grupo A",
+       "visitante": "1º grupo C",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "visitante"
+      },
+      {
+       "id": 5862,
+       "fase": "PUESTOS 1-6",
+       "grupo": "GRUPO 1",
+       "fecha": "2026-12-29",
+       "hora": "17:30",
+       "lugar": "PARQUESOL",
+       "pista": "3",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "1º grupo E",
+       "visitante": "1º grupo C",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "visitante"
+      }
+     ]
+    },
+    {
+     "pos": 2,
+     "fase": "PUESTOS 7-12",
+     "grupo": "GRUPO 3",
+     "partidos": [
+      {
+       "id": 5874,
+       "fase": "PUESTOS 7-12",
+       "grupo": "GRUPO 3",
+       "fecha": "2026-12-29",
+       "hora": "08:30",
+       "lugar": "PARQUESOL",
+       "pista": "3",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "2º grupo E",
+       "visitante": "2º grupo C",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "visitante"
+      },
+      {
+       "id": 5870,
+       "fase": "PUESTOS 7-12",
+       "grupo": "GRUPO 3",
+       "fecha": "2026-12-29",
+       "hora": "11:30",
+       "lugar": "PARQUESOL",
+       "pista": "1",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "2º grupo A",
+       "visitante": "2º grupo C",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "visitante"
+      }
+     ]
+    },
+    {
+     "pos": 3,
+     "fase": "PUESTOS 13-18",
+     "grupo": "GRUPO 5",
+     "partidos": [
+      {
+       "id": 5892,
+       "fase": "PUESTOS 13-18",
+       "grupo": "GRUPO 5",
+       "fecha": "2026-12-29",
+       "hora": "13:00",
+       "lugar": "PARQUESOL",
+       "pista": "3",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "3º grupo E",
+       "visitante": "3º grupo C",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "visitante"
+      },
+      {
+       "id": 5888,
+       "fase": "PUESTOS 13-18",
+       "grupo": "GRUPO 5",
+       "fecha": "2026-12-29",
+       "hora": "16:00",
+       "lugar": "PARQUESOL",
+       "pista": "1",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "3º grupo A",
+       "visitante": "3º grupo C",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "visitante"
+      }
+     ]
+    },
+    {
+     "pos": 4,
+     "fase": "PUESTOS 19-24",
+     "grupo": "GRUPO 7",
+     "partidos": [
+      {
+       "id": 5898,
+       "fase": "PUESTOS 19-24",
+       "grupo": "GRUPO 7",
+       "fecha": "2026-12-29",
+       "hora": "14:30",
+       "lugar": "PARQUESOL",
+       "pista": "3",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "4º grupo E",
+       "visitante": "4º grupo C",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "visitante"
+      },
+      {
+       "id": 5894,
+       "fase": "PUESTOS 19-24",
+       "grupo": "GRUPO 7",
+       "fecha": "2026-12-29",
+       "hora": "17:30",
+       "lugar": "PARQUESOL",
+       "pista": "1",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "4º grupo A",
+       "visitante": "4º grupo C",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "visitante"
+      }
+     ]
+    }
+   ],
+   "puestoFinal": null,
+   "visto": "2026-12-24T11:54:24.931Z"
+  },
+  {
+   "fuente": "copa",
+   "id": 78743,
+   "slug": "copa_las_flores_real_alcazar_infantil_femenino",
+   "nombre": "Las Flores Real Alcázar",
+   "categoria": "Infantil Femenino",
+   "division": "D",
+   "divisionId": 216,
+   "sede": "Valladolid",
+   "competicion": "Copa de España 2026 Valladolid · Infantil Femenino · División D",
+   "enlace": "https://esvoley.es/voleibol/competiciones-de-menores/copas-de-espana/copa-de-espana-2026-valladolid/resultados?division=216",
+   "grupos": [
+    {
+     "fase": "FASE DE GRUPOS",
+     "grupo": "GRUPO D",
+     "clasificacion": [
+      {
+       "pos": 1,
+       "nombre": "MANZANARES VOLEY B",
+       "nuestro": false,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      },
+      {
+       "pos": 2,
+       "nombre": "CEV L'HOSPITALET",
+       "nuestro": false,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      },
+      {
+       "pos": 3,
+       "nombre": "SD Ayto Lucena del Pto",
+       "nuestro": false,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      },
+      {
+       "pos": 4,
+       "nombre": "Las Flores Real Alcázar",
+       "nuestro": true,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      }
+     ]
+    }
+   ],
+   "partidos": [
+    {
+     "id": 5840,
+     "fase": "FASE DE GRUPOS",
+     "grupo": "GRUPO D",
+     "fecha": "2026-12-27",
+     "hora": "10:30",
+     "lugar": "CANTERAC",
+     "pista": "1",
+     "localId": 78154,
+     "visitanteId": 78743,
+     "local": "MANZANARES VOLEY B",
+     "visitante": "Las Flores Real Alcázar",
+     "resultado": "",
+     "sets": "",
+     "aplazado": false
+    },
+    {
+     "id": 5843,
+     "fase": "FASE DE GRUPOS",
+     "grupo": "GRUPO D",
+     "fecha": "2026-12-27",
+     "hora": "19:30",
+     "lugar": "CANTERAC",
+     "pista": "1",
+     "localId": 78556,
+     "visitanteId": 78743,
+     "local": "SD Ayto Lucena del Pto",
+     "visitante": "Las Flores Real Alcázar",
+     "resultado": "",
+     "sets": "",
+     "aplazado": false
+    },
+    {
+     "id": 5845,
+     "fase": "FASE DE GRUPOS",
+     "grupo": "GRUPO D",
+     "fecha": "2026-12-28",
+     "hora": "13:00",
+     "lugar": "SAN ISIDRO",
+     "pista": "1",
+     "localId": 78467,
+     "visitanteId": 78743,
+     "local": "CEV L'HOSPITALET",
+     "visitante": "Las Flores Real Alcázar",
+     "resultado": "",
+     "sets": "",
+     "aplazado": false
+    }
+   ],
+   "posibles": [
+    {
+     "pos": 1,
+     "fase": "PUESTOS 1-6",
+     "grupo": "GRUPO 2",
+     "partidos": [
+      {
+       "id": 5864,
+       "fase": "PUESTOS 1-6",
+       "grupo": "GRUPO 2",
+       "fecha": "2026-12-29",
+       "hora": "10:00",
+       "lugar": "PARQUESOL",
+       "pista": "1",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "1º grupo D",
+       "visitante": "1º grupo F",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      },
+      {
+       "id": 5866,
+       "fase": "PUESTOS 1-6",
+       "grupo": "GRUPO 2",
+       "fecha": "2026-12-29",
+       "hora": "14:30",
+       "lugar": "PARQUESOL",
+       "pista": "2",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "1º grupo D",
+       "visitante": "1º grupo B",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      }
+     ]
+    },
+    {
+     "pos": 2,
+     "fase": "PUESTOS 7-12",
+     "grupo": "GRUPO 4",
+     "partidos": [
+      {
+       "id": 5876,
+       "fase": "PUESTOS 7-12",
+       "grupo": "GRUPO 4",
+       "fecha": "2026-12-29",
+       "hora": "13:00",
+       "lugar": "PARQUESOL",
+       "pista": "1",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "2º grupo D",
+       "visitante": "2º grupo F",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      },
+      {
+       "id": 5878,
+       "fase": "PUESTOS 7-12",
+       "grupo": "GRUPO 4",
+       "fecha": "2026-12-29",
+       "hora": "17:30",
+       "lugar": "PARQUESOL",
+       "pista": "2",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "2º grupo D",
+       "visitante": "2º grupo B",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      }
+     ]
+    },
+    {
+     "pos": 3,
+     "fase": "PUESTOS 13-18",
+     "grupo": "GRUPO 6",
+     "partidos": [
+      {
+       "id": 5882,
+       "fase": "PUESTOS 13-18",
+       "grupo": "GRUPO 6",
+       "fecha": "2026-12-29",
+       "hora": "14:30",
+       "lugar": "PARQUESOL",
+       "pista": "1",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "3º grupo D",
+       "visitante": "3º grupo F",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      },
+      {
+       "id": 5884,
+       "fase": "PUESTOS 13-18",
+       "grupo": "GRUPO 6",
+       "fecha": "2026-12-29",
+       "hora": "19:00",
+       "lugar": "PARQUESOL",
+       "pista": "2",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "3º grupo D",
+       "visitante": "3º grupo B",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      }
+     ]
+    },
+    {
+     "pos": 4,
+     "fase": "PUESTOS 19-24",
+     "grupo": "GRUPO 8",
+     "partidos": [
+      {
+       "id": 5902,
+       "fase": "PUESTOS 19-24",
+       "grupo": "GRUPO 8",
+       "fecha": "2026-12-29",
+       "hora": "11:30",
+       "lugar": "PARQUESOL",
+       "pista": "2",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "4º grupo D",
+       "visitante": "4º grupo B",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      },
+      {
+       "id": 5900,
+       "fase": "PUESTOS 19-24",
+       "grupo": "GRUPO 8",
+       "fecha": "2026-12-29",
+       "hora": "19:00",
+       "lugar": "PARQUESOL",
+       "pista": "1",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "4º grupo D",
+       "visitante": "4º grupo F",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      }
+     ]
+    }
+   ],
+   "puestoFinal": null,
+   "visto": "2026-12-24T11:54:24.931Z"
+  },
+  {
+   "fuente": "copa",
+   "id": 78745,
+   "slug": "copa_las_flores_alameda_de_hercules_infantil_femenino",
+   "nombre": "Las Flores Alameda de Hércules",
+   "categoria": "Infantil Femenino",
+   "division": "E",
+   "divisionId": 217,
+   "sede": "Valladolid",
+   "competicion": "Copa de España 2026 Valladolid · Infantil Femenino · División E",
+   "enlace": "https://esvoley.es/voleibol/competiciones-de-menores/copas-de-espana/copa-de-espana-2026-valladolid/resultados?division=217",
+   "grupos": [
+    {
+     "fase": "FASE 1: GRUPOS",
+     "grupo": "GRUPO A",
+     "clasificacion": [
+      {
+       "pos": 1,
+       "nombre": "RGC COVADONGA B",
+       "nuestro": false,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      },
+      {
+       "pos": 2,
+       "nombre": "Las Flores Alameda de Hércules",
+       "nuestro": true,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      },
+      {
+       "pos": 3,
+       "nombre": "CV GUADARRAMA",
+       "nuestro": false,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      },
+      {
+       "pos": 4,
+       "nombre": "VOLEIBOL ARROYO ATENEA",
+       "nuestro": false,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      }
+     ]
+    }
+   ],
+   "partidos": [
+    {
+     "id": 4601,
+     "fase": "FASE 1: GRUPOS",
+     "grupo": "GRUPO A",
+     "fecha": "2026-12-27",
+     "hora": "12:00",
+     "lugar": "LALO GARCÍA",
+     "pista": "1",
+     "localId": 78745,
+     "visitanteId": 78842,
+     "local": "Las Flores Alameda de Hércules",
+     "visitante": "CV GUADARRAMA",
+     "resultado": "",
+     "sets": "",
+     "aplazado": false
+    },
+    {
+     "id": 4602,
+     "fase": "FASE 1: GRUPOS",
+     "grupo": "GRUPO A",
+     "fecha": "2026-12-27",
+     "hora": "15:00",
+     "lugar": "LALO GARCÍA",
+     "pista": "1",
+     "localId": 77871,
+     "visitanteId": 78745,
+     "local": "RGC COVADONGA B",
+     "visitante": "Las Flores Alameda de Hércules",
+     "resultado": "",
+     "sets": "",
+     "aplazado": false
+    },
+    {
+     "id": 4605,
+     "fase": "FASE 1: GRUPOS",
+     "grupo": "GRUPO A",
+     "fecha": "2026-12-28",
+     "hora": "11:30",
+     "lugar": "PARQUESOL",
+     "pista": "1",
+     "localId": 78745,
+     "visitanteId": 78509,
+     "local": "Las Flores Alameda de Hércules",
+     "visitante": "VOLEIBOL ARROYO ATENEA",
+     "resultado": "",
+     "sets": "",
+     "aplazado": false
+    }
+   ],
+   "posibles": [
+    {
+     "pos": 1,
+     "fase": "PUESTOS 1-8",
+     "grupo": "25",
+     "partidos": [
+      {
+       "id": 4624,
+       "fase": "PUESTOS 1-8",
+       "grupo": "25",
+       "fecha": "2026-12-29",
+       "hora": "08:30",
+       "lugar": "POLIDEPORTIVO BARRIO DE LAS DELICIAS",
+       "pista": "1",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "1º grupo A",
+       "visitante": "2º grupo D",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      }
+     ]
+    },
+    {
+     "pos": 2,
+     "fase": "PUESTOS 1-8",
+     "grupo": "27",
+     "partidos": [
+      {
+       "id": 4626,
+       "fase": "PUESTOS 1-8",
+       "grupo": "27",
+       "fecha": "2026-12-29",
+       "hora": "10:00",
+       "lugar": "POLIDEPORTIVO BARRIO DE LAS DELICIAS",
+       "pista": "1",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "2º grupo A",
+       "visitante": "1º grupo D",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      }
+     ]
+    },
+    {
+     "pos": 3,
+     "fase": "PUESTOS 9-16",
+     "grupo": "29",
+     "partidos": [
+      {
+       "id": 4628,
+       "fase": "PUESTOS 9-16",
+       "grupo": "29",
+       "fecha": "2026-12-29",
+       "hora": "11:30",
+       "lugar": "POLIDEPORTIVO BARRIO DE LAS DELICIAS",
+       "pista": "1",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "3º grupo A",
+       "visitante": "4º grupo D",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      }
+     ]
+    },
+    {
+     "pos": 4,
+     "fase": "PUESTOS 9-16",
+     "grupo": "31",
+     "partidos": [
+      {
+       "id": 4630,
+       "fase": "PUESTOS 9-16",
+       "grupo": "31",
+       "fecha": "2026-12-29",
+       "hora": "13:00",
+       "lugar": "POLIDEPORTIVO BARRIO DE LAS DELICIAS",
+       "pista": "1",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "4º grupo A",
+       "visitante": "3º grupo D",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      }
+     ]
+    }
+   ],
+   "puestoFinal": null,
+   "visto": "2026-12-24T11:54:24.931Z"
+  },
+  {
+   "fuente": "copa",
+   "id": 78749,
+   "slug": "copa_las_flores_plaza_de_espana_cadete_femenino",
+   "nombre": "Las Flores Plaza de España",
+   "categoria": "Cadete Femenino",
+   "division": "B",
+   "divisionId": 201,
+   "sede": "Almería",
+   "competicion": "Copa de España 2026 Almería · Cadete Femenino · División B",
+   "enlace": "https://esvoley.es/voleibol/competiciones-de-menores/copas-de-espana/copa-de-espana-2026-almeria/resultados?division=201",
+   "grupos": [
+    {
+     "fase": "FASE 1: GRUPOS",
+     "grupo": "GRUPO F",
+     "clasificacion": [
+      {
+       "pos": 1,
+       "nombre": "LORACAR CV SON FERRER",
+       "nuestro": false,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      },
+      {
+       "pos": 2,
+       "nombre": "VP MADRID NEGRO B C.E.",
+       "nuestro": false,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      },
+      {
+       "pos": 3,
+       "nombre": "Vallbona Protegim Cadet B",
+       "nuestro": false,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      },
+      {
+       "pos": 4,
+       "nombre": "Las Flores Plaza de España",
+       "nuestro": true,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      }
+     ]
+    }
+   ],
+   "partidos": [
+    {
+     "id": 5171,
+     "fase": "FASE 1: GRUPOS",
+     "grupo": "GRUPO F",
+     "fecha": "2026-12-27",
+     "hora": "11:30",
+     "lugar": "PABELLON ANTONIO RIVERA",
+     "pista": "1",
+     "localId": 78057,
+     "visitanteId": 78749,
+     "local": "LORACAR CV SON FERRER",
+     "visitante": "Las Flores Plaza de España",
+     "resultado": "",
+     "sets": "",
+     "aplazado": false
+    },
+    {
+     "id": 5174,
+     "fase": "FASE 1: GRUPOS",
+     "grupo": "GRUPO F",
+     "fecha": "2026-12-27",
+     "hora": "19:00",
+     "lugar": "PABELLON MOISES RUIZ",
+     "pista": "3",
+     "localId": 78382,
+     "visitanteId": 78749,
+     "local": "Vallbona Protegim Cadet B",
+     "visitante": "Las Flores Plaza de España",
+     "resultado": "",
+     "sets": "",
+     "aplazado": false
+    },
+    {
+     "id": 5176,
+     "fase": "FASE 1: GRUPOS",
+     "grupo": "GRUPO F",
+     "fecha": "2026-12-28",
+     "hora": "11:30",
+     "lugar": "CENTRO DEPORTIVO URBANO JUAN GONZÁLEZ FERNÁNDEZ",
+     "pista": "3",
+     "localId": 78246,
+     "visitanteId": 78749,
+     "local": "VP MADRID NEGRO B C.E.",
+     "visitante": "Las Flores Plaza de España",
+     "resultado": "",
+     "sets": "",
+     "aplazado": false
+    }
+   ],
+   "posibles": [
+    {
+     "pos": 1,
+     "fase": "PUESTOS 1-8",
+     "grupo": "51",
+     "partidos": [
+      {
+       "id": 5191,
+       "fase": "PUESTOS 1-8",
+       "grupo": "51",
+       "fecha": "2026-12-28",
+       "hora": "19:00",
+       "lugar": "PABELLÓN POLIDEPORTIVO MÁXIMO CUERVO",
+       "pista": "3",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "1º grupo C",
+       "visitante": "1º grupo F",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "visitante"
+      }
+     ]
+    },
+    {
+     "pos": 2,
+     "fase": "PUESTOS 9-16",
+     "grupo": "55",
+     "partidos": [
+      {
+       "id": 5195,
+       "fase": "PUESTOS 9-16",
+       "grupo": "55",
+       "fecha": "2026-12-28",
+       "hora": "19:00",
+       "lugar": "PABELLÓN POLIDEPORTIVO MÁXIMO CUERVO",
+       "pista": "2",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "2º grupo C",
+       "visitante": "2º grupo F",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "visitante"
+      }
+     ]
+    },
+    {
+     "pos": 3,
+     "fase": "PUESTOS 17-24",
+     "grupo": "59",
+     "partidos": [
+      {
+       "id": 5199,
+       "fase": "PUESTOS 17-24",
+       "grupo": "59",
+       "fecha": "2026-12-28",
+       "hora": "20:30",
+       "lugar": "PABELLÓN POLIDEPORTIVO MÁXIMO CUERVO",
+       "pista": "2",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "3º grupo C",
+       "visitante": "3º grupo F",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "visitante"
+      }
+     ]
+    },
+    {
+     "pos": 4,
+     "fase": "PUESTOS 25-32",
+     "grupo": "63",
+     "partidos": [
+      {
+       "id": 5203,
+       "fase": "PUESTOS 25-32",
+       "grupo": "63",
+       "fecha": "2026-12-28",
+       "hora": "20:30",
+       "lugar": "PABELLÓN POLIDEPORTIVO MÁXIMO CUERVO",
+       "pista": "3",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "4º grupo C",
+       "visitante": "4º grupo F",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "visitante"
+      }
+     ]
+    }
+   ],
+   "puestoFinal": null,
+   "visto": "2026-12-24T11:54:24.931Z"
+  },
+  {
+   "fuente": "copa",
+   "id": 78750,
+   "slug": "copa_las_flores_puente_de_triana_cadete_femenino",
+   "nombre": "Las Flores Puente de Triana",
+   "categoria": "Cadete Femenino",
+   "division": "D",
+   "divisionId": 203,
+   "sede": "Almería",
+   "competicion": "Copa de España 2026 Almería · Cadete Femenino · División D",
+   "enlace": "https://esvoley.es/voleibol/competiciones-de-menores/copas-de-espana/copa-de-espana-2026-almeria/resultados?division=203",
+   "grupos": [
+    {
+     "fase": "FASE DE GRUPOS",
+     "grupo": "GRUPO F",
+     "clasificacion": [
+      {
+       "pos": 1,
+       "nombre": "C.V.PATERNA-LICEO AGUILAS",
+       "nuestro": false,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      },
+      {
+       "pos": 2,
+       "nombre": "Cajamar Mintonette ROSA",
+       "nuestro": false,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      },
+      {
+       "pos": 3,
+       "nombre": "Las Flores Puente de Triana",
+       "nuestro": true,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      },
+      {
+       "pos": 4,
+       "nombre": "OBV CF4 NASAUTO",
+       "nuestro": false,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      }
+     ]
+    }
+   ],
+   "partidos": [
+    {
+     "id": 5365,
+     "fase": "FASE DE GRUPOS",
+     "grupo": "GRUPO F",
+     "fecha": "2026-12-27",
+     "hora": "13:00",
+     "lugar": "PALACIO DE LOS JUEGOS MEDITERRÁNEOS",
+     "pista": "6",
+     "localId": 78750,
+     "visitanteId": 78490,
+     "local": "Las Flores Puente de Triana",
+     "visitante": "C.V.PATERNA-LICEO AGUILAS",
+     "resultado": "",
+     "sets": "",
+     "aplazado": false
+    },
+    {
+     "id": 5366,
+     "fase": "FASE DE GRUPOS",
+     "grupo": "GRUPO F",
+     "fecha": "2026-12-27",
+     "hora": "19:00",
+     "lugar": "PALACIO DE LOS JUEGOS MEDITERRÁNEOS",
+     "pista": "5",
+     "localId": 78579,
+     "visitanteId": 78750,
+     "local": "Cajamar Mintonette ROSA",
+     "visitante": "Las Flores Puente de Triana",
+     "resultado": "",
+     "sets": "",
+     "aplazado": false
+    },
+    {
+     "id": 5369,
+     "fase": "FASE DE GRUPOS",
+     "grupo": "GRUPO F",
+     "fecha": "2026-12-28",
+     "hora": "11:30",
+     "lugar": "CENTRO DEPORTIVO URBANO JUAN GONZÁLEZ FERNÁNDEZ",
+     "pista": "2",
+     "localId": 78750,
+     "visitanteId": 78524,
+     "local": "Las Flores Puente de Triana",
+     "visitante": "OBV CF4 NASAUTO",
+     "resultado": "",
+     "sets": "",
+     "aplazado": false
+    }
+   ],
+   "posibles": [
+    {
+     "pos": 1,
+     "fase": "PUESTOS 1-6",
+     "grupo": "GRUPO 2",
+     "partidos": [
+      {
+       "id": 5376,
+       "fase": "PUESTOS 1-6",
+       "grupo": "GRUPO 2",
+       "fecha": "2026-12-28",
+       "hora": "20:30",
+       "lugar": "PABELLÓN DE DEPORTES INFANTA CRISTINA",
+       "pista": "2",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "1º grupo D",
+       "visitante": "1º grupo F",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "visitante"
+      },
+      {
+       "id": 5380,
+       "fase": "PUESTOS 1-6",
+       "grupo": "GRUPO 2",
+       "fecha": "2026-12-29",
+       "hora": "08:30",
+       "lugar": "PABELLON MOISES RUIZ",
+       "pista": "1",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "1º grupo B",
+       "visitante": "1º grupo F",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "visitante"
+      }
+     ]
+    },
+    {
+     "pos": 2,
+     "fase": "PUESTOS 7-12",
+     "grupo": "GRUPO 4",
+     "partidos": [
+      {
+       "id": 5388,
+       "fase": "PUESTOS 7-12",
+       "grupo": "GRUPO 4",
+       "fecha": "2026-12-28",
+       "hora": "20:30",
+       "lugar": "PABELLÓN DE DEPORTES INFANTA CRISTINA",
+       "pista": "3",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "2º grupo D",
+       "visitante": "2º grupo F",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "visitante"
+      },
+      {
+       "id": 5392,
+       "fase": "PUESTOS 7-12",
+       "grupo": "GRUPO 4",
+       "fecha": "2026-12-29",
+       "hora": "08:30",
+       "lugar": "PABELLON MOISES RUIZ",
+       "pista": "2",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "2º grupo B",
+       "visitante": "2º grupo F",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "visitante"
+      }
+     ]
+    },
+    {
+     "pos": 3,
+     "fase": "PUESTOS 13-18",
+     "grupo": "GRUPO 6",
+     "partidos": [
+      {
+       "id": 5394,
+       "fase": "PUESTOS 13-18",
+       "grupo": "GRUPO 6",
+       "fecha": "2026-12-28",
+       "hora": "19:00",
+       "lugar": "CENTRO DEPORTIVO URBANO JUAN GONZÁLEZ FERNÁNDEZ",
+       "pista": "1",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "3º grupo D",
+       "visitante": "3º grupo F",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "visitante"
+      },
+      {
+       "id": 5398,
+       "fase": "PUESTOS 13-18",
+       "grupo": "GRUPO 6",
+       "fecha": "2026-12-29",
+       "hora": "13:00",
+       "lugar": "PABELLÓN DE DEPORTES INFANTA CRISTINA",
+       "pista": "3",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "3º grupo B",
+       "visitante": "3º grupo F",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "visitante"
+      }
+     ]
+    },
+    {
+     "pos": 4,
+     "fase": "PUESTOS 19-24",
+     "grupo": "GRUPO 8",
+     "partidos": [
+      {
+       "id": 5412,
+       "fase": "PUESTOS 19-24",
+       "grupo": "GRUPO 8",
+       "fecha": "2026-12-28",
+       "hora": "20:30",
+       "lugar": "PABELLÓN DEPORTIVO LA GLORIA",
+       "pista": "3",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "4º grupo D",
+       "visitante": "4º grupo F",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "visitante"
+      },
+      {
+       "id": 5416,
+       "fase": "PUESTOS 19-24",
+       "grupo": "GRUPO 8",
+       "fecha": "2026-12-29",
+       "hora": "10:00",
+       "lugar": "PABELLON MOISES RUIZ",
+       "pista": "3",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "4º grupo B",
+       "visitante": "4º grupo F",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "visitante"
+      }
+     ]
+    }
+   ],
+   "puestoFinal": null,
+   "visto": "2026-12-24T11:54:24.931Z"
+  },
+  {
+   "fuente": "copa",
+   "id": 78751,
+   "slug": "copa_las_flores_arco_de_la_macarena_juvenil_femenino",
+   "nombre": "Las Flores Arco de la Macarena",
+   "categoria": "Juvenil Femenino",
+   "division": "A",
+   "divisionId": 223,
+   "sede": "Guadalajara",
+   "competicion": "Copa de España 2026 Guadalajara · Juvenil Femenino · División A",
+   "enlace": "https://esvoley.es/voleibol/competiciones-de-menores/copas-de-espana/copa-de-espana-2026-guadalajara/resultados?division=223",
+   "grupos": [
+    {
+     "fase": "FASE DE GRUPOS",
+     "grupo": "GRUPO D",
+     "clasificacion": [
+      {
+       "pos": 1,
+       "nombre": "CV LEGANÉS A",
+       "nuestro": false,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      },
+      {
+       "pos": 2,
+       "nombre": "Metrikamedia EECCVB A",
+       "nuestro": false,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      },
+      {
+       "pos": 3,
+       "nombre": "Las Flores Arco de la Macarena",
+       "nuestro": true,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      },
+      {
+       "pos": 4,
+       "nombre": "CV KASALKAS Juvenil Femenino",
+       "nuestro": false,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      }
+     ]
+    }
+   ],
+   "partidos": [
+    {
+     "id": 7509,
+     "fase": "FASE DE GRUPOS",
+     "grupo": "GRUPO D",
+     "fecha": "2026-12-27",
+     "hora": "13:30",
+     "lugar": "MULTIUSOS",
+     "pista": "6",
+     "localId": 78744,
+     "visitanteId": 78751,
+     "local": "Metrikamedia EECCVB A",
+     "visitante": "Las Flores Arco de la Macarena",
+     "resultado": "",
+     "sets": "",
+     "aplazado": false
+    },
+    {
+     "id": 7511,
+     "fase": "FASE DE GRUPOS",
+     "grupo": "GRUPO D",
+     "fecha": "2026-12-27",
+     "hora": "19:30",
+     "lugar": "MULTIUSOS",
+     "pista": "6",
+     "localId": 78751,
+     "visitanteId": 79470,
+     "local": "Las Flores Arco de la Macarena",
+     "visitante": "CV KASALKAS Juvenil Femenino",
+     "resultado": "",
+     "sets": "",
+     "aplazado": false
+    },
+    {
+     "id": 7512,
+     "fase": "FASE DE GRUPOS",
+     "grupo": "GRUPO D",
+     "fecha": "2026-12-28",
+     "hora": "13:30",
+     "lugar": "POLIDEPORTIVO MUNICIPAL LA DEHESA DE ALOVERA",
+     "pista": "1",
+     "localId": 78641,
+     "visitanteId": 78751,
+     "local": "CV LEGANÉS A",
+     "visitante": "Las Flores Arco de la Macarena",
+     "resultado": "",
+     "sets": "",
+     "aplazado": false
+    }
+   ],
+   "posibles": [
+    {
+     "pos": 1,
+     "fase": "PUESTOS 1-6",
+     "grupo": "GRUPO 2",
+     "partidos": [
+      {
+       "id": 7535,
+       "fase": "PUESTOS 1-6",
+       "grupo": "GRUPO 2",
+       "fecha": "2026-12-29",
+       "hora": "10:30",
+       "lugar": "POLIDEPORTIVO DON BOSCO SALESIANOS",
+       "pista": "2",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "1º grupo D",
+       "visitante": "1º grupo F",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      },
+      {
+       "id": 7536,
+       "fase": "PUESTOS 1-6",
+       "grupo": "GRUPO 2",
+       "fecha": "2026-12-29",
+       "hora": "19:30",
+       "lugar": "POLIDEPORTIVO DON BOSCO SALESIANOS",
+       "pista": "2",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "1º grupo D",
+       "visitante": "1º grupo B",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      }
+     ]
+    },
+    {
+     "pos": 2,
+     "fase": "PUESTOS 7-12",
+     "grupo": "GRUPO 4",
+     "partidos": [
+      {
+       "id": 7542,
+       "fase": "PUESTOS 7-12",
+       "grupo": "GRUPO 4",
+       "fecha": "2026-12-29",
+       "hora": "09:00",
+       "lugar": "COLEGIO PÚBLICO EL DONCEL",
+       "pista": "1",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "2º grupo D",
+       "visitante": "2º grupo B",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      },
+      {
+       "id": 7541,
+       "fase": "PUESTOS 7-12",
+       "grupo": "GRUPO 4",
+       "fecha": "2026-12-29",
+       "hora": "13:30",
+       "lugar": "POLIDEPORTIVO DON BOSCO SALESIANOS",
+       "pista": "2",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "2º grupo D",
+       "visitante": "2º grupo F",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      }
+     ]
+    },
+    {
+     "pos": 3,
+     "fase": "PUESTOS 13-18",
+     "grupo": "GRUPO 6",
+     "partidos": [
+      {
+       "id": 7548,
+       "fase": "PUESTOS 13-18",
+       "grupo": "GRUPO 6",
+       "fecha": "2026-12-29",
+       "hora": "12:00",
+       "lugar": "COLEGIO PÚBLICO EL DONCEL",
+       "pista": "1",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "3º grupo D",
+       "visitante": "3º grupo B",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      },
+      {
+       "id": 7547,
+       "fase": "PUESTOS 13-18",
+       "grupo": "GRUPO 6",
+       "fecha": "2026-12-29",
+       "hora": "16:30",
+       "lugar": "POLIDEPORTIVO DON BOSCO SALESIANOS",
+       "pista": "2",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "3º grupo D",
+       "visitante": "3º grupo F",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      }
+     ]
+    },
+    {
+     "pos": 4,
+     "fase": "PUESTOS 19-23",
+     "grupo": "GRUPO 7",
+     "partidos": [
+      {
+       "id": 7551,
+       "fase": "PUESTOS 19-23",
+       "grupo": "GRUPO 7",
+       "fecha": "2026-12-29",
+       "hora": "09:00",
+       "lugar": "POLIDEPORTIVO DON BOSCO SALESIANOS",
+       "pista": "2",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "4º grupo C",
+       "visitante": "4º grupo D",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "visitante"
+      },
+      {
+       "id": 7562,
+       "fase": "PUESTOS 19-23",
+       "grupo": "GRUPO 7",
+       "fecha": "2026-12-29",
+       "hora": "10:30",
+       "lugar": "POLIDEPORTIVO DON BOSCO SALESIANOS",
+       "pista": "3",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "4º grupo B",
+       "visitante": "4º grupo D",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "visitante"
+      },
+      {
+       "id": 7557,
+       "fase": "PUESTOS 19-23",
+       "grupo": "GRUPO 7",
+       "fecha": "2026-12-29",
+       "hora": "15:00",
+       "lugar": "POLIDEPORTIVO DON BOSCO SALESIANOS",
+       "pista": "2",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "4º grupo D",
+       "visitante": "4º grupo E",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      },
+      {
+       "id": 7559,
+       "fase": "PUESTOS 19-23",
+       "grupo": "GRUPO 7",
+       "fecha": "2026-12-29",
+       "hora": "18:00",
+       "lugar": "POLIDEPORTIVO DON BOSCO SALESIANOS",
+       "pista": "1",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "4º grupo A",
+       "visitante": "4º grupo D",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "visitante"
+      }
+     ]
+    }
+   ],
+   "puestoFinal": null,
+   "visto": "2026-12-24T11:54:24.931Z"
+  },
+  {
+   "fuente": "copa",
+   "id": 78754,
+   "slug": "copa_las_flores_giralda_junior_femenino",
+   "nombre": "Las Flores Giralda",
+   "categoria": "Junior Femenino",
+   "division": "A",
+   "divisionId": 229,
+   "sede": "Guadalajara",
+   "competicion": "Copa de España 2026 Guadalajara · Junior Femenino · División A",
+   "enlace": "https://esvoley.es/voleibol/competiciones-de-menores/copas-de-espana/copa-de-espana-2026-guadalajara/resultados?division=229",
+   "grupos": [
+    {
+     "fase": "FASE DE GRUPOS",
+     "grupo": "GRUPO A",
+     "clasificacion": [
+      {
+       "pos": 1,
+       "nombre": "AD PLAYAS DE LLANES",
+       "nuestro": false,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      },
+      {
+       "pos": 2,
+       "nombre": "VP MADRID ROJO D C.E.",
+       "nuestro": false,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      },
+      {
+       "pos": 3,
+       "nombre": "CLUB VOLEIBOL LAS ROZAS",
+       "nuestro": false,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      },
+      {
+       "pos": 4,
+       "nombre": "Las Flores Giralda",
+       "nuestro": true,
+       "pts": 0,
+       "pj": 0,
+       "pg": 0,
+       "pp": 0,
+       "sf": 0,
+       "sc": 0
+      }
+     ]
+    }
+   ],
+   "partidos": [
+    {
+     "id": 7204,
+     "fase": "FASE DE GRUPOS",
+     "grupo": "GRUPO A",
+     "fecha": "2026-12-27",
+     "hora": "09:00",
+     "lugar": "PABELLÓN MULTIUSOS CIUDAD DE AZUQUECA",
+     "pista": "2",
+     "localId": 78754,
+     "visitanteId": 78069,
+     "local": "Las Flores Giralda",
+     "visitante": "AD PLAYAS DE LLANES",
+     "resultado": "",
+     "sets": "",
+     "aplazado": false
+    },
+    {
+     "id": 7205,
+     "fase": "FASE DE GRUPOS",
+     "grupo": "GRUPO A",
+     "fecha": "2026-12-27",
+     "hora": "15:00",
+     "lugar": "PABELLÓN MULTIUSOS CIUDAD DE AZUQUECA",
+     "pista": "1",
+     "localId": 78319,
+     "visitanteId": 78754,
+     "local": "VP MADRID ROJO D C.E.",
+     "visitante": "Las Flores Giralda",
+     "resultado": "",
+     "sets": "",
+     "aplazado": false
+    },
+    {
+     "id": 7208,
+     "fase": "FASE DE GRUPOS",
+     "grupo": "GRUPO A",
+     "fecha": "2026-12-28",
+     "hora": "10:30",
+     "lugar": "POLIDEPORTIVO DON BOSCO SALESIANOS",
+     "pista": "2",
+     "localId": 78754,
+     "visitanteId": 78642,
+     "local": "Las Flores Giralda",
+     "visitante": "CLUB VOLEIBOL LAS ROZAS",
+     "resultado": "",
+     "sets": "",
+     "aplazado": false
+    }
+   ],
+   "posibles": [
+    {
+     "pos": 1,
+     "fase": "PUESTOS 1-6",
+     "grupo": "GRUPO 1",
+     "partidos": [
+      {
+       "id": 7245,
+       "fase": "PUESTOS 1-6",
+       "grupo": "GRUPO 1",
+       "fecha": "2026-12-29",
+       "hora": "10:30",
+       "lugar": "POLIDEPORTIVO MUNICIPAL DE MECO",
+       "pista": "1",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "1º grupo A",
+       "visitante": "1º grupo C",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      },
+      {
+       "id": 7246,
+       "fase": "PUESTOS 1-6",
+       "grupo": "GRUPO 1",
+       "fecha": "2026-12-29",
+       "hora": "19:30",
+       "lugar": "POLIDEPORTIVO MUNICIPAL DE MECO",
+       "pista": "1",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "1º grupo A",
+       "visitante": "1º grupo E",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      }
+     ]
+    },
+    {
+     "pos": 2,
+     "fase": "PUESTOS 7-12",
+     "grupo": "GRUPO 3",
+     "partidos": [
+      {
+       "id": 7252,
+       "fase": "PUESTOS 7-12",
+       "grupo": "GRUPO 3",
+       "fecha": "2026-12-29",
+       "hora": "09:00",
+       "lugar": "POLIDEPORTIVO MUNICIPAL DE MECO",
+       "pista": "3",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "2º grupo A",
+       "visitante": "2º grupo E",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      },
+      {
+       "id": 7251,
+       "fase": "PUESTOS 7-12",
+       "grupo": "GRUPO 3",
+       "fecha": "2026-12-29",
+       "hora": "13:30",
+       "lugar": "POLIDEPORTIVO MUNICIPAL DE MECO",
+       "pista": "1",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "2º grupo A",
+       "visitante": "2º grupo C",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      }
+     ]
+    },
+    {
+     "pos": 3,
+     "fase": "PUESTOS 13-18",
+     "grupo": "GRUPO 5",
+     "partidos": [
+      {
+       "id": 7258,
+       "fase": "PUESTOS 13-18",
+       "grupo": "GRUPO 5",
+       "fecha": "2026-12-29",
+       "hora": "12:00",
+       "lugar": "POLIDEPORTIVO MUNICIPAL DE MECO",
+       "pista": "3",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "3º grupo A",
+       "visitante": "3º grupo E",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      },
+      {
+       "id": 7257,
+       "fase": "PUESTOS 13-18",
+       "grupo": "GRUPO 5",
+       "fecha": "2026-12-29",
+       "hora": "16:30",
+       "lugar": "POLIDEPORTIVO MUNICIPAL DE MECO",
+       "pista": "1",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "3º grupo A",
+       "visitante": "3º grupo C",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      }
+     ]
+    },
+    {
+     "pos": 4,
+     "fase": "PUESTOS 19-23",
+     "grupo": "GRUPO 7",
+     "partidos": [
+      {
+       "id": 7266,
+       "fase": "PUESTOS 19-23",
+       "grupo": "GRUPO 7",
+       "fecha": "2026-12-29",
+       "hora": "12:00",
+       "lugar": "POLIDEPORTIVO MUNICIPAL DE MECO",
+       "pista": "1",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "4º grupo A",
+       "visitante": "4º grupo B",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      },
+      {
+       "id": 7269,
+       "fase": "PUESTOS 19-23",
+       "grupo": "GRUPO 7",
+       "fecha": "2026-12-29",
+       "hora": "15:00",
+       "lugar": "POLIDEPORTIVO MUNICIPAL DE MECO",
+       "pista": "1",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "4º grupo C",
+       "visitante": "4º grupo A",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "visitante"
+      },
+      {
+       "id": 7272,
+       "fase": "PUESTOS 19-23",
+       "grupo": "GRUPO 7",
+       "fecha": "2026-12-29",
+       "hora": "18:00",
+       "lugar": "POLIDEPORTIVO MUNICIPAL DE MECO",
+       "pista": "1",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "4º grupo A",
+       "visitante": "4º grupo D",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "local"
+      },
+      {
+       "id": 7276,
+       "fase": "PUESTOS 19-23",
+       "grupo": "GRUPO 7",
+       "fecha": "2026-12-29",
+       "hora": "19:30",
+       "lugar": "POLIDEPORTIVO MUNICIPAL DE MECO",
+       "pista": "3",
+       "localId": 0,
+       "visitanteId": 0,
+       "local": "4º grupo E",
+       "visitante": "4º grupo A",
+       "resultado": "",
+       "sets": "",
+       "aplazado": false,
+       "nosotros": "visitante"
+      }
+     ]
+    }
+   ],
+   "puestoFinal": null,
+   "visto": "2026-12-24T11:54:24.931Z"
+  }
+ ]
+}
