@@ -36,5 +36,29 @@
       "https://favoley.net/publico/seccion.php?seccion=competicion&id=1366"
     ],
     "maxConsultasPabellon": 12
+  },
+  "copa": {
+    "nombre": "Copa de España 2026",
+    "desde": "2026-12-27",
+    "hasta": "2026-12-30",
+    "filtro": "LAS FLORES",
+    "pausaSegundos": 1,
+    "sedes": [
+      {
+        "nombre": "Valladolid",
+        "agrupacion": 2,
+        "web": "https://esvoley.es/voleibol/competiciones-de-menores/copas-de-espana/copa-de-espana-2026-valladolid"
+      },
+      {
+        "nombre": "Almería",
+        "agrupacion": 3,
+        "web": "https://esvoley.es/voleibol/competiciones-de-menores/copas-de-espana/copa-de-espana-2026-almeria"
+      },
+      {
+        "nombre": "Guadalajara",
+        "agrupacion": 1,
+        "web": "https://esvoley.es/voleibol/competiciones-de-menores/copas-de-espana/copa-de-espana-2026-guadalajara"
+      }
+    ]
   }
 }
