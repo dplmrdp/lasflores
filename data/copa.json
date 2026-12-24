@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T14:23:55.497Z",
+ "actualizado": "2026-12-24T18:52:13.745Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -301,7 +301,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-24T14:23:55.497Z"
+   "visto": "2026-12-24T18:52:13.745Z"
   },
   {
    "fuente": "copa",
@@ -583,7 +583,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-24T14:23:55.497Z"
+   "visto": "2026-12-24T18:52:13.745Z"
   },
   {
    "fuente": "copa",
@@ -865,7 +865,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-24T14:23:55.497Z"
+   "visto": "2026-12-24T18:52:13.745Z"
   },
   {
    "fuente": "copa",
@@ -1079,7 +1079,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-24T14:23:55.497Z"
+   "visto": "2026-12-24T18:52:13.745Z"
   },
   {
    "fuente": "copa",
@@ -1293,7 +1293,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-24T14:23:55.497Z"
+   "visto": "2026-12-24T18:52:13.745Z"
   },
   {
    "fuente": "copa",
@@ -1366,7 +1366,7 @@
      "fecha": "2026-12-27",
      "hora": "13:00",
      "lugar": "PALACIO DE LOS JUEGOS MEDITERRÁNEOS",
-     "pista": "6",
+     "pista": "5",
      "localId": 78750,
      "visitanteId": 78490,
      "local": "Las Flores Puente de Triana",
@@ -1575,7 +1575,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-24T14:23:55.497Z"
+   "visto": "2026-12-24T18:52:13.745Z"
   },
   {
    "fuente": "copa",
@@ -1891,7 +1891,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-24T14:23:55.497Z"
+   "visto": "2026-12-24T18:52:13.745Z"
   },
   {
    "fuente": "copa",
@@ -2207,7 +2207,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-24T14:23:55.497Z"
+   "visto": "2026-12-24T18:52:13.745Z"
   }
  ]
 }
