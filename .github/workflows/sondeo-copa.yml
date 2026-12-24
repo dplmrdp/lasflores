@@ -1,0 +1,15 @@
+name: Sondeo copa (temporal)
+on:
+  push:
+    branches: [sondeo-copa]
+jobs:
+  sondeo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: cd sondeo && npm i --no-save playwright-core@1 && node sondeo.js
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: sondeo, path: sondeo/out }
