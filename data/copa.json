@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T21:33:49.843Z",
+ "actualizado": "2026-12-25T06:52:15.035Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -301,7 +301,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-24T21:33:49.843Z"
+   "visto": "2026-12-25T06:52:15.035Z"
   },
   {
    "fuente": "copa",
@@ -583,7 +583,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-24T21:33:49.843Z"
+   "visto": "2026-12-25T06:52:15.035Z"
   },
   {
    "fuente": "copa",
@@ -865,7 +865,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-24T21:33:49.843Z"
+   "visto": "2026-12-25T06:52:15.035Z"
   },
   {
    "fuente": "copa",
@@ -1079,7 +1079,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-24T21:33:49.843Z"
+   "visto": "2026-12-25T06:52:15.035Z"
   },
   {
    "fuente": "copa",
@@ -1293,7 +1293,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-24T21:33:49.843Z"
+   "visto": "2026-12-25T06:52:15.035Z"
   },
   {
    "fuente": "copa",
@@ -1360,7 +1360,7 @@
    ],
    "partidos": [
     {
-     "id": 5365,
+     "id": 8140,
      "fase": "FASE DE GRUPOS",
      "grupo": "GRUPO F",
      "fecha": "2026-12-27",
@@ -1376,13 +1376,13 @@
      "aplazado": false
     },
     {
-     "id": 5366,
+     "id": 8141,
      "fase": "FASE DE GRUPOS",
      "grupo": "GRUPO F",
      "fecha": "2026-12-27",
-     "hora": "19:00",
+     "hora": "20:30",
      "lugar": "PALACIO DE LOS JUEGOS MEDITERRÁNEOS",
-     "pista": "5",
+     "pista": "6",
      "localId": 78579,
      "visitanteId": 78750,
      "local": "Cajamar Mintonette ROSA",
@@ -1392,7 +1392,7 @@
      "aplazado": false
     },
     {
-     "id": 5369,
+     "id": 8144,
      "fase": "FASE DE GRUPOS",
      "grupo": "GRUPO F",
      "fecha": "2026-12-28",
@@ -1415,7 +1415,7 @@
      "grupo": "GRUPO 2",
      "partidos": [
       {
-       "id": 5376,
+       "id": 8151,
        "fase": "PUESTOS 1-6",
        "grupo": "GRUPO 2",
        "fecha": "2026-12-28",
@@ -1432,7 +1432,7 @@
        "nosotros": "visitante"
       },
       {
-       "id": 5380,
+       "id": 8155,
        "fase": "PUESTOS 1-6",
        "grupo": "GRUPO 2",
        "fecha": "2026-12-29",
@@ -1456,7 +1456,7 @@
      "grupo": "GRUPO 4",
      "partidos": [
       {
-       "id": 5388,
+       "id": 8163,
        "fase": "PUESTOS 7-12",
        "grupo": "GRUPO 4",
        "fecha": "2026-12-28",
@@ -1473,7 +1473,7 @@
        "nosotros": "visitante"
       },
       {
-       "id": 5392,
+       "id": 8167,
        "fase": "PUESTOS 7-12",
        "grupo": "GRUPO 4",
        "fecha": "2026-12-29",
@@ -1497,7 +1497,7 @@
      "grupo": "GRUPO 6",
      "partidos": [
       {
-       "id": 5394,
+       "id": 8169,
        "fase": "PUESTOS 13-18",
        "grupo": "GRUPO 6",
        "fecha": "2026-12-28",
@@ -1514,7 +1514,7 @@
        "nosotros": "visitante"
       },
       {
-       "id": 5398,
+       "id": 8173,
        "fase": "PUESTOS 13-18",
        "grupo": "GRUPO 6",
        "fecha": "2026-12-29",
@@ -1538,7 +1538,7 @@
      "grupo": "GRUPO 8",
      "partidos": [
       {
-       "id": 5412,
+       "id": 8187,
        "fase": "PUESTOS 19-24",
        "grupo": "GRUPO 8",
        "fecha": "2026-12-28",
@@ -1555,7 +1555,7 @@
        "nosotros": "visitante"
       },
       {
-       "id": 5416,
+       "id": 8191,
        "fase": "PUESTOS 19-24",
        "grupo": "GRUPO 8",
        "fecha": "2026-12-29",
@@ -1575,7 +1575,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-24T21:33:49.843Z"
+   "visto": "2026-12-25T06:52:15.035Z"
   },
   {
    "fuente": "copa",
@@ -1891,7 +1891,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-24T21:33:49.843Z"
+   "visto": "2026-12-25T06:52:15.035Z"
   },
   {
    "fuente": "copa",
@@ -2207,7 +2207,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-24T21:33:49.843Z"
+   "visto": "2026-12-25T06:52:15.035Z"
   }
  ]
 }
