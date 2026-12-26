@@ -225,8 +225,8 @@ function bloqueCalendario(eq, cfg) {
   <h2>Calendario</h2>
   <p>Suscríbete y los partidos aparecerán en tu calendario; se actualizan solos.</p>
   <div class="botones">
-    <a class="boton" href="${esc(webcal)}">📅 Suscribirse (iPhone / Outlook)</a>
-    <a class="boton secundario" href="https://calendar.google.com/calendar/render?cid=${encodeURIComponent(webcal)}">Añadir a Google Calendar</a>
+    <a class="boton" data-no-android href="${esc(webcal)}">📅 Suscribirse (iPhone / Outlook)</a>
+    <a class="boton secundario" data-no-android href="https://calendar.google.com/calendar/render?cid=${encodeURIComponent(webcal)}">Añadir a Google Calendar (ordenador)</a>
     <button class="boton secundario" type="button" data-copiar="${esc(url)}">🔗 Copiar enlace</button>
   </div>
   <details class="ayuda">
@@ -239,14 +239,18 @@ function bloqueCalendario(eq, cfg) {
     </ol>
     <p>Para quitarlo: en la app Calendario, pulsa <b>Calendarios</b> abajo, toca la ⓘ junto al calendario y <b>Eliminar calendario</b>.</p>
   </details>
-  <details class="ayuda">
-    <summary>¿Cómo se añade en Android?</summary>
+  <details class="ayuda" data-ayuda-android>
+    <summary>¿Cómo se añade en Android (Google Calendar)?</summary>
+    <p><b>Importante:</b> Google no deja añadir calendarios desde el móvil con un botón ni desde la app: aunque diga «añadido», muchas veces no se guarda. Hay que hacerlo una vez con la versión para ordenador de la web de Google (en el móvil vale). Se tarda un minuto:</p>
     <ol>
-      <li>Pulsa <b>Añadir a Google Calendar</b>. Si se abre la web de Google Calendar y pregunta si quieres añadirlo, pulsa <b>Añadir</b> y ya está.</li>
-      <li>Si en su lugar se abre la app o da error: pulsa <b>Copiar enlace</b>, entra en <b>calendar.google.com</b> desde Chrome, activa en el menú ⋮ la <b>Versión para ordenador</b> y ve a <b>Otros calendarios → + → Desde URL</b>. Pega el enlace y pulsa <b>Añadir calendario</b>.</li>
-      <li>En la app Google Calendar: <b>menú ☰ → Ajustes</b>, toca el calendario nuevo y activa <b>Sincronizar</b>.</li>
+      <li>Pulsa <b>🔗 Copiar enlace</b> (arriba).</li>
+      <li>Abre <b>Chrome</b> y escribe <b>calendar.google.com</b> en la barra de direcciones. Si te pide entrar, usa la cuenta de Google donde quieres el calendario.</li>
+      <li>En el menú <b>⋮</b> de Chrome (arriba a la derecha), marca <b>Versión para ordenador</b>.</li>
+      <li>A la izquierda, junto a <b>Otros calendarios</b>, pulsa <b>+</b> y luego <b>Desde URL</b>. (Si no ves la columna de la izquierda, pulsa el menú ☰ arriba a la izquierda.)</li>
+      <li>Mantén pulsado el recuadro <b>URL del calendario</b>, elige <b>Pegar</b> y pulsa <b>Añadir calendario</b>.</li>
+      <li>Abre la app <b>Google Calendar</b>: en <b>menú ☰ → Ajustes</b> aparecerá el calendario del equipo. Tócalo y comprueba que <b>Sincronizar</b> está activado.</li>
     </ol>
-    <p>Google actualiza estos calendarios cada pocas horas. Un cambio de última hora puede tardar en aparecer en el calendario; en esta web se ve en cuanto se publica. Para quitarlo: en calendar.google.com, ⋮ junto al calendario → <b>Anular suscripción</b>.</p>
+    <p>Los partidos pueden tardar un rato en aparecer la primera vez. Después, Google actualiza el calendario cada pocas horas: un cambio de última hora se ve antes en esta web. Para quitarlo: en calendar.google.com (versión para ordenador), ⋮ junto al calendario → <b>Anular suscripción</b>.</p>
   </details>
 </section>
 <script>
@@ -256,6 +260,12 @@ document.querySelectorAll("[data-copiar]").forEach(b => b.addEventListener("clic
   catch { prompt("Copia este enlace:", b.dataset.copiar); }
   setTimeout(() => { b.textContent = t; }, 2500);
 }));
+// En Android, los botones de suscripción no funcionan bien: se ocultan y se muestran los pasos.
+if (/Android/i.test(navigator.userAgent)) {
+  document.querySelectorAll("[data-no-android]").forEach(a => { a.style.display = "none"; });
+  document.querySelectorAll("[data-copiar]").forEach(b => b.classList.remove("secundario"));
+  document.querySelectorAll("[data-ayuda-android]").forEach(d => { d.open = true; d.parentNode.insertBefore(d, d.parentNode.querySelector(".ayuda")); });
+}
 </script>`;
   }
 }
