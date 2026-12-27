@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T20:21:00.545Z",
+ "actualizado": "2026-12-27T21:01:58.285Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -301,7 +301,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T20:21:00.545Z"
+   "visto": "2026-12-27T21:01:58.285Z"
   },
   {
    "fuente": "copa",
@@ -583,7 +583,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T20:21:00.545Z"
+   "visto": "2026-12-27T21:01:58.285Z"
   },
   {
    "fuente": "copa",
@@ -865,7 +865,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T20:21:00.545Z"
+   "visto": "2026-12-27T21:01:58.285Z"
   },
   {
    "fuente": "copa",
@@ -1079,7 +1079,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T20:21:00.545Z"
+   "visto": "2026-12-27T21:01:58.285Z"
   },
   {
    "fuente": "copa",
@@ -1112,11 +1112,11 @@
        "pos": 2,
        "nombre": "VP MADRID NEGRO B C.E.",
        "nuestro": false,
-       "pts": 2,
-       "pj": 1,
-       "pg": 1,
+       "pts": 4,
+       "pj": 2,
+       "pg": 2,
        "pp": 0,
-       "sf": 2,
+       "sf": 4,
        "sc": 1
       },
       {
@@ -1134,12 +1134,12 @@
        "pos": 4,
        "nombre": "LORACAR CV SON FERRER",
        "nuestro": false,
-       "pts": 1,
-       "pj": 1,
+       "pts": 2,
+       "pj": 2,
        "pg": 0,
-       "pp": 1,
+       "pp": 2,
        "sf": 0,
-       "sc": 2
+       "sc": 4
       }
      ]
     }
@@ -1293,7 +1293,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T20:21:00.545Z"
+   "visto": "2026-12-27T21:01:58.285Z"
   },
   {
    "fuente": "copa",
@@ -1313,6 +1313,17 @@
      "clasificacion": [
       {
        "pos": 1,
+       "nombre": "Las Flores Puente de Triana",
+       "nuestro": true,
+       "pts": 4,
+       "pj": 2,
+       "pg": 2,
+       "pp": 0,
+       "sf": 4,
+       "sc": 0
+      },
+      {
+       "pos": 2,
        "nombre": "C.V.PATERNA-LICEO AGUILAS",
        "nuestro": false,
        "pts": 3,
@@ -1323,26 +1334,15 @@
        "sc": 2
       },
       {
-       "pos": 2,
+       "pos": 3,
        "nombre": "Cajamar Mintonette ROSA",
        "nuestro": false,
-       "pts": 2,
-       "pj": 1,
+       "pts": 3,
+       "pj": 2,
        "pg": 1,
-       "pp": 0,
+       "pp": 1,
        "sf": 2,
-       "sc": 0
-      },
-      {
-       "pos": 3,
-       "nombre": "Las Flores Puente de Triana",
-       "nuestro": true,
-       "pts": 2,
-       "pj": 1,
-       "pg": 1,
-       "pp": 0,
-       "sf": 2,
-       "sc": 0
+       "sc": 2
       },
       {
        "pos": 4,
@@ -1387,8 +1387,8 @@
      "visitanteId": 78750,
      "local": "Cajamar Mintonette ROSA",
      "visitante": "Las Flores Puente de Triana",
-     "resultado": "",
-     "sets": "",
+     "resultado": "0-2",
+     "sets": "17-25, 16-25",
      "aplazado": false
     },
     {
@@ -1575,7 +1575,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T20:21:00.545Z"
+   "visto": "2026-12-27T21:01:58.285Z"
   },
   {
    "fuente": "copa",
@@ -1891,7 +1891,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T20:21:00.545Z"
+   "visto": "2026-12-27T21:01:58.285Z"
   },
   {
    "fuente": "copa",
@@ -2207,7 +2207,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T20:21:00.545Z"
+   "visto": "2026-12-27T21:01:58.285Z"
   }
  ]
 }
