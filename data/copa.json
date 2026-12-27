@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T16:21:08.636Z",
+ "actualizado": "2026-12-27T17:21:00.310Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -301,7 +301,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T16:21:08.635Z"
+   "visto": "2026-12-27T17:21:00.310Z"
   },
   {
    "fuente": "copa",
@@ -583,7 +583,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T16:21:08.635Z"
+   "visto": "2026-12-27T17:21:00.310Z"
   },
   {
    "fuente": "copa",
@@ -603,6 +603,17 @@
      "clasificacion": [
       {
        "pos": 1,
+       "nombre": "CEV L'HOSPITALET",
+       "nuestro": false,
+       "pts": 3,
+       "pj": 2,
+       "pg": 1,
+       "pp": 1,
+       "sf": 2,
+       "sc": 2
+      },
+      {
+       "pos": 2,
        "nombre": "Las Flores Real Alcázar",
        "nuestro": true,
        "pts": 2,
@@ -613,7 +624,7 @@
        "sc": 0
       },
       {
-       "pos": 2,
+       "pos": 3,
        "nombre": "SD Ayto Lucena del Pto",
        "nuestro": false,
        "pts": 2,
@@ -624,26 +635,15 @@
        "sc": 0
       },
       {
-       "pos": 3,
-       "nombre": "CEV L'HOSPITALET",
-       "nuestro": false,
-       "pts": 1,
-       "pj": 1,
-       "pg": 0,
-       "pp": 1,
-       "sf": 0,
-       "sc": 2
-      },
-      {
        "pos": 4,
        "nombre": "MANZANARES VOLEY B",
        "nuestro": false,
-       "pts": 1,
-       "pj": 1,
+       "pts": 2,
+       "pj": 2,
        "pg": 0,
-       "pp": 1,
+       "pp": 2,
        "sf": 0,
-       "sc": 2
+       "sc": 4
       }
      ]
     }
@@ -865,7 +865,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T16:21:08.635Z"
+   "visto": "2026-12-27T17:21:00.310Z"
   },
   {
    "fuente": "copa",
@@ -1079,7 +1079,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T16:21:08.635Z"
+   "visto": "2026-12-27T17:21:00.310Z"
   },
   {
    "fuente": "copa",
@@ -1293,7 +1293,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T16:21:08.635Z"
+   "visto": "2026-12-27T17:21:00.310Z"
   },
   {
    "fuente": "copa",
@@ -1575,7 +1575,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T16:21:08.635Z"
+   "visto": "2026-12-27T17:21:00.310Z"
   },
   {
    "fuente": "copa",
@@ -1891,7 +1891,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T16:21:08.635Z"
+   "visto": "2026-12-27T17:21:00.310Z"
   },
   {
    "fuente": "copa",
@@ -1922,17 +1922,28 @@
       },
       {
        "pos": 2,
-       "nombre": "VP MADRID ROJO D C.E.",
+       "nombre": "CLUB VOLEIBOL LAS ROZAS",
        "nuestro": false,
-       "pts": 1,
+       "pts": 2,
        "pj": 1,
-       "pg": 0,
-       "pp": 1,
-       "sf": 1,
-       "sc": 2
+       "pg": 1,
+       "pp": 0,
+       "sf": 2,
+       "sc": 0
       },
       {
        "pos": 3,
+       "nombre": "VP MADRID ROJO D C.E.",
+       "nuestro": false,
+       "pts": 2,
+       "pj": 2,
+       "pg": 0,
+       "pp": 2,
+       "sf": 1,
+       "sc": 4
+      },
+      {
+       "pos": 4,
        "nombre": "AD PLAYAS DE LLANES",
        "nuestro": false,
        "pts": 1,
@@ -1941,17 +1952,6 @@
        "pp": 1,
        "sf": 0,
        "sc": 2
-      },
-      {
-       "pos": 4,
-       "nombre": "CLUB VOLEIBOL LAS ROZAS",
-       "nuestro": false,
-       "pts": 0,
-       "pj": 0,
-       "pg": 0,
-       "pp": 0,
-       "sf": 0,
-       "sc": 0
       }
      ]
     }
@@ -2207,7 +2207,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T16:21:08.635Z"
+   "visto": "2026-12-27T17:21:00.310Z"
   }
  ]
 }
