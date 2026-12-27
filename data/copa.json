@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T13:20:56.563Z",
+ "actualizado": "2026-12-27T14:00:28.811Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -50,7 +50,18 @@
       },
       {
        "pos": 2,
-       "nombre": "CVB Barça Blau",
+       "nombre": "Las Flores Torre del Oro",
+       "nuestro": true,
+       "pts": 2,
+       "pj": 1,
+       "pg": 1,
+       "pp": 0,
+       "sf": 2,
+       "sc": 0
+      },
+      {
+       "pos": 3,
+       "nombre": "Voleibol Plaza Castilla",
        "nuestro": false,
        "pts": 1,
        "pj": 1,
@@ -60,26 +71,15 @@
        "sc": 2
       },
       {
-       "pos": 3,
-       "nombre": "Las Flores Torre del Oro",
-       "nuestro": true,
-       "pts": 0,
-       "pj": 0,
-       "pg": 0,
-       "pp": 0,
-       "sf": 0,
-       "sc": 0
-      },
-      {
        "pos": 4,
-       "nombre": "Voleibol Plaza Castilla",
+       "nombre": "CVB Barça Blau",
        "nuestro": false,
-       "pts": 0,
-       "pj": 0,
+       "pts": 1,
+       "pj": 1,
        "pg": 0,
-       "pp": 0,
+       "pp": 1,
        "sf": 0,
-       "sc": 0
+       "sc": 2
       }
      ]
     }
@@ -97,8 +97,8 @@
      "visitanteId": 78739,
      "local": "Las Flores Torre del Oro",
      "visitante": "Voleibol Plaza Castilla",
-     "resultado": "",
-     "sets": "",
+     "resultado": "2-0",
+     "sets": "25-23, 25-19",
      "aplazado": false
     },
     {
@@ -301,7 +301,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T13:20:56.563Z"
+   "visto": "2026-12-27T14:00:28.811Z"
   },
   {
    "fuente": "copa",
@@ -583,7 +583,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T13:20:56.563Z"
+   "visto": "2026-12-27T14:00:28.811Z"
   },
   {
    "fuente": "copa",
@@ -614,7 +614,18 @@
       },
       {
        "pos": 2,
-       "nombre": "MANZANARES VOLEY B",
+       "nombre": "SD Ayto Lucena del Pto",
+       "nuestro": false,
+       "pts": 2,
+       "pj": 1,
+       "pg": 1,
+       "pp": 0,
+       "sf": 2,
+       "sc": 0
+      },
+      {
+       "pos": 3,
+       "nombre": "CEV L'HOSPITALET",
        "nuestro": false,
        "pts": 1,
        "pj": 1,
@@ -624,26 +635,15 @@
        "sc": 2
       },
       {
-       "pos": 3,
-       "nombre": "CEV L'HOSPITALET",
-       "nuestro": false,
-       "pts": 0,
-       "pj": 0,
-       "pg": 0,
-       "pp": 0,
-       "sf": 0,
-       "sc": 0
-      },
-      {
        "pos": 4,
-       "nombre": "SD Ayto Lucena del Pto",
+       "nombre": "MANZANARES VOLEY B",
        "nuestro": false,
-       "pts": 0,
-       "pj": 0,
+       "pts": 1,
+       "pj": 1,
        "pg": 0,
-       "pp": 0,
+       "pp": 1,
        "sf": 0,
-       "sc": 0
+       "sc": 2
       }
      ]
     }
@@ -865,7 +865,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T13:20:56.563Z"
+   "visto": "2026-12-27T14:00:28.811Z"
   },
   {
    "fuente": "copa",
@@ -1079,7 +1079,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T13:20:56.563Z"
+   "visto": "2026-12-27T14:00:28.811Z"
   },
   {
    "fuente": "copa",
@@ -1293,7 +1293,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T13:20:56.563Z"
+   "visto": "2026-12-27T14:00:28.811Z"
   },
   {
    "fuente": "copa",
@@ -1324,7 +1324,18 @@
       },
       {
        "pos": 2,
-       "nombre": "OBV CF4 NASAUTO",
+       "nombre": "Las Flores Puente de Triana",
+       "nuestro": true,
+       "pts": 2,
+       "pj": 1,
+       "pg": 1,
+       "pp": 0,
+       "sf": 2,
+       "sc": 0
+      },
+      {
+       "pos": 3,
+       "nombre": "C.V.PATERNA-LICEO AGUILAS",
        "nuestro": false,
        "pts": 1,
        "pj": 1,
@@ -1334,26 +1345,15 @@
        "sc": 2
       },
       {
-       "pos": 3,
-       "nombre": "C.V.PATERNA-LICEO AGUILAS",
-       "nuestro": false,
-       "pts": 0,
-       "pj": 0,
-       "pg": 0,
-       "pp": 0,
-       "sf": 0,
-       "sc": 0
-      },
-      {
        "pos": 4,
-       "nombre": "Las Flores Puente de Triana",
-       "nuestro": true,
-       "pts": 0,
-       "pj": 0,
+       "nombre": "OBV CF4 NASAUTO",
+       "nuestro": false,
+       "pts": 1,
+       "pj": 1,
        "pg": 0,
-       "pp": 0,
+       "pp": 1,
        "sf": 0,
-       "sc": 0
+       "sc": 2
       }
      ]
     }
@@ -1371,8 +1371,8 @@
      "visitanteId": 78490,
      "local": "Las Flores Puente de Triana",
      "visitante": "C.V.PATERNA-LICEO AGUILAS",
-     "resultado": "",
-     "sets": "",
+     "resultado": "2-0",
+     "sets": "26-24, 27-25",
      "aplazado": false
     },
     {
@@ -1575,7 +1575,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T13:20:56.563Z"
+   "visto": "2026-12-27T14:00:28.811Z"
   },
   {
    "fuente": "copa",
@@ -1891,7 +1891,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T13:20:56.563Z"
+   "visto": "2026-12-27T14:00:28.811Z"
   },
   {
    "fuente": "copa",
@@ -2207,7 +2207,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T13:20:56.563Z"
+   "visto": "2026-12-27T14:00:28.811Z"
   }
  ]
 }
