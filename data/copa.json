@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T19:20:52.505Z",
+ "actualizado": "2026-12-27T20:21:00.545Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -301,7 +301,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T19:20:52.505Z"
+   "visto": "2026-12-27T20:21:00.545Z"
   },
   {
    "fuente": "copa",
@@ -583,7 +583,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T19:20:52.505Z"
+   "visto": "2026-12-27T20:21:00.545Z"
   },
   {
    "fuente": "copa",
@@ -865,7 +865,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T19:20:52.505Z"
+   "visto": "2026-12-27T20:21:00.545Z"
   },
   {
    "fuente": "copa",
@@ -1079,7 +1079,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T19:20:52.505Z"
+   "visto": "2026-12-27T20:21:00.545Z"
   },
   {
    "fuente": "copa",
@@ -1293,7 +1293,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T19:20:52.505Z"
+   "visto": "2026-12-27T20:21:00.545Z"
   },
   {
    "fuente": "copa",
@@ -1575,7 +1575,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T19:20:52.505Z"
+   "visto": "2026-12-27T20:21:00.545Z"
   },
   {
    "fuente": "copa",
@@ -1595,47 +1595,47 @@
      "clasificacion": [
       {
        "pos": 1,
-       "nombre": "Las Flores Arco de la Macarena",
-       "nuestro": true,
-       "pts": 2,
-       "pj": 1,
-       "pg": 1,
+       "nombre": "CV LEGANÉS A",
+       "nuestro": false,
+       "pts": 4,
+       "pj": 2,
+       "pg": 2,
        "pp": 0,
-       "sf": 2,
+       "sf": 4,
        "sc": 0
       },
       {
        "pos": 2,
-       "nombre": "Metrikamedia EECCVB A",
-       "nuestro": false,
-       "pts": 1,
-       "pj": 1,
-       "pg": 0,
-       "pp": 1,
-       "sf": 0,
-       "sc": 2
+       "nombre": "Las Flores Arco de la Macarena",
+       "nuestro": true,
+       "pts": 4,
+       "pj": 2,
+       "pg": 2,
+       "pp": 0,
+       "sf": 4,
+       "sc": 0
       },
       {
        "pos": 3,
-       "nombre": "CV LEGANÉS A",
+       "nombre": "Metrikamedia EECCVB A",
        "nuestro": false,
-       "pts": 0,
-       "pj": 0,
+       "pts": 2,
+       "pj": 2,
        "pg": 0,
-       "pp": 0,
+       "pp": 2,
        "sf": 0,
-       "sc": 0
+       "sc": 4
       },
       {
        "pos": 4,
        "nombre": "CV KASALKAS Juvenil Femenino",
        "nuestro": false,
-       "pts": 0,
-       "pj": 0,
+       "pts": 2,
+       "pj": 2,
        "pg": 0,
-       "pp": 0,
+       "pp": 2,
        "sf": 0,
-       "sc": 0
+       "sc": 4
       }
      ]
     }
@@ -1669,8 +1669,8 @@
      "visitanteId": 79470,
      "local": "Las Flores Arco de la Macarena",
      "visitante": "CV KASALKAS Juvenil Femenino",
-     "resultado": "",
-     "sets": "",
+     "resultado": "2-0",
+     "sets": "25-9, 25-5",
      "aplazado": false
     },
     {
@@ -1891,7 +1891,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T19:20:52.505Z"
+   "visto": "2026-12-27T20:21:00.545Z"
   },
   {
    "fuente": "copa",
@@ -2207,7 +2207,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T19:20:52.505Z"
+   "visto": "2026-12-27T20:21:00.545Z"
   }
  ]
 }
