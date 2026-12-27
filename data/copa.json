@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T18:21:17.746Z",
+ "actualizado": "2026-12-27T18:52:22.280Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -301,7 +301,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T18:21:17.746Z"
+   "visto": "2026-12-27T18:52:22.280Z"
   },
   {
    "fuente": "copa",
@@ -334,6 +334,17 @@
        "pos": 2,
        "nombre": "Las Flores Archivo de Indias",
        "nuestro": true,
+       "pts": 3,
+       "pj": 2,
+       "pg": 1,
+       "pp": 1,
+       "sf": 3,
+       "sc": 3
+      },
+      {
+       "pos": 3,
+       "nombre": "Metrikamedia EECCVB",
+       "nuestro": false,
        "pts": 2,
        "pj": 1,
        "pg": 1,
@@ -342,7 +353,7 @@
        "sc": 1
       },
       {
-       "pos": 3,
+       "pos": 4,
        "nombre": "MARISTAS BURGOS B",
        "nuestro": false,
        "pts": 1,
@@ -351,17 +362,6 @@
        "pp": 1,
        "sf": 0,
        "sc": 2
-      },
-      {
-       "pos": 4,
-       "nombre": "Metrikamedia EECCVB",
-       "nuestro": false,
-       "pts": 0,
-       "pj": 0,
-       "pg": 0,
-       "pp": 0,
-       "sf": 0,
-       "sc": 0
       }
      ]
     }
@@ -395,8 +395,8 @@
      "visitanteId": 78740,
      "local": "Metrikamedia EECCVB",
      "visitante": "Las Flores Archivo de Indias",
-     "resultado": "",
-     "sets": "",
+     "resultado": "2-1",
+     "sets": "22-25, 25-11, 15-14",
      "aplazado": false
     },
     {
@@ -583,7 +583,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T18:21:17.746Z"
+   "visto": "2026-12-27T18:52:22.280Z"
   },
   {
    "fuente": "copa",
@@ -865,7 +865,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T18:21:17.746Z"
+   "visto": "2026-12-27T18:52:22.280Z"
   },
   {
    "fuente": "copa",
@@ -1079,7 +1079,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T18:21:17.746Z"
+   "visto": "2026-12-27T18:52:22.280Z"
   },
   {
    "fuente": "copa",
@@ -1293,7 +1293,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T18:21:17.746Z"
+   "visto": "2026-12-27T18:52:22.280Z"
   },
   {
    "fuente": "copa",
@@ -1313,6 +1313,17 @@
      "clasificacion": [
       {
        "pos": 1,
+       "nombre": "C.V.PATERNA-LICEO AGUILAS",
+       "nuestro": false,
+       "pts": 3,
+       "pj": 2,
+       "pg": 1,
+       "pp": 1,
+       "sf": 2,
+       "sc": 2
+      },
+      {
+       "pos": 2,
        "nombre": "Cajamar Mintonette ROSA",
        "nuestro": false,
        "pts": 2,
@@ -1323,7 +1334,7 @@
        "sc": 0
       },
       {
-       "pos": 2,
+       "pos": 3,
        "nombre": "Las Flores Puente de Triana",
        "nuestro": true,
        "pts": 2,
@@ -1334,26 +1345,15 @@
        "sc": 0
       },
       {
-       "pos": 3,
-       "nombre": "C.V.PATERNA-LICEO AGUILAS",
-       "nuestro": false,
-       "pts": 1,
-       "pj": 1,
-       "pg": 0,
-       "pp": 1,
-       "sf": 0,
-       "sc": 2
-      },
-      {
        "pos": 4,
        "nombre": "OBV CF4 NASAUTO",
        "nuestro": false,
-       "pts": 1,
-       "pj": 1,
+       "pts": 2,
+       "pj": 2,
        "pg": 0,
-       "pp": 1,
+       "pp": 2,
        "sf": 0,
-       "sc": 2
+       "sc": 4
       }
      ]
     }
@@ -1575,7 +1575,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T18:21:17.746Z"
+   "visto": "2026-12-27T18:52:22.280Z"
   },
   {
    "fuente": "copa",
@@ -1891,7 +1891,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T18:21:17.746Z"
+   "visto": "2026-12-27T18:52:22.280Z"
   },
   {
    "fuente": "copa",
@@ -2207,7 +2207,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T18:21:17.746Z"
+   "visto": "2026-12-27T18:52:22.280Z"
   }
  ]
 }
