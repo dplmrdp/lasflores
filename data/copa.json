@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T19:11:11.410Z",
+ "actualizado": "2026-12-27T19:20:52.505Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -301,7 +301,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T19:11:11.410Z"
+   "visto": "2026-12-27T19:20:52.505Z"
   },
   {
    "fuente": "copa",
@@ -583,7 +583,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T19:11:11.410Z"
+   "visto": "2026-12-27T19:20:52.505Z"
   },
   {
    "fuente": "copa",
@@ -603,6 +603,17 @@
      "clasificacion": [
       {
        "pos": 1,
+       "nombre": "SD Ayto Lucena del Pto",
+       "nuestro": false,
+       "pts": 4,
+       "pj": 2,
+       "pg": 2,
+       "pp": 0,
+       "sf": 4,
+       "sc": 0
+      },
+      {
+       "pos": 2,
        "nombre": "CEV L'HOSPITALET",
        "nuestro": false,
        "pts": 3,
@@ -613,26 +624,15 @@
        "sc": 2
       },
       {
-       "pos": 2,
+       "pos": 3,
        "nombre": "Las Flores Real Alcázar",
        "nuestro": true,
-       "pts": 2,
-       "pj": 1,
+       "pts": 3,
+       "pj": 2,
        "pg": 1,
-       "pp": 0,
+       "pp": 1,
        "sf": 2,
-       "sc": 0
-      },
-      {
-       "pos": 3,
-       "nombre": "SD Ayto Lucena del Pto",
-       "nuestro": false,
-       "pts": 2,
-       "pj": 1,
-       "pg": 1,
-       "pp": 0,
-       "sf": 2,
-       "sc": 0
+       "sc": 2
       },
       {
        "pos": 4,
@@ -677,8 +677,8 @@
      "visitanteId": 78743,
      "local": "SD Ayto Lucena del Pto",
      "visitante": "Las Flores Real Alcázar",
-     "resultado": "",
-     "sets": "",
+     "resultado": "2-0",
+     "sets": "25-19, 25-7",
      "aplazado": false
     },
     {
@@ -865,7 +865,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T19:11:11.410Z"
+   "visto": "2026-12-27T19:20:52.505Z"
   },
   {
    "fuente": "copa",
@@ -1079,7 +1079,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T19:11:11.410Z"
+   "visto": "2026-12-27T19:20:52.505Z"
   },
   {
    "fuente": "copa",
@@ -1293,7 +1293,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T19:11:11.410Z"
+   "visto": "2026-12-27T19:20:52.505Z"
   },
   {
    "fuente": "copa",
@@ -1575,7 +1575,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T19:11:11.410Z"
+   "visto": "2026-12-27T19:20:52.505Z"
   },
   {
    "fuente": "copa",
@@ -1891,7 +1891,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T19:11:11.410Z"
+   "visto": "2026-12-27T19:20:52.505Z"
   },
   {
    "fuente": "copa",
@@ -2207,7 +2207,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T19:11:11.410Z"
+   "visto": "2026-12-27T19:20:52.505Z"
   }
  ]
 }
