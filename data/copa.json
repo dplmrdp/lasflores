@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T18:52:22.280Z",
+ "actualizado": "2026-12-27T19:11:11.410Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -301,7 +301,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T18:52:22.280Z"
+   "visto": "2026-12-27T19:11:11.410Z"
   },
   {
    "fuente": "copa",
@@ -583,7 +583,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T18:52:22.280Z"
+   "visto": "2026-12-27T19:11:11.410Z"
   },
   {
    "fuente": "copa",
@@ -865,7 +865,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T18:52:22.280Z"
+   "visto": "2026-12-27T19:11:11.410Z"
   },
   {
    "fuente": "copa",
@@ -1079,7 +1079,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T18:52:22.280Z"
+   "visto": "2026-12-27T19:11:11.410Z"
   },
   {
    "fuente": "copa",
@@ -1101,11 +1101,11 @@
        "pos": 1,
        "nombre": "Las Flores Plaza de España",
        "nuestro": true,
-       "pts": 2,
-       "pj": 1,
-       "pg": 1,
+       "pts": 4,
+       "pj": 2,
+       "pg": 2,
        "pp": 0,
-       "sf": 2,
+       "sf": 4,
        "sc": 0
       },
       {
@@ -1123,12 +1123,12 @@
        "pos": 3,
        "nombre": "Vallbona Protegim Cadet B",
        "nuestro": false,
-       "pts": 1,
-       "pj": 1,
+       "pts": 2,
+       "pj": 2,
        "pg": 0,
-       "pp": 1,
+       "pp": 2,
        "sf": 1,
-       "sc": 2
+       "sc": 4
       },
       {
        "pos": 4,
@@ -1173,8 +1173,8 @@
      "visitanteId": 78749,
      "local": "Vallbona Protegim Cadet B",
      "visitante": "Las Flores Plaza de España",
-     "resultado": "",
-     "sets": "",
+     "resultado": "0-2",
+     "sets": "20-25, 11-25",
      "aplazado": false
     },
     {
@@ -1293,7 +1293,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T18:52:22.280Z"
+   "visto": "2026-12-27T19:11:11.410Z"
   },
   {
    "fuente": "copa",
@@ -1575,7 +1575,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T18:52:22.280Z"
+   "visto": "2026-12-27T19:11:11.410Z"
   },
   {
    "fuente": "copa",
@@ -1891,7 +1891,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T18:52:22.280Z"
+   "visto": "2026-12-27T19:11:11.410Z"
   },
   {
    "fuente": "copa",
@@ -2207,7 +2207,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-27T18:52:22.280Z"
+   "visto": "2026-12-27T19:11:11.410Z"
   }
  ]
 }
