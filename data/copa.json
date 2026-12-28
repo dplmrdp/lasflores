@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T19:20:53.277Z",
+ "actualizado": "2026-12-28T20:20:53.867Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -280,7 +280,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T19:20:53.277Z"
+   "visto": "2026-12-28T20:20:53.867Z"
   },
   {
    "fuente": "copa",
@@ -541,7 +541,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T19:20:53.277Z"
+   "visto": "2026-12-28T20:20:53.867Z"
   },
   {
    "fuente": "copa",
@@ -802,7 +802,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T19:20:53.277Z"
+   "visto": "2026-12-28T20:20:53.867Z"
   },
   {
    "fuente": "copa",
@@ -989,7 +989,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T19:20:53.277Z"
+   "visto": "2026-12-28T20:20:53.867Z"
   },
   {
    "fuente": "copa",
@@ -1197,7 +1197,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T19:20:53.277Z"
+   "visto": "2026-12-28T20:20:53.867Z"
   },
   {
    "fuente": "copa",
@@ -1328,8 +1328,8 @@
      "visitanteId": 78750,
      "local": "CLUB VOLEIBOL A7",
      "visitante": "Las Flores Puente de Triana",
-     "resultado": "",
-     "sets": "",
+     "resultado": "2-0",
+     "sets": "25-15, 25-13",
      "aplazado": false
     },
     {
@@ -1424,7 +1424,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T19:20:53.277Z"
+   "visto": "2026-12-28T20:20:53.867Z"
   },
   {
    "fuente": "copa",
@@ -1651,7 +1651,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T19:20:53.277Z"
+   "visto": "2026-12-28T20:20:53.867Z"
   },
   {
    "fuente": "copa",
@@ -1878,7 +1878,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T19:20:53.277Z"
+   "visto": "2026-12-28T20:20:53.867Z"
   }
  ]
 }
