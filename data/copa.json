@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T12:52:47.856Z",
+ "actualizado": "2026-12-28T13:21:16.096Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -280,7 +280,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T12:52:47.855Z"
+   "visto": "2026-12-28T13:21:16.096Z"
   },
   {
    "fuente": "copa",
@@ -372,7 +372,7 @@
       },
       {
        "pos": 3,
-       "nombre": "",
+       "nombre": "CLUB VOLEIBOL LAS ROZAS A",
        "nuestro": false,
        "pts": 0,
        "pj": 0,
@@ -441,9 +441,9 @@
      "hora": "08:30",
      "lugar": "PARQUESOL",
      "pista": "3",
-     "localId": 0,
+     "localId": 78660,
      "visitanteId": 78740,
-     "local": "2º grupo E",
+     "local": "CLUB VOLEIBOL LAS ROZAS A",
      "visitante": "Las Flores Archivo de Indias",
      "resultado": "",
      "sets": "",
@@ -541,7 +541,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T12:52:47.855Z"
+   "visto": "2026-12-28T13:21:16.096Z"
   },
   {
    "fuente": "copa",
@@ -633,7 +633,7 @@
       },
       {
        "pos": 3,
-       "nombre": "",
+       "nombre": "CV X-ELIO VILLENA",
        "nuestro": false,
        "pts": 0,
        "pj": 0,
@@ -703,9 +703,9 @@
      "lugar": "PARQUESOL",
      "pista": "1",
      "localId": 78743,
-     "visitanteId": 0,
+     "visitanteId": 78119,
      "local": "Las Flores Real Alcázar",
-     "visitante": "3º grupo F",
+     "visitante": "CV X-ELIO VILLENA",
      "resultado": "",
      "sets": "",
      "aplazado": false
@@ -802,7 +802,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T12:52:47.855Z"
+   "visto": "2026-12-28T13:21:16.096Z"
   },
   {
    "fuente": "copa",
@@ -930,9 +930,9 @@
      "lugar": "POLIDEPORTIVO BARRIO DE LAS DELICIAS",
      "pista": "1",
      "localId": 78745,
-     "visitanteId": 0,
+     "visitanteId": 78334,
      "local": "Las Flores Alameda de Hércules",
-     "visitante": "4º grupo D",
+     "visitante": "VP MADRID BLANCO C C.E.",
      "resultado": "",
      "sets": "",
      "aplazado": false
@@ -989,7 +989,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T12:52:47.855Z"
+   "visto": "2026-12-28T13:21:16.096Z"
   },
   {
    "fuente": "copa",
@@ -1203,7 +1203,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T12:52:47.855Z"
+   "visto": "2026-12-28T13:21:16.096Z"
   },
   {
    "fuente": "copa",
@@ -1330,9 +1330,9 @@
      "hora": "20:30",
      "lugar": "PABELLÓN DE DEPORTES INFANTA CRISTINA",
      "pista": "2",
-     "localId": 0,
+     "localId": 78515,
      "visitanteId": 78750,
-     "local": "1º grupo D",
+     "local": "CLUB VOLEIBOL A7",
      "visitante": "Las Flores Puente de Triana",
      "resultado": "",
      "sets": "",
@@ -1430,7 +1430,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T12:52:47.855Z"
+   "visto": "2026-12-28T13:21:16.096Z"
   },
   {
    "fuente": "copa",
@@ -1746,7 +1746,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T12:52:47.855Z"
+   "visto": "2026-12-28T13:21:16.096Z"
   },
   {
    "fuente": "copa",
@@ -1874,9 +1874,9 @@
      "lugar": "POLIDEPORTIVO MUNICIPAL LA DEHESA DE ALOVERA",
      "pista": "1",
      "localId": 78754,
-     "visitanteId": 0,
+     "visitanteId": 78497,
      "local": "Las Flores Giralda",
-     "visitante": "2º grupo C",
+     "visitante": "CV BULLDOGS A",
      "resultado": "",
      "sets": "",
      "aplazado": false
@@ -1973,7 +1973,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T12:52:47.855Z"
+   "visto": "2026-12-28T13:21:16.096Z"
   }
  ]
 }
