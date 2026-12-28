@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T08:21:09.579Z",
+ "actualizado": "2026-12-28T09:21:10.005Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -301,7 +301,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T08:21:09.579Z"
+   "visto": "2026-12-28T09:21:10.005Z"
   },
   {
    "fuente": "copa",
@@ -583,7 +583,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T08:21:09.579Z"
+   "visto": "2026-12-28T09:21:10.005Z"
   },
   {
    "fuente": "copa",
@@ -865,7 +865,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T08:21:09.579Z"
+   "visto": "2026-12-28T09:21:10.005Z"
   },
   {
    "fuente": "copa",
@@ -1079,7 +1079,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T08:21:09.579Z"
+   "visto": "2026-12-28T09:21:10.005Z"
   },
   {
    "fuente": "copa",
@@ -1293,7 +1293,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T08:21:09.579Z"
+   "visto": "2026-12-28T09:21:10.005Z"
   },
   {
    "fuente": "copa",
@@ -1575,7 +1575,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T08:21:09.579Z"
+   "visto": "2026-12-28T09:21:10.005Z"
   },
   {
    "fuente": "copa",
@@ -1891,7 +1891,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T08:21:09.579Z"
+   "visto": "2026-12-28T09:21:10.005Z"
   },
   {
    "fuente": "copa",
@@ -2038,9 +2038,9 @@
        "lugar": "POLIDEPORTIVO MUNICIPAL DE MECO",
        "pista": "1",
        "localId": 0,
-       "visitanteId": 0,
+       "visitanteId": 78086,
        "local": "1º grupo A",
-       "visitante": "1º grupo E",
+       "visitante": "MINTONETTE CV POZUELO",
        "resultado": "",
        "sets": "",
        "aplazado": false,
@@ -2062,9 +2062,9 @@
        "lugar": "POLIDEPORTIVO MUNICIPAL DE MECO",
        "pista": "3",
        "localId": 0,
-       "visitanteId": 0,
+       "visitanteId": 78097,
        "local": "2º grupo A",
-       "visitante": "2º grupo E",
+       "visitante": "CV Madre de Dios",
        "resultado": "",
        "sets": "",
        "aplazado": false,
@@ -2103,9 +2103,9 @@
        "lugar": "POLIDEPORTIVO MUNICIPAL DE MECO",
        "pista": "3",
        "localId": 0,
-       "visitanteId": 0,
+       "visitanteId": 78694,
        "local": "3º grupo A",
-       "visitante": "3º grupo E",
+       "visitante": "A. D. VOLEIBOL RIVAS B",
        "resultado": "",
        "sets": "",
        "aplazado": false,
@@ -2194,9 +2194,9 @@
        "hora": "19:30",
        "lugar": "POLIDEPORTIVO MUNICIPAL DE MECO",
        "pista": "3",
-       "localId": 0,
+       "localId": 77934,
        "visitanteId": 0,
-       "local": "4º grupo E",
+       "local": "AD Perales",
        "visitante": "4º grupo A",
        "resultado": "",
        "sets": "",
@@ -2207,7 +2207,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T08:21:09.579Z"
+   "visto": "2026-12-28T09:21:10.005Z"
   }
  ]
 }
