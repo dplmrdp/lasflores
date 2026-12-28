@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T06:52:37.814Z",
+ "actualizado": "2026-12-28T08:21:09.579Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -301,7 +301,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T06:52:37.814Z"
+   "visto": "2026-12-28T08:21:09.579Z"
   },
   {
    "fuente": "copa",
@@ -323,23 +323,23 @@
        "pos": 1,
        "nombre": "Metrikamedia EECCVB",
        "nuestro": false,
-       "pts": 4,
-       "pj": 2,
-       "pg": 2,
+       "pts": 6,
+       "pj": 3,
+       "pg": 3,
        "pp": 0,
-       "sf": 4,
+       "sf": 6,
        "sc": 2
       },
       {
        "pos": 2,
        "nombre": "VOLEIBOL EL ESCORIAL",
        "nuestro": false,
-       "pts": 3,
-       "pj": 2,
+       "pts": 4,
+       "pj": 3,
        "pg": 1,
-       "pp": 1,
+       "pp": 2,
        "sf": 3,
-       "sc": 2
+       "sc": 4
       },
       {
        "pos": 3,
@@ -583,7 +583,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T06:52:37.814Z"
+   "visto": "2026-12-28T08:21:09.579Z"
   },
   {
    "fuente": "copa",
@@ -865,7 +865,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T06:52:37.814Z"
+   "visto": "2026-12-28T08:21:09.579Z"
   },
   {
    "fuente": "copa",
@@ -887,11 +887,11 @@
        "pos": 1,
        "nombre": "RGC COVADONGA B",
        "nuestro": false,
-       "pts": 4,
-       "pj": 2,
-       "pg": 2,
+       "pts": 6,
+       "pj": 3,
+       "pg": 3,
        "pp": 0,
-       "sf": 4,
+       "sf": 6,
        "sc": 1
       },
       {
@@ -920,12 +920,12 @@
        "pos": 4,
        "nombre": "CV GUADARRAMA",
        "nuestro": false,
-       "pts": 2,
-       "pj": 2,
+       "pts": 3,
+       "pj": 3,
        "pg": 0,
-       "pp": 2,
+       "pp": 3,
        "sf": 0,
-       "sc": 4
+       "sc": 6
       }
      ]
     }
@@ -1079,7 +1079,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T06:52:37.814Z"
+   "visto": "2026-12-28T08:21:09.579Z"
   },
   {
    "fuente": "copa",
@@ -1293,7 +1293,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T06:52:37.814Z"
+   "visto": "2026-12-28T08:21:09.579Z"
   },
   {
    "fuente": "copa",
@@ -1575,7 +1575,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T06:52:37.814Z"
+   "visto": "2026-12-28T08:21:09.579Z"
   },
   {
    "fuente": "copa",
@@ -1891,7 +1891,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T06:52:37.814Z"
+   "visto": "2026-12-28T08:21:09.579Z"
   },
   {
    "fuente": "copa",
@@ -2207,7 +2207,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T06:52:37.814Z"
+   "visto": "2026-12-28T08:21:09.579Z"
   }
  ]
 }
