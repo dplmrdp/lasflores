@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T14:21:22.247Z",
+ "actualizado": "2026-12-28T15:21:05.249Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -280,7 +280,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T14:21:22.247Z"
+   "visto": "2026-12-28T15:21:05.249Z"
   },
   {
    "fuente": "copa",
@@ -541,7 +541,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T14:21:22.247Z"
+   "visto": "2026-12-28T15:21:05.249Z"
   },
   {
    "fuente": "copa",
@@ -802,7 +802,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T14:21:22.247Z"
+   "visto": "2026-12-28T15:21:05.249Z"
   },
   {
    "fuente": "copa",
@@ -989,7 +989,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T14:21:22.247Z"
+   "visto": "2026-12-28T15:21:05.249Z"
   },
   {
    "fuente": "copa",
@@ -1011,23 +1011,23 @@
        "pos": 1,
        "nombre": "Las Flores Plaza de España",
        "nuestro": true,
-       "pts": 4,
-       "pj": 2,
-       "pg": 2,
+       "pts": 6,
+       "pj": 3,
+       "pg": 3,
        "pp": 0,
-       "sf": 4,
+       "sf": 6,
        "sc": 0
       },
       {
        "pos": 2,
        "nombre": "VP MADRID NEGRO B C.E.",
        "nuestro": false,
-       "pts": 4,
-       "pj": 2,
+       "pts": 5,
+       "pj": 3,
        "pg": 2,
-       "pp": 0,
+       "pp": 1,
        "sf": 4,
-       "sc": 1
+       "sc": 3
       },
       {
        "pos": 3,
@@ -1052,6 +1052,11 @@
        "sc": 6
       }
      ]
+    },
+    {
+     "fase": "PUESTOS 1-8",
+     "grupo": "51",
+     "clasificacion": []
     }
    ],
    "partidos": [
@@ -1099,6 +1104,22 @@
      "visitanteId": 78749,
      "local": "VP MADRID NEGRO B C.E.",
      "visitante": "Las Flores Plaza de España",
+     "resultado": "0-2",
+     "sets": "10-25, 23-25",
+     "aplazado": false
+    },
+    {
+     "id": 5191,
+     "fase": "PUESTOS 1-8",
+     "grupo": "51",
+     "fecha": "2026-12-28",
+     "hora": "19:00",
+     "lugar": "PABELLÓN POLIDEPORTIVO MÁXIMO CUERVO",
+     "pista": "3",
+     "localId": 78288,
+     "visitanteId": 78749,
+     "local": "CLUB VOLEIBOL VALDEFIERRO",
+     "visitante": "Las Flores Plaza de España",
      "resultado": "",
      "sets": "",
      "aplazado": false
@@ -1107,103 +1128,55 @@
    "posibles": [
     {
      "pos": 1,
-     "fase": "PUESTOS 1-8",
-     "grupo": "51",
+     "fase": "PUESTOS 1-4",
+     "grupo": "66",
      "partidos": [
       {
-       "id": 5191,
-       "fase": "PUESTOS 1-8",
-       "grupo": "51",
-       "fecha": "2026-12-28",
-       "hora": "19:00",
-       "lugar": "PABELLÓN POLIDEPORTIVO MÁXIMO CUERVO",
-       "pista": "3",
-       "localId": 78288,
+       "id": 5206,
+       "fase": "PUESTOS 1-4",
+       "grupo": "66",
+       "fecha": "2026-12-29",
+       "hora": "14:30",
+       "lugar": "PABELLON MOISES RUIZ",
+       "pista": "2",
+       "localId": 0,
        "visitanteId": 0,
-       "local": "CLUB VOLEIBOL VALDEFIERRO",
-       "visitante": "1º grupo F",
+       "local": "1º grupo 51 (puestos 1-8)",
+       "visitante": "1º grupo 52 (puestos 1-8)",
        "resultado": "",
        "sets": "",
        "aplazado": false,
-       "nosotros": "visitante"
+       "nosotros": "local"
       }
      ]
     },
     {
      "pos": 2,
-     "fase": "PUESTOS 9-16",
-     "grupo": "55",
+     "fase": "PUESTOS 5-8",
+     "grupo": "68",
      "partidos": [
       {
-       "id": 5195,
-       "fase": "PUESTOS 9-16",
-       "grupo": "55",
-       "fecha": "2026-12-28",
-       "hora": "19:00",
-       "lugar": "PABELLÓN POLIDEPORTIVO MÁXIMO CUERVO",
+       "id": 5208,
+       "fase": "PUESTOS 5-8",
+       "grupo": "68",
+       "fecha": "2026-12-29",
+       "hora": "13:00",
+       "lugar": "PABELLON MOISES RUIZ",
        "pista": "2",
-       "localId": 78266,
+       "localId": 0,
        "visitanteId": 0,
-       "local": "CV Barberà CADET A FEMENÍ",
-       "visitante": "2º grupo F",
+       "local": "2º grupo 51 (puestos 1-8)",
+       "visitante": "2º grupo 52 (puestos 1-8)",
        "resultado": "",
        "sets": "",
        "aplazado": false,
-       "nosotros": "visitante"
-      }
-     ]
-    },
-    {
-     "pos": 3,
-     "fase": "PUESTOS 17-24",
-     "grupo": "59",
-     "partidos": [
-      {
-       "id": 5199,
-       "fase": "PUESTOS 17-24",
-       "grupo": "59",
-       "fecha": "2026-12-28",
-       "hora": "20:30",
-       "lugar": "PABELLÓN POLIDEPORTIVO MÁXIMO CUERVO",
-       "pista": "2",
-       "localId": 77904,
-       "visitanteId": 0,
-       "local": "JALEO VOLEIBOL Cadete Femenino",
-       "visitante": "3º grupo F",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "visitante"
-      }
-     ]
-    },
-    {
-     "pos": 4,
-     "fase": "PUESTOS 25-32",
-     "grupo": "63",
-     "partidos": [
-      {
-       "id": 5203,
-       "fase": "PUESTOS 25-32",
-       "grupo": "63",
-       "fecha": "2026-12-28",
-       "hora": "20:30",
-       "lugar": "PABELLÓN POLIDEPORTIVO MÁXIMO CUERVO",
-       "pista": "3",
-       "localId": 78283,
-       "visitanteId": 0,
-       "local": "CLUB VOLEIBOL ALCOBENDAS AZUL",
-       "visitante": "4º grupo F",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "visitante"
+       "nosotros": "local"
       }
      ]
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T14:21:22.247Z"
+   "visto": "2026-12-28T15:21:05.249Z"
   },
   {
    "fuente": "copa",
@@ -1346,9 +1319,9 @@
      "hora": "08:30",
      "lugar": "PABELLON MOISES RUIZ",
      "pista": "1",
-     "localId": 0,
+     "localId": 78251,
      "visitanteId": 78750,
-     "local": "1º grupo B",
+     "local": "CLUB VOLEIBOL ALICANTE 2000 BLANCO",
      "visitante": "Las Flores Puente de Triana",
      "resultado": "",
      "sets": "",
@@ -1430,7 +1403,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T14:21:22.247Z"
+   "visto": "2026-12-28T15:21:05.249Z"
   },
   {
    "fuente": "copa",
@@ -1657,7 +1630,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T14:21:22.247Z"
+   "visto": "2026-12-28T15:21:05.249Z"
   },
   {
    "fuente": "copa",
@@ -1884,7 +1857,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T14:21:22.247Z"
+   "visto": "2026-12-28T15:21:05.249Z"
   }
  ]
 }
