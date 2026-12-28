@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T10:21:12.883Z",
+ "actualizado": "2026-12-28T11:21:08.688Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -301,7 +301,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T10:21:12.883Z"
+   "visto": "2026-12-28T11:21:08.687Z"
   },
   {
    "fuente": "copa",
@@ -430,9 +430,9 @@
        "hora": "08:30",
        "lugar": "PARQUESOL",
        "pista": "1",
-       "localId": 0,
+       "localId": 78435,
        "visitanteId": 0,
-       "local": "1º grupo A",
+       "local": "VCV CASTILLA",
        "visitante": "1º grupo C",
        "resultado": "",
        "sets": "",
@@ -488,9 +488,9 @@
        "hora": "11:30",
        "lugar": "PARQUESOL",
        "pista": "1",
-       "localId": 0,
+       "localId": 77945,
        "visitanteId": 0,
-       "local": "2º grupo A",
+       "local": "CV COLLADO VILLALBA B",
        "visitante": "2º grupo C",
        "resultado": "",
        "sets": "",
@@ -529,9 +529,9 @@
        "hora": "16:00",
        "lugar": "PARQUESOL",
        "pista": "1",
-       "localId": 0,
+       "localId": 78067,
        "visitanteId": 0,
-       "local": "3º grupo A",
+       "local": "Hukla CV Esplugues Groc",
        "visitante": "3º grupo C",
        "resultado": "",
        "sets": "",
@@ -570,9 +570,9 @@
        "hora": "17:30",
        "lugar": "PARQUESOL",
        "pista": "1",
-       "localId": 0,
+       "localId": 77968,
        "visitanteId": 0,
-       "local": "4º grupo A",
+       "local": "AD Perales",
        "visitante": "4º grupo C",
        "resultado": "",
        "sets": "",
@@ -583,7 +583,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T10:21:12.883Z"
+   "visto": "2026-12-28T11:21:08.687Z"
   },
   {
    "fuente": "copa",
@@ -865,7 +865,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T10:21:12.883Z"
+   "visto": "2026-12-28T11:21:08.687Z"
   },
   {
    "fuente": "copa",
@@ -1079,7 +1079,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T10:21:12.883Z"
+   "visto": "2026-12-28T11:21:08.687Z"
   },
   {
    "fuente": "copa",
@@ -1293,7 +1293,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T10:21:12.883Z"
+   "visto": "2026-12-28T11:21:08.687Z"
   },
   {
    "fuente": "copa",
@@ -1315,11 +1315,11 @@
        "pos": 1,
        "nombre": "Las Flores Puente de Triana",
        "nuestro": true,
-       "pts": 4,
-       "pj": 2,
-       "pg": 2,
+       "pts": 6,
+       "pj": 3,
+       "pg": 3,
        "pp": 0,
-       "sf": 4,
+       "sf": 6,
        "sc": 0
       },
       {
@@ -1348,12 +1348,12 @@
        "pos": 4,
        "nombre": "OBV CF4 NASAUTO",
        "nuestro": false,
-       "pts": 2,
-       "pj": 2,
+       "pts": 3,
+       "pj": 3,
        "pg": 0,
-       "pp": 2,
+       "pp": 3,
        "sf": 0,
-       "sc": 4
+       "sc": 6
       }
      ]
     }
@@ -1403,8 +1403,8 @@
      "visitanteId": 78524,
      "local": "Las Flores Puente de Triana",
      "visitante": "OBV CF4 NASAUTO",
-     "resultado": "",
-     "sets": "",
+     "resultado": "2-0",
+     "sets": "25-15, 25-8",
      "aplazado": false
     }
    ],
@@ -1575,7 +1575,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T10:21:12.883Z"
+   "visto": "2026-12-28T11:21:08.687Z"
   },
   {
    "fuente": "copa",
@@ -1878,9 +1878,9 @@
        "hora": "18:00",
        "lugar": "POLIDEPORTIVO DON BOSCO SALESIANOS",
        "pista": "1",
-       "localId": 0,
+       "localId": 77913,
        "visitanteId": 0,
-       "local": "4º grupo A",
+       "local": "CV Astillero A",
        "visitante": "4º grupo D",
        "resultado": "",
        "sets": "",
@@ -1891,7 +1891,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T10:21:12.883Z"
+   "visto": "2026-12-28T11:21:08.687Z"
   },
   {
    "fuente": "copa",
@@ -1913,47 +1913,52 @@
        "pos": 1,
        "nombre": "CLUB VOLEIBOL LAS ROZAS",
        "nuestro": false,
-       "pts": 4,
-       "pj": 2,
-       "pg": 2,
+       "pts": 6,
+       "pj": 3,
+       "pg": 3,
        "pp": 0,
-       "sf": 4,
-       "sc": 0
+       "sf": 6,
+       "sc": 1
       },
       {
        "pos": 2,
        "nombre": "Las Flores Giralda",
        "nuestro": true,
-       "pts": 4,
-       "pj": 2,
+       "pts": 5,
+       "pj": 3,
        "pg": 2,
-       "pp": 0,
-       "sf": 4,
-       "sc": 1
+       "pp": 1,
+       "sf": 5,
+       "sc": 3
       },
       {
        "pos": 3,
-       "nombre": "VP MADRID ROJO D C.E.",
+       "nombre": "AD PLAYAS DE LLANES",
        "nuestro": false,
-       "pts": 2,
-       "pj": 2,
-       "pg": 0,
+       "pts": 4,
+       "pj": 3,
+       "pg": 1,
        "pp": 2,
-       "sf": 1,
-       "sc": 4
+       "sf": 2,
+       "sc": 5
       },
       {
        "pos": 4,
-       "nombre": "AD PLAYAS DE LLANES",
+       "nombre": "VP MADRID ROJO D C.E.",
        "nuestro": false,
-       "pts": 2,
-       "pj": 2,
+       "pts": 3,
+       "pj": 3,
        "pg": 0,
-       "pp": 2,
-       "sf": 0,
-       "sc": 4
+       "pp": 3,
+       "sf": 2,
+       "sc": 6
       }
      ]
+    },
+    {
+     "fase": "PUESTOS 7-12",
+     "grupo": "GRUPO 3",
+     "clasificacion": []
     }
    ],
    "partidos": [
@@ -2001,6 +2006,38 @@
      "visitanteId": 78642,
      "local": "Las Flores Giralda",
      "visitante": "CLUB VOLEIBOL LAS ROZAS",
+     "resultado": "1-2",
+     "sets": "25-17, 15-25, 13-15",
+     "aplazado": false
+    },
+    {
+     "id": 7252,
+     "fase": "PUESTOS 7-12",
+     "grupo": "GRUPO 3",
+     "fecha": "2026-12-29",
+     "hora": "09:00",
+     "lugar": "POLIDEPORTIVO MUNICIPAL DE MECO",
+     "pista": "3",
+     "localId": 78754,
+     "visitanteId": 78097,
+     "local": "Las Flores Giralda",
+     "visitante": "CV Madre de Dios",
+     "resultado": "",
+     "sets": "",
+     "aplazado": false
+    },
+    {
+     "id": 7251,
+     "fase": "PUESTOS 7-12",
+     "grupo": "GRUPO 3",
+     "fecha": "2026-12-29",
+     "hora": "13:30",
+     "lugar": "POLIDEPORTIVO MUNICIPAL DE MECO",
+     "pista": "1",
+     "localId": 78754,
+     "visitanteId": 0,
+     "local": "Las Flores Giralda",
+     "visitante": "2º grupo C",
      "resultado": "",
      "sets": "",
      "aplazado": false
@@ -2009,38 +2046,21 @@
    "posibles": [
     {
      "pos": 1,
-     "fase": "PUESTOS 1-6",
-     "grupo": "GRUPO 1",
+     "fase": "PUESTOS FINALES",
+     "grupo": "PUESTOS 7-8",
      "partidos": [
       {
-       "id": 7245,
-       "fase": "PUESTOS 1-6",
-       "grupo": "GRUPO 1",
-       "fecha": "2026-12-29",
+       "id": 7283,
+       "fase": "PUESTOS FINALES",
+       "grupo": "PUESTOS 7-8",
+       "fecha": "2026-12-30",
        "hora": "10:30",
-       "lugar": "POLIDEPORTIVO MUNICIPAL DE MECO",
-       "pista": "1",
+       "lugar": "CENTRO DEPORTIVO MUNICIPAL VALDELUZ",
+       "pista": "3",
        "localId": 0,
        "visitanteId": 0,
-       "local": "1º grupo A",
-       "visitante": "1º grupo C",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "local"
-      },
-      {
-       "id": 7246,
-       "fase": "PUESTOS 1-6",
-       "grupo": "GRUPO 1",
-       "fecha": "2026-12-29",
-       "hora": "19:30",
-       "lugar": "POLIDEPORTIVO MUNICIPAL DE MECO",
-       "pista": "1",
-       "localId": 0,
-       "visitanteId": 78086,
-       "local": "1º grupo A",
-       "visitante": "MINTONETTE CV POZUELO",
+       "local": "1º grupo 3 (puestos 7-12)",
+       "visitante": "1º grupo 4 (puestos 7-12)",
        "resultado": "",
        "sets": "",
        "aplazado": false,
@@ -2050,38 +2070,21 @@
     },
     {
      "pos": 2,
-     "fase": "PUESTOS 7-12",
-     "grupo": "GRUPO 3",
+     "fase": "PUESTOS FINALES",
+     "grupo": "PUESTOS 9-10",
      "partidos": [
       {
-       "id": 7252,
-       "fase": "PUESTOS 7-12",
-       "grupo": "GRUPO 3",
-       "fecha": "2026-12-29",
+       "id": 7282,
+       "fase": "PUESTOS FINALES",
+       "grupo": "PUESTOS 9-10",
+       "fecha": "2026-12-30",
        "hora": "09:00",
-       "lugar": "POLIDEPORTIVO MUNICIPAL DE MECO",
+       "lugar": "CENTRO DEPORTIVO MUNICIPAL VALDELUZ",
        "pista": "3",
        "localId": 0,
-       "visitanteId": 78097,
-       "local": "2º grupo A",
-       "visitante": "CV Madre de Dios",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "local"
-      },
-      {
-       "id": 7251,
-       "fase": "PUESTOS 7-12",
-       "grupo": "GRUPO 3",
-       "fecha": "2026-12-29",
-       "hora": "13:30",
-       "lugar": "POLIDEPORTIVO MUNICIPAL DE MECO",
-       "pista": "1",
-       "localId": 0,
        "visitanteId": 0,
-       "local": "2º grupo A",
-       "visitante": "2º grupo C",
+       "local": "2º grupo 3 (puestos 7-12)",
+       "visitante": "2º grupo 4 (puestos 7-12)",
        "resultado": "",
        "sets": "",
        "aplazado": false,
@@ -2091,123 +2094,31 @@
     },
     {
      "pos": 3,
-     "fase": "PUESTOS 13-18",
-     "grupo": "GRUPO 5",
+     "fase": "PUESTOS FINALES",
+     "grupo": "PUESTOS 11-12",
      "partidos": [
       {
-       "id": 7258,
-       "fase": "PUESTOS 13-18",
-       "grupo": "GRUPO 5",
-       "fecha": "2026-12-29",
-       "hora": "12:00",
-       "lugar": "POLIDEPORTIVO MUNICIPAL DE MECO",
-       "pista": "3",
+       "id": 7281,
+       "fase": "PUESTOS FINALES",
+       "grupo": "PUESTOS 11-12",
+       "fecha": "2026-12-30",
+       "hora": "13:30",
+       "lugar": "CENTRO DEPORTIVO MUNICIPAL VALDELUZ",
+       "pista": "2",
        "localId": 0,
-       "visitanteId": 78694,
-       "local": "3º grupo A",
-       "visitante": "A. D. VOLEIBOL RIVAS B",
+       "visitanteId": 0,
+       "local": "3º grupo 3 (puestos 7-12)",
+       "visitante": "3º grupo 4 (puestos 7-12)",
        "resultado": "",
        "sets": "",
        "aplazado": false,
        "nosotros": "local"
-      },
-      {
-       "id": 7257,
-       "fase": "PUESTOS 13-18",
-       "grupo": "GRUPO 5",
-       "fecha": "2026-12-29",
-       "hora": "16:30",
-       "lugar": "POLIDEPORTIVO MUNICIPAL DE MECO",
-       "pista": "1",
-       "localId": 0,
-       "visitanteId": 0,
-       "local": "3º grupo A",
-       "visitante": "3º grupo C",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "local"
-      }
-     ]
-    },
-    {
-     "pos": 4,
-     "fase": "PUESTOS 19-23",
-     "grupo": "GRUPO 7",
-     "partidos": [
-      {
-       "id": 7266,
-       "fase": "PUESTOS 19-23",
-       "grupo": "GRUPO 7",
-       "fecha": "2026-12-29",
-       "hora": "12:00",
-       "lugar": "POLIDEPORTIVO MUNICIPAL DE MECO",
-       "pista": "1",
-       "localId": 0,
-       "visitanteId": 0,
-       "local": "4º grupo A",
-       "visitante": "4º grupo B",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "local"
-      },
-      {
-       "id": 7269,
-       "fase": "PUESTOS 19-23",
-       "grupo": "GRUPO 7",
-       "fecha": "2026-12-29",
-       "hora": "15:00",
-       "lugar": "POLIDEPORTIVO MUNICIPAL DE MECO",
-       "pista": "1",
-       "localId": 0,
-       "visitanteId": 0,
-       "local": "4º grupo C",
-       "visitante": "4º grupo A",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "visitante"
-      },
-      {
-       "id": 7272,
-       "fase": "PUESTOS 19-23",
-       "grupo": "GRUPO 7",
-       "fecha": "2026-12-29",
-       "hora": "18:00",
-       "lugar": "POLIDEPORTIVO MUNICIPAL DE MECO",
-       "pista": "1",
-       "localId": 0,
-       "visitanteId": 0,
-       "local": "4º grupo A",
-       "visitante": "4º grupo D",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "local"
-      },
-      {
-       "id": 7276,
-       "fase": "PUESTOS 19-23",
-       "grupo": "GRUPO 7",
-       "fecha": "2026-12-29",
-       "hora": "19:30",
-       "lugar": "POLIDEPORTIVO MUNICIPAL DE MECO",
-       "pista": "3",
-       "localId": 77934,
-       "visitanteId": 0,
-       "local": "AD Perales",
-       "visitante": "4º grupo A",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "visitante"
       }
      ]
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T10:21:12.883Z"
+   "visto": "2026-12-28T11:21:08.687Z"
   }
  ]
 }
