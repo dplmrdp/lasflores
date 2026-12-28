@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T20:20:53.867Z",
+ "actualizado": "2026-12-28T21:20:59.750Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -280,7 +280,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T20:20:53.867Z"
+   "visto": "2026-12-28T21:20:59.750Z"
   },
   {
    "fuente": "copa",
@@ -541,7 +541,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T20:20:53.867Z"
+   "visto": "2026-12-28T21:20:59.750Z"
   },
   {
    "fuente": "copa",
@@ -802,7 +802,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T20:20:53.867Z"
+   "visto": "2026-12-28T21:20:59.750Z"
   },
   {
    "fuente": "copa",
@@ -989,7 +989,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T20:20:53.867Z"
+   "visto": "2026-12-28T21:20:59.750Z"
   },
   {
    "fuente": "copa",
@@ -1138,9 +1138,9 @@
      "lugar": "PABELLON MOISES RUIZ",
      "pista": "2",
      "localId": 78749,
-     "visitanteId": 0,
+     "visitanteId": 78250,
      "local": "Las Flores Plaza de España",
-     "visitante": "1º grupo 52 (puestos 1-8)",
+     "visitante": "CLUB VOLEIBOL ALICANTE 2000 AZUL",
      "resultado": "",
      "sets": "",
      "aplazado": false
@@ -1197,7 +1197,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T20:20:53.867Z"
+   "visto": "2026-12-28T21:20:59.750Z"
   },
   {
    "fuente": "copa",
@@ -1424,7 +1424,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T20:20:53.867Z"
+   "visto": "2026-12-28T21:20:59.750Z"
   },
   {
    "fuente": "copa",
@@ -1651,7 +1651,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T20:20:53.867Z"
+   "visto": "2026-12-28T21:20:59.750Z"
   },
   {
    "fuente": "copa",
@@ -1878,7 +1878,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T20:20:53.867Z"
+   "visto": "2026-12-28T21:20:59.750Z"
   }
  ]
 }
