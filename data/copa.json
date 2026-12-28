@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T13:21:16.096Z",
+ "actualizado": "2026-12-28T14:21:22.247Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -280,7 +280,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T13:21:16.096Z"
+   "visto": "2026-12-28T14:21:22.247Z"
   },
   {
    "fuente": "copa",
@@ -541,7 +541,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T13:21:16.096Z"
+   "visto": "2026-12-28T14:21:22.247Z"
   },
   {
    "fuente": "copa",
@@ -802,7 +802,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T13:21:16.096Z"
+   "visto": "2026-12-28T14:21:22.247Z"
   },
   {
    "fuente": "copa",
@@ -989,7 +989,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T13:21:16.096Z"
+   "visto": "2026-12-28T14:21:22.247Z"
   },
   {
    "fuente": "copa",
@@ -1203,7 +1203,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T13:21:16.096Z"
+   "visto": "2026-12-28T14:21:22.247Z"
   },
   {
    "fuente": "copa",
@@ -1327,9 +1327,9 @@
      "fase": "PUESTOS 1-6",
      "grupo": "GRUPO 2",
      "fecha": "2026-12-28",
-     "hora": "20:30",
-     "lugar": "PABELLÓN DE DEPORTES INFANTA CRISTINA",
-     "pista": "2",
+     "hora": "17:30",
+     "lugar": "PABELLON ANTONIO RIVERA",
+     "pista": "1",
      "localId": 78515,
      "visitanteId": 78750,
      "local": "CLUB VOLEIBOL A7",
@@ -1430,7 +1430,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T13:21:16.096Z"
+   "visto": "2026-12-28T14:21:22.247Z"
   },
   {
    "fuente": "copa",
@@ -1452,47 +1452,52 @@
        "pos": 1,
        "nombre": "CV LEGANÉS A",
        "nuestro": false,
-       "pts": 4,
-       "pj": 2,
-       "pg": 2,
+       "pts": 6,
+       "pj": 3,
+       "pg": 3,
        "pp": 0,
-       "sf": 4,
-       "sc": 0
+       "sf": 6,
+       "sc": 1
       },
       {
        "pos": 2,
        "nombre": "Las Flores Arco de la Macarena",
        "nuestro": true,
-       "pts": 4,
-       "pj": 2,
+       "pts": 5,
+       "pj": 3,
        "pg": 2,
-       "pp": 0,
-       "sf": 4,
-       "sc": 0
+       "pp": 1,
+       "sf": 5,
+       "sc": 2
       },
       {
        "pos": 3,
        "nombre": "Metrikamedia EECCVB A",
        "nuestro": false,
-       "pts": 2,
-       "pj": 2,
-       "pg": 0,
+       "pts": 4,
+       "pj": 3,
+       "pg": 1,
        "pp": 2,
-       "sf": 0,
+       "sf": 2,
        "sc": 4
       },
       {
        "pos": 4,
        "nombre": "CV KASALKAS Juvenil Femenino",
        "nuestro": false,
-       "pts": 2,
-       "pj": 2,
+       "pts": 3,
+       "pj": 3,
        "pg": 0,
-       "pp": 2,
+       "pp": 3,
        "sf": 0,
-       "sc": 4
+       "sc": 6
       }
      ]
+    },
+    {
+     "fase": "PUESTOS 7-12",
+     "grupo": "GRUPO 4",
+     "clasificacion": []
     }
    ],
    "partidos": [
@@ -1540,6 +1545,38 @@
      "visitanteId": 78751,
      "local": "CV LEGANÉS A",
      "visitante": "Las Flores Arco de la Macarena",
+     "resultado": "2-1",
+     "sets": "20-25, 25-21, 15-5",
+     "aplazado": false
+    },
+    {
+     "id": 7542,
+     "fase": "PUESTOS 7-12",
+     "grupo": "GRUPO 4",
+     "fecha": "2026-12-29",
+     "hora": "09:00",
+     "lugar": "COLEGIO PÚBLICO EL DONCEL",
+     "pista": "1",
+     "localId": 78751,
+     "visitanteId": 78247,
+     "local": "Las Flores Arco de la Macarena",
+     "visitante": "KASSYA LACIMURGA",
+     "resultado": "",
+     "sets": "",
+     "aplazado": false
+    },
+    {
+     "id": 7541,
+     "fase": "PUESTOS 7-12",
+     "grupo": "GRUPO 4",
+     "fecha": "2026-12-29",
+     "hora": "13:30",
+     "lugar": "POLIDEPORTIVO DON BOSCO SALESIANOS",
+     "pista": "2",
+     "localId": 78751,
+     "visitanteId": 78849,
+     "local": "Las Flores Arco de la Macarena",
+     "visitante": "VOLEI GRAU DE CASTELLON",
      "resultado": "",
      "sets": "",
      "aplazado": false
@@ -1548,195 +1585,69 @@
    "posibles": [
     {
      "pos": 1,
-     "fase": "PUESTOS 1-6",
-     "grupo": "GRUPO 2",
+     "fase": "PUESTOS FINALES",
+     "grupo": "PUESTOS 7-8",
      "partidos": [
       {
-       "id": 7535,
-       "fase": "PUESTOS 1-6",
-       "grupo": "GRUPO 2",
-       "fecha": "2026-12-29",
+       "id": 7570,
+       "fase": "PUESTOS FINALES",
+       "grupo": "PUESTOS 7-8",
+       "fecha": "2026-12-30",
        "hora": "10:30",
-       "lugar": "POLIDEPORTIVO DON BOSCO SALESIANOS",
+       "lugar": "DAVID SANTAMARÍA",
        "pista": "2",
        "localId": 0,
-       "visitanteId": 78943,
-       "local": "1º grupo D",
-       "visitante": "CV VAL D'HEBRON SIGMA",
+       "visitanteId": 0,
+       "local": "1º grupo 3 (puestos 7-12)",
+       "visitante": "1º grupo 4 (puestos 7-12)",
        "resultado": "",
        "sets": "",
        "aplazado": false,
-       "nosotros": "local"
-      },
-      {
-       "id": 7536,
-       "fase": "PUESTOS 1-6",
-       "grupo": "GRUPO 2",
-       "fecha": "2026-12-29",
-       "hora": "19:30",
-       "lugar": "POLIDEPORTIVO DON BOSCO SALESIANOS",
-       "pista": "2",
-       "localId": 0,
-       "visitanteId": 78313,
-       "local": "1º grupo D",
-       "visitante": "VP MADRID AMARILLO A C.E.",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "local"
+       "nosotros": "visitante"
       }
      ]
     },
     {
      "pos": 2,
-     "fase": "PUESTOS 7-12",
-     "grupo": "GRUPO 4",
+     "fase": "PUESTOS FINALES",
+     "grupo": "PUESTOS 9-10",
      "partidos": [
       {
-       "id": 7542,
-       "fase": "PUESTOS 7-12",
-       "grupo": "GRUPO 4",
-       "fecha": "2026-12-29",
+       "id": 7569,
+       "fase": "PUESTOS FINALES",
+       "grupo": "PUESTOS 9-10",
+       "fecha": "2026-12-30",
        "hora": "09:00",
-       "lugar": "COLEGIO PÚBLICO EL DONCEL",
-       "pista": "1",
-       "localId": 0,
-       "visitanteId": 78247,
-       "local": "2º grupo D",
-       "visitante": "KASSYA LACIMURGA",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "local"
-      },
-      {
-       "id": 7541,
-       "fase": "PUESTOS 7-12",
-       "grupo": "GRUPO 4",
-       "fecha": "2026-12-29",
-       "hora": "13:30",
-       "lugar": "POLIDEPORTIVO DON BOSCO SALESIANOS",
+       "lugar": "DAVID SANTAMARÍA",
        "pista": "2",
        "localId": 0,
-       "visitanteId": 78849,
-       "local": "2º grupo D",
-       "visitante": "VOLEI GRAU DE CASTELLON",
+       "visitanteId": 0,
+       "local": "2º grupo 3 (puestos 7-12)",
+       "visitante": "2º grupo 4 (puestos 7-12)",
        "resultado": "",
        "sets": "",
        "aplazado": false,
-       "nosotros": "local"
+       "nosotros": "visitante"
       }
      ]
     },
     {
      "pos": 3,
-     "fase": "PUESTOS 13-18",
-     "grupo": "GRUPO 6",
+     "fase": "PUESTOS FINALES",
+     "grupo": "PUESTOS 11-12",
      "partidos": [
       {
-       "id": 7548,
-       "fase": "PUESTOS 13-18",
-       "grupo": "GRUPO 6",
-       "fecha": "2026-12-29",
+       "id": 7568,
+       "fase": "PUESTOS FINALES",
+       "grupo": "PUESTOS 11-12",
+       "fecha": "2026-12-30",
        "hora": "12:00",
-       "lugar": "COLEGIO PÚBLICO EL DONCEL",
-       "pista": "1",
-       "localId": 0,
-       "visitanteId": 78450,
-       "local": "3º grupo D",
-       "visitante": "CECELL JUVENIL BLAU",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "local"
-      },
-      {
-       "id": 7547,
-       "fase": "PUESTOS 13-18",
-       "grupo": "GRUPO 6",
-       "fecha": "2026-12-29",
-       "hora": "16:30",
-       "lugar": "POLIDEPORTIVO DON BOSCO SALESIANOS",
-       "pista": "2",
-       "localId": 0,
-       "visitanteId": 79019,
-       "local": "3º grupo D",
-       "visitante": "TORREJON UCAM A C.E.",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "local"
-      }
-     ]
-    },
-    {
-     "pos": 4,
-     "fase": "PUESTOS 19-23",
-     "grupo": "GRUPO 7",
-     "partidos": [
-      {
-       "id": 7551,
-       "fase": "PUESTOS 19-23",
-       "grupo": "GRUPO 7",
-       "fecha": "2026-12-29",
-       "hora": "09:00",
-       "lugar": "POLIDEPORTIVO DON BOSCO SALESIANOS",
-       "pista": "2",
-       "localId": 0,
-       "visitanteId": 0,
-       "local": "4º grupo C",
-       "visitante": "4º grupo D",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "visitante"
-      },
-      {
-       "id": 7562,
-       "fase": "PUESTOS 19-23",
-       "grupo": "GRUPO 7",
-       "fecha": "2026-12-29",
-       "hora": "10:30",
-       "lugar": "POLIDEPORTIVO DON BOSCO SALESIANOS",
+       "lugar": "DAVID SANTAMARÍA",
        "pista": "3",
-       "localId": 78080,
-       "visitanteId": 0,
-       "local": "KEVANES VOLEIBOL ANCARES UVa A",
-       "visitante": "4º grupo D",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "visitante"
-      },
-      {
-       "id": 7557,
-       "fase": "PUESTOS 19-23",
-       "grupo": "GRUPO 7",
-       "fecha": "2026-12-29",
-       "hora": "15:00",
-       "lugar": "POLIDEPORTIVO DON BOSCO SALESIANOS",
-       "pista": "2",
        "localId": 0,
-       "visitanteId": 79501,
-       "local": "4º grupo D",
-       "visitante": "CVFUENLABRADA",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "local"
-      },
-      {
-       "id": 7559,
-       "fase": "PUESTOS 19-23",
-       "grupo": "GRUPO 7",
-       "fecha": "2026-12-29",
-       "hora": "18:00",
-       "lugar": "POLIDEPORTIVO DON BOSCO SALESIANOS",
-       "pista": "1",
-       "localId": 77913,
        "visitanteId": 0,
-       "local": "CV Astillero A",
-       "visitante": "4º grupo D",
+       "local": "3º grupo 3 (puestos 7-12)",
+       "visitante": "3º grupo 4 (puestos 7-12)",
        "resultado": "",
        "sets": "",
        "aplazado": false,
@@ -1746,7 +1657,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T13:21:16.096Z"
+   "visto": "2026-12-28T14:21:22.247Z"
   },
   {
    "fuente": "copa",
@@ -1973,7 +1884,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T13:21:16.096Z"
+   "visto": "2026-12-28T14:21:22.247Z"
   }
  ]
 }
