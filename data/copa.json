@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T18:52:21.762Z",
+ "actualizado": "2026-12-28T19:20:53.277Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -280,7 +280,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T18:52:21.762Z"
+   "visto": "2026-12-28T19:20:53.277Z"
   },
   {
    "fuente": "copa",
@@ -541,7 +541,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T18:52:21.762Z"
+   "visto": "2026-12-28T19:20:53.277Z"
   },
   {
    "fuente": "copa",
@@ -802,7 +802,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T18:52:21.762Z"
+   "visto": "2026-12-28T19:20:53.277Z"
   },
   {
    "fuente": "copa",
@@ -989,7 +989,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T18:52:21.762Z"
+   "visto": "2026-12-28T19:20:53.277Z"
   },
   {
    "fuente": "copa",
@@ -1057,6 +1057,11 @@
      "fase": "PUESTOS 1-8",
      "grupo": "51",
      "clasificacion": []
+    },
+    {
+     "fase": "PUESTOS 1-4",
+     "grupo": "66",
+     "clasificacion": []
     }
    ],
    "partidos": [
@@ -1120,6 +1125,22 @@
      "visitanteId": 78749,
      "local": "CLUB VOLEIBOL VALDEFIERRO",
      "visitante": "Las Flores Plaza de España",
+     "resultado": "0-2",
+     "sets": "15-25, 14-25",
+     "aplazado": false
+    },
+    {
+     "id": 5206,
+     "fase": "PUESTOS 1-4",
+     "grupo": "66",
+     "fecha": "2026-12-29",
+     "hora": "14:30",
+     "lugar": "PABELLON MOISES RUIZ",
+     "pista": "2",
+     "localId": 78749,
+     "visitanteId": 0,
+     "local": "Las Flores Plaza de España",
+     "visitante": "1º grupo 52 (puestos 1-8)",
      "resultado": "",
      "sets": "",
      "aplazado": false
@@ -1128,55 +1149,55 @@
    "posibles": [
     {
      "pos": 1,
-     "fase": "PUESTOS 1-4",
-     "grupo": "66",
+     "fase": "FINAL",
+     "grupo": "FINAL",
      "partidos": [
       {
-       "id": 5206,
-       "fase": "PUESTOS 1-4",
-       "grupo": "66",
-       "fecha": "2026-12-29",
-       "hora": "14:30",
-       "lugar": "PABELLON MOISES RUIZ",
-       "pista": "2",
+       "id": 5236,
+       "fase": "FINAL",
+       "grupo": "FINAL",
+       "fecha": "2026-12-30",
+       "hora": "11:30",
+       "lugar": "PABELLÓN DE DEPORTES INFANTA CRISTINA",
+       "pista": "3",
        "localId": 0,
        "visitanteId": 0,
-       "local": "1º grupo 51 (puestos 1-8)",
-       "visitante": "1º grupo 52 (puestos 1-8)",
+       "local": "1º grupo 65 (puestos 1-4)",
+       "visitante": "1º grupo 66 (puestos 1-4)",
        "resultado": "",
        "sets": "",
        "aplazado": false,
-       "nosotros": "local"
+       "nosotros": "visitante"
       }
      ]
     },
     {
      "pos": 2,
-     "fase": "PUESTOS 5-8",
-     "grupo": "68",
+     "fase": "PUESTOS FINALES",
+     "grupo": "PUESTOS 03-04",
      "partidos": [
       {
-       "id": 5208,
-       "fase": "PUESTOS 5-8",
-       "grupo": "68",
-       "fecha": "2026-12-29",
-       "hora": "13:00",
-       "lugar": "PABELLON MOISES RUIZ",
-       "pista": "2",
+       "id": 5235,
+       "fase": "PUESTOS FINALES",
+       "grupo": "PUESTOS 03-04",
+       "fecha": "2026-12-30",
+       "hora": "10:00",
+       "lugar": "PABELLÓN DE DEPORTES INFANTA CRISTINA",
+       "pista": "3",
        "localId": 0,
        "visitanteId": 0,
-       "local": "2º grupo 51 (puestos 1-8)",
-       "visitante": "2º grupo 52 (puestos 1-8)",
+       "local": "2º grupo 65 (puestos 1-4)",
+       "visitante": "2º grupo 66 (puestos 1-4)",
        "resultado": "",
        "sets": "",
        "aplazado": false,
-       "nosotros": "local"
+       "nosotros": "visitante"
       }
      ]
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T18:52:21.762Z"
+   "visto": "2026-12-28T19:20:53.277Z"
   },
   {
    "fuente": "copa",
@@ -1403,7 +1424,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T18:52:21.762Z"
+   "visto": "2026-12-28T19:20:53.277Z"
   },
   {
    "fuente": "copa",
@@ -1523,23 +1544,23 @@
      "aplazado": false
     },
     {
-     "id": 7542,
+     "id": 7541,
      "fase": "PUESTOS 7-12",
      "grupo": "GRUPO 4",
      "fecha": "2026-12-29",
-     "hora": "09:00",
-     "lugar": "COLEGIO PÚBLICO EL DONCEL",
-     "pista": "1",
+     "hora": "10:30",
+     "lugar": "POLIDEPORTIVO DON BOSCO SALESIANOS",
+     "pista": "2",
      "localId": 78751,
-     "visitanteId": 78247,
+     "visitanteId": 78849,
      "local": "Las Flores Arco de la Macarena",
-     "visitante": "KASSYA LACIMURGA",
+     "visitante": "VOLEI GRAU DE CASTELLON",
      "resultado": "",
      "sets": "",
      "aplazado": false
     },
     {
-     "id": 7541,
+     "id": 7542,
      "fase": "PUESTOS 7-12",
      "grupo": "GRUPO 4",
      "fecha": "2026-12-29",
@@ -1547,9 +1568,9 @@
      "lugar": "POLIDEPORTIVO DON BOSCO SALESIANOS",
      "pista": "2",
      "localId": 78751,
-     "visitanteId": 78849,
+     "visitanteId": 78247,
      "local": "Las Flores Arco de la Macarena",
-     "visitante": "VOLEI GRAU DE CASTELLON",
+     "visitante": "KASSYA LACIMURGA",
      "resultado": "",
      "sets": "",
      "aplazado": false
@@ -1566,7 +1587,7 @@
        "fase": "PUESTOS FINALES",
        "grupo": "PUESTOS 7-8",
        "fecha": "2026-12-30",
-       "hora": "10:30",
+       "hora": "12:00",
        "lugar": "DAVID SANTAMARÍA",
        "pista": "2",
        "localId": 0,
@@ -1590,7 +1611,7 @@
        "fase": "PUESTOS FINALES",
        "grupo": "PUESTOS 9-10",
        "fecha": "2026-12-30",
-       "hora": "09:00",
+       "hora": "10:30",
        "lugar": "DAVID SANTAMARÍA",
        "pista": "2",
        "localId": 0,
@@ -1614,7 +1635,7 @@
        "fase": "PUESTOS FINALES",
        "grupo": "PUESTOS 11-12",
        "fecha": "2026-12-30",
-       "hora": "12:00",
+       "hora": "13:30",
        "lugar": "DAVID SANTAMARÍA",
        "pista": "3",
        "localId": 0,
@@ -1630,7 +1651,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T18:52:21.762Z"
+   "visto": "2026-12-28T19:20:53.277Z"
   },
   {
    "fuente": "copa",
@@ -1857,7 +1878,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-28T18:52:21.762Z"
+   "visto": "2026-12-28T19:20:53.277Z"
   }
  ]
 }
