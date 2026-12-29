@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T12:52:32.509Z",
+ "actualizado": "2026-12-29T13:21:11.554Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -100,25 +100,25 @@
       },
       {
        "pos": 2,
-       "nombre": "C.V. L´ILLA GRAU",
-       "nuestro": false,
-       "pts": 1,
+       "nombre": "Las Flores Torre del Oro",
+       "nuestro": true,
+       "pts": 2,
        "pj": 1,
-       "pg": 0,
-       "pp": 1,
-       "sf": 1,
-       "sc": 2
+       "pg": 1,
+       "pp": 0,
+       "sf": 2,
+       "sc": 1
       },
       {
        "pos": 3,
-       "nombre": "Las Flores Torre del Oro",
-       "nuestro": true,
-       "pts": 0,
-       "pj": 0,
+       "nombre": "C.V. L´ILLA GRAU",
+       "nuestro": false,
+       "pts": 2,
+       "pj": 2,
        "pg": 0,
-       "pp": 0,
-       "sf": 0,
-       "sc": 0
+       "pp": 2,
+       "sf": 2,
+       "sc": 4
       }
      ]
     }
@@ -184,8 +184,8 @@
      "visitanteId": 78734,
      "local": "C.V. L´ILLA GRAU",
      "visitante": "Las Flores Torre del Oro",
-     "resultado": "",
-     "sets": "",
+     "resultado": "1-2",
+     "sets": "25-15, 22-25, 10-15",
      "aplazado": false
     },
     {
@@ -280,7 +280,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T12:52:32.509Z"
+   "visto": "2026-12-29T13:21:11.553Z"
   },
   {
    "fuente": "copa",
@@ -541,7 +541,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T12:52:32.509Z"
+   "visto": "2026-12-29T13:21:11.553Z"
   },
   {
    "fuente": "copa",
@@ -802,7 +802,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T12:52:32.509Z"
+   "visto": "2026-12-29T13:21:11.553Z"
   },
   {
    "fuente": "copa",
@@ -951,9 +951,9 @@
      "lugar": "POLIDEPORTIVO BARRIO DE LAS DELICIAS",
      "pista": "1",
      "localId": 78745,
-     "visitanteId": 0,
+     "visitanteId": 78012,
      "local": "Las Flores Alameda de Hércules",
-     "visitante": "1º grupo 32 (puestos 9-16)",
+     "visitante": "OCISA CVC LOGROÑO ROJO",
      "resultado": "",
      "sets": "",
      "aplazado": false
@@ -1010,7 +1010,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T12:52:32.509Z"
+   "visto": "2026-12-29T13:21:11.553Z"
   },
   {
    "fuente": "copa",
@@ -1218,7 +1218,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T12:52:32.509Z"
+   "visto": "2026-12-29T13:21:11.553Z"
   },
   {
    "fuente": "copa",
@@ -1382,9 +1382,9 @@
      "hora": "11:30",
      "lugar": "PALACIO DE LOS JUEGOS MEDITERRÁNEOS",
      "pista": "4",
-     "localId": 0,
+     "localId": 78875,
      "visitanteId": 78750,
-     "local": "2º grupo 1 (puestos 1-6)",
+     "local": "CLUB VOLEIBOL 9X18 LLANES",
      "visitante": "Las Flores Puente de Triana",
      "resultado": "",
      "sets": "",
@@ -1393,7 +1393,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-29T12:52:32.509Z"
+   "visto": "2026-12-29T13:21:11.553Z"
   },
   {
    "fuente": "copa",
@@ -1620,7 +1620,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T12:52:32.509Z"
+   "visto": "2026-12-29T13:21:11.553Z"
   },
   {
    "fuente": "copa",
@@ -1847,7 +1847,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T12:52:32.509Z"
+   "visto": "2026-12-29T13:21:11.553Z"
   }
  ]
 }
