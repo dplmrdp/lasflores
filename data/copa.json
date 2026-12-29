@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T18:52:23.933Z",
+ "actualizado": "2026-12-29T19:20:52.731Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -218,9 +218,9 @@
      "lugar": "SAN ISIDRO",
      "pista": "3",
      "localId": 78734,
-     "visitanteId": 0,
+     "visitanteId": 76814,
      "local": "Las Flores Torre del Oro",
-     "visitante": "2º grupo 2 (puestos 1-6)",
+     "visitante": "Arenal Emevé IF",
      "resultado": "",
      "sets": "",
      "aplazado": false
@@ -228,7 +228,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-29T18:52:23.933Z"
+   "visto": "2026-12-29T19:20:52.730Z"
   },
   {
    "fuente": "copa",
@@ -437,7 +437,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-29T18:52:23.933Z"
+   "visto": "2026-12-29T19:20:52.730Z"
   },
   {
    "fuente": "copa",
@@ -507,6 +507,17 @@
      "clasificacion": [
       {
        "pos": 1,
+       "nombre": "CV DAYA NUEVA",
+       "nuestro": false,
+       "pts": 4,
+       "pj": 2,
+       "pg": 2,
+       "pp": 0,
+       "sf": 4,
+       "sc": 2
+      },
+      {
+       "pos": 2,
        "nombre": "CV X-ELIO VILLENA",
        "nuestro": false,
        "pts": 3,
@@ -517,28 +528,22 @@
        "sc": 2
       },
       {
-       "pos": 2,
-       "nombre": "CV DAYA NUEVA",
-       "nuestro": false,
-       "pts": 2,
-       "pj": 1,
-       "pg": 1,
-       "pp": 0,
-       "sf": 2,
-       "sc": 1
-      },
-      {
        "pos": 3,
        "nombre": "Las Flores Real Alcázar",
        "nuestro": true,
-       "pts": 1,
-       "pj": 1,
+       "pts": 2,
+       "pj": 2,
        "pg": 0,
-       "pp": 1,
-       "sf": 0,
-       "sc": 2
+       "pp": 2,
+       "sf": 1,
+       "sc": 4
       }
      ]
+    },
+    {
+     "fase": "PUESTOS FINALES",
+     "grupo": "PUESTOS 17-18",
+     "clasificacion": []
     }
    ],
    "partidos": [
@@ -618,87 +623,30 @@
      "visitanteId": 78039,
      "local": "Las Flores Real Alcázar",
      "visitante": "CV DAYA NUEVA",
+     "resultado": "1-2",
+     "sets": "15-25, 25-21, 11-15",
+     "aplazado": false
+    },
+    {
+     "id": 5909,
+     "fase": "PUESTOS FINALES",
+     "grupo": "PUESTOS 17-18",
+     "fecha": "2026-12-30",
+     "hora": "10:00",
+     "lugar": "POLIDEPORTIVO BARRIO DE LAS DELICIAS",
+     "pista": "1",
+     "localId": 78773,
+     "visitanteId": 78743,
+     "local": "Agustinas Valladolid",
+     "visitante": "Las Flores Real Alcázar",
      "resultado": "",
      "sets": "",
      "aplazado": false
     }
    ],
-   "posibles": [
-    {
-     "pos": 1,
-     "fase": "PUESTOS FINALES",
-     "grupo": "PUESTOS 13-14",
-     "partidos": [
-      {
-       "id": 5911,
-       "fase": "PUESTOS FINALES",
-       "grupo": "PUESTOS 13-14",
-       "fecha": "2026-12-30",
-       "hora": "10:00",
-       "lugar": "POLIDEPORTIVO BARRIO DE LAS DELICIAS",
-       "pista": "3",
-       "localId": 78137,
-       "visitanteId": 0,
-       "local": "VOLEIBOL EL ESCORIAL",
-       "visitante": "1º grupo 6 (puestos 13-18)",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "visitante"
-      }
-     ]
-    },
-    {
-     "pos": 2,
-     "fase": "PUESTOS FINALES",
-     "grupo": "PUESTOS 15-16",
-     "partidos": [
-      {
-       "id": 5910,
-       "fase": "PUESTOS FINALES",
-       "grupo": "PUESTOS 15-16",
-       "fecha": "2026-12-30",
-       "hora": "10:00",
-       "lugar": "POLIDEPORTIVO BARRIO DE LAS DELICIAS",
-       "pista": "2",
-       "localId": 78067,
-       "visitanteId": 0,
-       "local": "Hukla CV Esplugues Groc",
-       "visitante": "2º grupo 6 (puestos 13-18)",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "visitante"
-      }
-     ]
-    },
-    {
-     "pos": 3,
-     "fase": "PUESTOS FINALES",
-     "grupo": "PUESTOS 17-18",
-     "partidos": [
-      {
-       "id": 5909,
-       "fase": "PUESTOS FINALES",
-       "grupo": "PUESTOS 17-18",
-       "fecha": "2026-12-30",
-       "hora": "10:00",
-       "lugar": "POLIDEPORTIVO BARRIO DE LAS DELICIAS",
-       "pista": "1",
-       "localId": 78773,
-       "visitanteId": 0,
-       "local": "Agustinas Valladolid",
-       "visitante": "3º grupo 6 (puestos 13-18)",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "visitante"
-      }
-     ]
-    }
-   ],
+   "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-29T18:52:23.933Z"
+   "visto": "2026-12-29T19:20:52.730Z"
   },
   {
    "fuente": "copa",
@@ -878,7 +826,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-29T18:52:23.933Z"
+   "visto": "2026-12-29T19:20:52.730Z"
   },
   {
    "fuente": "copa",
@@ -1058,7 +1006,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-29T18:52:23.933Z"
+   "visto": "2026-12-29T19:20:52.730Z"
   },
   {
    "fuente": "copa",
@@ -1233,7 +1181,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-29T18:52:23.933Z"
+   "visto": "2026-12-29T19:20:52.730Z"
   },
   {
    "fuente": "copa",
@@ -1408,7 +1356,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-29T18:52:23.933Z"
+   "visto": "2026-12-29T19:20:52.730Z"
   },
   {
    "fuente": "copa",
@@ -1583,7 +1531,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-29T18:52:23.933Z"
+   "visto": "2026-12-29T19:20:52.730Z"
   }
  ]
 }
