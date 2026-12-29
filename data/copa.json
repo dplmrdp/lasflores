@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T10:21:02.167Z",
+ "actualizado": "2026-12-29T11:21:23.325Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -280,7 +280,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T10:21:02.167Z"
+   "visto": "2026-12-29T11:21:23.325Z"
   },
   {
    "fuente": "copa",
@@ -350,6 +350,17 @@
      "clasificacion": [
       {
        "pos": 1,
+       "nombre": "Las Flores Archivo de Indias",
+       "nuestro": true,
+       "pts": 3,
+       "pj": 2,
+       "pg": 1,
+       "pp": 1,
+       "sf": 2,
+       "sc": 2
+      },
+      {
+       "pos": 2,
        "nombre": "CLUB VOLEIBOL LAS ROZAS A",
        "nuestro": false,
        "pts": 2,
@@ -360,26 +371,15 @@
        "sc": 0
       },
       {
-       "pos": 2,
-       "nombre": "Las Flores Archivo de Indias",
-       "nuestro": true,
+       "pos": 3,
+       "nombre": "CV COLLADO VILLALBA B",
+       "nuestro": false,
        "pts": 1,
        "pj": 1,
        "pg": 0,
        "pp": 1,
        "sf": 0,
        "sc": 2
-      },
-      {
-       "pos": 3,
-       "nombre": "CV COLLADO VILLALBA B",
-       "nuestro": false,
-       "pts": 0,
-       "pj": 0,
-       "pg": 0,
-       "pp": 0,
-       "sf": 0,
-       "sc": 0
       }
      ]
     }
@@ -461,8 +461,8 @@
      "visitanteId": 78740,
      "local": "CV COLLADO VILLALBA B",
      "visitante": "Las Flores Archivo de Indias",
-     "resultado": "",
-     "sets": "",
+     "resultado": "0-2",
+     "sets": "9-25, 15-25",
      "aplazado": false
     }
    ],
@@ -541,7 +541,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T10:21:02.167Z"
+   "visto": "2026-12-29T11:21:23.325Z"
   },
   {
    "fuente": "copa",
@@ -802,7 +802,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T10:21:02.167Z"
+   "visto": "2026-12-29T11:21:23.325Z"
   },
   {
    "fuente": "copa",
@@ -989,7 +989,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T10:21:02.167Z"
+   "visto": "2026-12-29T11:21:23.325Z"
   },
   {
    "fuente": "copa",
@@ -1197,7 +1197,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T10:21:02.167Z"
+   "visto": "2026-12-29T11:21:23.325Z"
   },
   {
    "fuente": "copa",
@@ -1372,7 +1372,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-29T10:21:02.167Z"
+   "visto": "2026-12-29T11:21:23.325Z"
   },
   {
    "fuente": "copa",
@@ -1503,8 +1503,8 @@
      "visitanteId": 78849,
      "local": "Las Flores Arco de la Macarena",
      "visitante": "VOLEI GRAU DE CASTELLON",
-     "resultado": "",
-     "sets": "",
+     "resultado": "0-2",
+     "sets": "13-25, 17-25",
      "aplazado": false
     },
     {
@@ -1599,7 +1599,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T10:21:02.167Z"
+   "visto": "2026-12-29T11:21:23.325Z"
   },
   {
    "fuente": "copa",
@@ -1826,7 +1826,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T10:21:02.167Z"
+   "visto": "2026-12-29T11:21:23.325Z"
   }
  ]
 }
