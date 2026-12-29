@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T12:21:15.203Z",
+ "actualizado": "2026-12-29T12:52:32.509Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -280,7 +280,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T12:21:15.203Z"
+   "visto": "2026-12-29T12:52:32.509Z"
   },
   {
    "fuente": "copa",
@@ -541,7 +541,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T12:21:15.203Z"
+   "visto": "2026-12-29T12:52:32.509Z"
   },
   {
    "fuente": "copa",
@@ -802,7 +802,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T12:21:15.203Z"
+   "visto": "2026-12-29T12:52:32.509Z"
   },
   {
    "fuente": "copa",
@@ -1010,7 +1010,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T12:21:15.203Z"
+   "visto": "2026-12-29T12:52:32.509Z"
   },
   {
    "fuente": "copa",
@@ -1218,7 +1218,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T12:21:15.203Z"
+   "visto": "2026-12-29T12:52:32.509Z"
   },
   {
    "fuente": "copa",
@@ -1393,7 +1393,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-29T12:21:15.203Z"
+   "visto": "2026-12-29T12:52:32.509Z"
   },
   {
    "fuente": "copa",
@@ -1620,7 +1620,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T12:21:15.203Z"
+   "visto": "2026-12-29T12:52:32.509Z"
   },
   {
    "fuente": "copa",
@@ -1847,7 +1847,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T12:21:15.203Z"
+   "visto": "2026-12-29T12:52:32.509Z"
   }
  ]
 }
