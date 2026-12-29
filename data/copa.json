@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T08:21:05.356Z",
+ "actualizado": "2026-12-29T09:21:03.199Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -89,25 +89,25 @@
      "clasificacion": [
       {
        "pos": 1,
-       "nombre": "C.V. L´ILLA GRAU",
+       "nombre": "ACADEMIA VC GRUPO PACC",
        "nuestro": false,
-       "pts": 0,
-       "pj": 0,
-       "pg": 0,
+       "pts": 2,
+       "pj": 1,
+       "pg": 1,
        "pp": 0,
-       "sf": 0,
-       "sc": 0
+       "sf": 2,
+       "sc": 1
       },
       {
        "pos": 2,
-       "nombre": "ACADEMIA VC GRUPO PACC",
+       "nombre": "C.V. L´ILLA GRAU",
        "nuestro": false,
-       "pts": 0,
-       "pj": 0,
+       "pts": 1,
+       "pj": 1,
        "pg": 0,
-       "pp": 0,
-       "sf": 0,
-       "sc": 0
+       "pp": 1,
+       "sf": 1,
+       "sc": 2
       },
       {
        "pos": 3,
@@ -280,7 +280,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T08:21:05.356Z"
+   "visto": "2026-12-29T09:21:03.199Z"
   },
   {
    "fuente": "copa",
@@ -350,29 +350,29 @@
      "clasificacion": [
       {
        "pos": 1,
-       "nombre": "CV COLLADO VILLALBA B",
+       "nombre": "CLUB VOLEIBOL LAS ROZAS A",
        "nuestro": false,
-       "pts": 0,
-       "pj": 0,
-       "pg": 0,
+       "pts": 2,
+       "pj": 1,
+       "pg": 1,
        "pp": 0,
-       "sf": 0,
+       "sf": 2,
        "sc": 0
       },
       {
        "pos": 2,
        "nombre": "Las Flores Archivo de Indias",
        "nuestro": true,
-       "pts": 0,
-       "pj": 0,
+       "pts": 1,
+       "pj": 1,
        "pg": 0,
-       "pp": 0,
+       "pp": 1,
        "sf": 0,
-       "sc": 0
+       "sc": 2
       },
       {
        "pos": 3,
-       "nombre": "CLUB VOLEIBOL LAS ROZAS A",
+       "nombre": "CV COLLADO VILLALBA B",
        "nuestro": false,
        "pts": 0,
        "pj": 0,
@@ -445,8 +445,8 @@
      "visitanteId": 78740,
      "local": "CLUB VOLEIBOL LAS ROZAS A",
      "visitante": "Las Flores Archivo de Indias",
-     "resultado": "",
-     "sets": "",
+     "resultado": "2-0",
+     "sets": "25-12, 25-23",
      "aplazado": false
     },
     {
@@ -541,7 +541,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T08:21:05.356Z"
+   "visto": "2026-12-29T09:21:03.199Z"
   },
   {
    "fuente": "copa",
@@ -802,7 +802,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T08:21:05.356Z"
+   "visto": "2026-12-29T09:21:03.199Z"
   },
   {
    "fuente": "copa",
@@ -989,7 +989,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T08:21:05.356Z"
+   "visto": "2026-12-29T09:21:03.199Z"
   },
   {
    "fuente": "copa",
@@ -1197,7 +1197,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T08:21:05.356Z"
+   "visto": "2026-12-29T09:21:03.199Z"
   },
   {
    "fuente": "copa",
@@ -1264,6 +1264,11 @@
     {
      "fase": "PUESTOS 1-6",
      "grupo": "GRUPO 2",
+     "clasificacion": []
+    },
+    {
+     "fase": "PUESTOS FINALES",
+     "grupo": "PUESTOS 3-4",
      "clasificacion": []
     }
    ],
@@ -1344,87 +1349,30 @@
      "visitanteId": 78750,
      "local": "CLUB VOLEIBOL ALICANTE 2000 BLANCO",
      "visitante": "Las Flores Puente de Triana",
+     "resultado": "0-2",
+     "sets": "16-25, 14-25",
+     "aplazado": false
+    },
+    {
+     "id": 8203,
+     "fase": "PUESTOS FINALES",
+     "grupo": "PUESTOS 3-4",
+     "fecha": "2026-12-30",
+     "hora": "11:30",
+     "lugar": "PALACIO DE LOS JUEGOS MEDITERRÁNEOS",
+     "pista": "4",
+     "localId": 0,
+     "visitanteId": 78750,
+     "local": "2º grupo 1 (puestos 1-6)",
+     "visitante": "Las Flores Puente de Triana",
      "resultado": "",
      "sets": "",
      "aplazado": false
     }
    ],
-   "posibles": [
-    {
-     "pos": 1,
-     "fase": "FINAL",
-     "grupo": "FINAL",
-     "partidos": [
-      {
-       "id": 8204,
-       "fase": "FINAL",
-       "grupo": "FINAL",
-       "fecha": "2026-12-30",
-       "hora": "13:00",
-       "lugar": "PALACIO DE LOS JUEGOS MEDITERRÁNEOS",
-       "pista": "4",
-       "localId": 0,
-       "visitanteId": 0,
-       "local": "1º grupo 1 (puestos 1-6)",
-       "visitante": "1º grupo 2 (puestos 1-6)",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "visitante"
-      }
-     ]
-    },
-    {
-     "pos": 2,
-     "fase": "PUESTOS FINALES",
-     "grupo": "PUESTOS 3-4",
-     "partidos": [
-      {
-       "id": 8203,
-       "fase": "PUESTOS FINALES",
-       "grupo": "PUESTOS 3-4",
-       "fecha": "2026-12-30",
-       "hora": "11:30",
-       "lugar": "PALACIO DE LOS JUEGOS MEDITERRÁNEOS",
-       "pista": "4",
-       "localId": 0,
-       "visitanteId": 0,
-       "local": "2º grupo 1 (puestos 1-6)",
-       "visitante": "2º grupo 2 (puestos 1-6)",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "visitante"
-      }
-     ]
-    },
-    {
-     "pos": 3,
-     "fase": "PUESTOS FINALES",
-     "grupo": "PUESTOS 5-6",
-     "partidos": [
-      {
-       "id": 8202,
-       "fase": "PUESTOS FINALES",
-       "grupo": "PUESTOS 5-6",
-       "fecha": "2026-12-30",
-       "hora": "10:00",
-       "lugar": "PALACIO DE LOS JUEGOS MEDITERRÁNEOS",
-       "pista": "4",
-       "localId": 0,
-       "visitanteId": 0,
-       "local": "3º grupo 1 (puestos 1-6)",
-       "visitante": "3º grupo 2 (puestos 1-6)",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "visitante"
-      }
-     ]
-    }
-   ],
+   "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-29T08:21:05.356Z"
+   "visto": "2026-12-29T09:21:03.199Z"
   },
   {
    "fuente": "copa",
@@ -1651,7 +1599,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T08:21:05.356Z"
+   "visto": "2026-12-29T09:21:03.199Z"
   },
   {
    "fuente": "copa",
@@ -1878,7 +1826,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T08:21:05.356Z"
+   "visto": "2026-12-29T09:21:03.199Z"
   }
  ]
 }
