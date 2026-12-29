@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T17:21:01.412Z",
+ "actualizado": "2026-12-29T18:20:55.713Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -91,23 +91,23 @@
        "pos": 1,
        "nombre": "ACADEMIA VC GRUPO PACC",
        "nuestro": false,
-       "pts": 2,
-       "pj": 1,
-       "pg": 1,
+       "pts": 4,
+       "pj": 2,
+       "pg": 2,
        "pp": 0,
-       "sf": 2,
+       "sf": 4,
        "sc": 1
       },
       {
        "pos": 2,
        "nombre": "Las Flores Torre del Oro",
        "nuestro": true,
-       "pts": 2,
-       "pj": 1,
+       "pts": 3,
+       "pj": 2,
        "pg": 1,
-       "pp": 0,
+       "pp": 1,
        "sf": 2,
-       "sc": 1
+       "sc": 3
       },
       {
        "pos": 3,
@@ -121,6 +121,11 @@
        "sc": 4
       }
      ]
+    },
+    {
+     "fase": "PUESTOS FINALES",
+     "grupo": "PUESTOS 3-4",
+     "clasificacion": []
     }
    ],
    "partidos": [
@@ -200,87 +205,30 @@
      "visitanteId": 78038,
      "local": "Las Flores Torre del Oro",
      "visitante": "ACADEMIA VC GRUPO PACC",
+     "resultado": "0-2",
+     "sets": "25-27, 19-25",
+     "aplazado": false
+    },
+    {
+     "id": 5724,
+     "fase": "PUESTOS FINALES",
+     "grupo": "PUESTOS 3-4",
+     "fecha": "2026-12-30",
+     "hora": "10:00",
+     "lugar": "SAN ISIDRO",
+     "pista": "3",
+     "localId": 78734,
+     "visitanteId": 0,
+     "local": "Las Flores Torre del Oro",
+     "visitante": "2º grupo 2 (puestos 1-6)",
      "resultado": "",
      "sets": "",
      "aplazado": false
     }
    ],
-   "posibles": [
-    {
-     "pos": 1,
-     "fase": "FINAL",
-     "grupo": "FINAL",
-     "partidos": [
-      {
-       "id": 5725,
-       "fase": "FINAL",
-       "grupo": "FINAL",
-       "fecha": "2026-12-30",
-       "hora": "10:00",
-       "lugar": "SAN ISIDRO",
-       "pista": "1",
-       "localId": 0,
-       "visitanteId": 0,
-       "local": "1º grupo 1 (puestos 1-6)",
-       "visitante": "1º grupo 2 (puestos 1-6)",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "local"
-      }
-     ]
-    },
-    {
-     "pos": 2,
-     "fase": "PUESTOS FINALES",
-     "grupo": "PUESTOS 3-4",
-     "partidos": [
-      {
-       "id": 5724,
-       "fase": "PUESTOS FINALES",
-       "grupo": "PUESTOS 3-4",
-       "fecha": "2026-12-30",
-       "hora": "10:00",
-       "lugar": "SAN ISIDRO",
-       "pista": "3",
-       "localId": 0,
-       "visitanteId": 0,
-       "local": "2º grupo 1 (puestos 1-6)",
-       "visitante": "2º grupo 2 (puestos 1-6)",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "local"
-      }
-     ]
-    },
-    {
-     "pos": 3,
-     "fase": "PUESTOS FINALES",
-     "grupo": "PUESTOS 5-6",
-     "partidos": [
-      {
-       "id": 5723,
-       "fase": "PUESTOS FINALES",
-       "grupo": "PUESTOS 5-6",
-       "fecha": "2026-12-30",
-       "hora": "13:00",
-       "lugar": "SAN ISIDRO",
-       "pista": "1",
-       "localId": 0,
-       "visitanteId": 0,
-       "local": "3º grupo 1 (puestos 1-6)",
-       "visitante": "3º grupo 2 (puestos 1-6)",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "local"
-      }
-     ]
-    }
-   ],
+   "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-29T17:21:01.412Z"
+   "visto": "2026-12-29T18:20:55.713Z"
   },
   {
    "fuente": "copa",
@@ -479,9 +427,9 @@
      "lugar": "POLIDEPORTIVO BARRIO DE LAS DELICIAS",
      "pista": "2",
      "localId": 78740,
-     "visitanteId": 0,
+     "visitanteId": 78036,
      "local": "Las Flores Archivo de Indias",
-     "visitante": "2º grupo 4 (puestos 7-12)",
+     "visitante": "INTERVOLEY FUENLABRADA",
      "resultado": "",
      "sets": "",
      "aplazado": false
@@ -489,7 +437,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-29T17:21:01.412Z"
+   "visto": "2026-12-29T18:20:55.713Z"
   },
   {
    "fuente": "copa",
@@ -689,9 +637,9 @@
        "hora": "10:00",
        "lugar": "POLIDEPORTIVO BARRIO DE LAS DELICIAS",
        "pista": "3",
-       "localId": 0,
+       "localId": 78137,
        "visitanteId": 0,
-       "local": "1º grupo 5 (puestos 13-18)",
+       "local": "VOLEIBOL EL ESCORIAL",
        "visitante": "1º grupo 6 (puestos 13-18)",
        "resultado": "",
        "sets": "",
@@ -713,9 +661,9 @@
        "hora": "10:00",
        "lugar": "POLIDEPORTIVO BARRIO DE LAS DELICIAS",
        "pista": "2",
-       "localId": 0,
+       "localId": 78067,
        "visitanteId": 0,
-       "local": "2º grupo 5 (puestos 13-18)",
+       "local": "Hukla CV Esplugues Groc",
        "visitante": "2º grupo 6 (puestos 13-18)",
        "resultado": "",
        "sets": "",
@@ -737,9 +685,9 @@
        "hora": "10:00",
        "lugar": "POLIDEPORTIVO BARRIO DE LAS DELICIAS",
        "pista": "1",
-       "localId": 0,
+       "localId": 78773,
        "visitanteId": 0,
-       "local": "3º grupo 5 (puestos 13-18)",
+       "local": "Agustinas Valladolid",
        "visitante": "3º grupo 6 (puestos 13-18)",
        "resultado": "",
        "sets": "",
@@ -750,7 +698,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T17:21:01.412Z"
+   "visto": "2026-12-29T18:20:55.713Z"
   },
   {
    "fuente": "copa",
@@ -822,6 +770,11 @@
     {
      "fase": "PUESTOS 9-12",
      "grupo": "37",
+     "clasificacion": []
+    },
+    {
+     "fase": "PUESTOS FINALES",
+     "grupo": "PUESTOS 09-10",
      "clasificacion": []
     }
    ],
@@ -902,63 +855,30 @@
      "visitanteId": 78012,
      "local": "Las Flores Alameda de Hércules",
      "visitante": "OCISA CVC LOGROÑO ROJO",
+     "resultado": "2-1",
+     "sets": "19-25, 25-11, 15-5",
+     "aplazado": false
+    },
+    {
+     "id": 4643,
+     "fase": "PUESTOS FINALES",
+     "grupo": "PUESTOS 09-10",
+     "fecha": "2026-12-30",
+     "hora": "11:30",
+     "lugar": "RONDILLA",
+     "pista": "2",
+     "localId": 78745,
+     "visitanteId": 78514,
+     "local": "Las Flores Alameda de Hércules",
+     "visitante": "VOLEIBOL A7",
      "resultado": "",
      "sets": "",
      "aplazado": false
     }
    ],
-   "posibles": [
-    {
-     "pos": 1,
-     "fase": "PUESTOS FINALES",
-     "grupo": "PUESTOS 09-10",
-     "partidos": [
-      {
-       "id": 4643,
-       "fase": "PUESTOS FINALES",
-       "grupo": "PUESTOS 09-10",
-       "fecha": "2026-12-30",
-       "hora": "11:30",
-       "lugar": "RONDILLA",
-       "pista": "2",
-       "localId": 0,
-       "visitanteId": 0,
-       "local": "1º grupo 37 (puestos 9-12)",
-       "visitante": "1º grupo 38 (puestos 9-12)",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "local"
-      }
-     ]
-    },
-    {
-     "pos": 2,
-     "fase": "PUESTOS FINALES",
-     "grupo": "PUESTOS 11-12",
-     "partidos": [
-      {
-       "id": 4642,
-       "fase": "PUESTOS FINALES",
-       "grupo": "PUESTOS 11-12",
-       "fecha": "2026-12-30",
-       "hora": "11:30",
-       "lugar": "RONDILLA",
-       "pista": "1",
-       "localId": 0,
-       "visitanteId": 0,
-       "local": "2º grupo 37 (puestos 9-12)",
-       "visitante": "2º grupo 38 (puestos 9-12)",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "local"
-      }
-     ]
-    }
-   ],
+   "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-29T17:21:01.412Z"
+   "visto": "2026-12-29T18:20:55.713Z"
   },
   {
    "fuente": "copa",
@@ -1138,7 +1058,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-29T17:21:01.412Z"
+   "visto": "2026-12-29T18:20:55.713Z"
   },
   {
    "fuente": "copa",
@@ -1313,7 +1233,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-29T17:21:01.412Z"
+   "visto": "2026-12-29T18:20:55.713Z"
   },
   {
    "fuente": "copa",
@@ -1380,6 +1300,11 @@
     {
      "fase": "PUESTOS 7-12",
      "grupo": "GRUPO 4",
+     "clasificacion": []
+    },
+    {
+     "fase": "PUESTOS FINALES",
+     "grupo": "PUESTOS 11-12",
      "clasificacion": []
     }
    ],
@@ -1463,84 +1388,27 @@
      "resultado": "0-2",
      "sets": "18-25, 18-25",
      "aplazado": false
-    }
-   ],
-   "posibles": [
-    {
-     "pos": 1,
-     "fase": "PUESTOS FINALES",
-     "grupo": "PUESTOS 7-8",
-     "partidos": [
-      {
-       "id": 7570,
-       "fase": "PUESTOS FINALES",
-       "grupo": "PUESTOS 7-8",
-       "fecha": "2026-12-30",
-       "hora": "12:00",
-       "lugar": "DAVID SANTAMARÍA",
-       "pista": "2",
-       "localId": 78538,
-       "visitanteId": 0,
-       "local": "VOLEI VILASSAR",
-       "visitante": "1º grupo 4 (puestos 7-12)",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "visitante"
-      }
-     ]
     },
     {
-     "pos": 2,
-     "fase": "PUESTOS FINALES",
-     "grupo": "PUESTOS 9-10",
-     "partidos": [
-      {
-       "id": 7569,
-       "fase": "PUESTOS FINALES",
-       "grupo": "PUESTOS 9-10",
-       "fecha": "2026-12-30",
-       "hora": "10:30",
-       "lugar": "DAVID SANTAMARÍA",
-       "pista": "2",
-       "localId": 78851,
-       "visitanteId": 0,
-       "local": "Vallbona Protegim Juvenil A",
-       "visitante": "2º grupo 4 (puestos 7-12)",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "visitante"
-      }
-     ]
-    },
-    {
-     "pos": 3,
+     "id": 7568,
      "fase": "PUESTOS FINALES",
      "grupo": "PUESTOS 11-12",
-     "partidos": [
-      {
-       "id": 7568,
-       "fase": "PUESTOS FINALES",
-       "grupo": "PUESTOS 11-12",
-       "fecha": "2026-12-30",
-       "hora": "13:30",
-       "lugar": "DAVID SANTAMARÍA",
-       "pista": "3",
-       "localId": 78733,
-       "visitanteId": 0,
-       "local": "CVB Barça A",
-       "visitante": "3º grupo 4 (puestos 7-12)",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "visitante"
-      }
-     ]
+     "fecha": "2026-12-30",
+     "hora": "13:30",
+     "lugar": "DAVID SANTAMARÍA",
+     "pista": "3",
+     "localId": 78733,
+     "visitanteId": 78751,
+     "local": "CVB Barça A",
+     "visitante": "Las Flores Arco de la Macarena",
+     "resultado": "",
+     "sets": "",
+     "aplazado": false
     }
    ],
+   "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-29T17:21:01.412Z"
+   "visto": "2026-12-29T18:20:55.713Z"
   },
   {
    "fuente": "copa",
@@ -1607,6 +1475,11 @@
     {
      "fase": "PUESTOS 7-12",
      "grupo": "GRUPO 3",
+     "clasificacion": []
+    },
+    {
+     "fase": "PUESTOS FINALES",
+     "grupo": "PUESTOS 7-8",
      "clasificacion": []
     }
    ],
@@ -1690,84 +1563,27 @@
      "resultado": "2-1",
      "sets": "32-34, 25-15, 15-10",
      "aplazado": false
-    }
-   ],
-   "posibles": [
+    },
     {
-     "pos": 1,
+     "id": 7283,
      "fase": "PUESTOS FINALES",
      "grupo": "PUESTOS 7-8",
-     "partidos": [
-      {
-       "id": 7283,
-       "fase": "PUESTOS FINALES",
-       "grupo": "PUESTOS 7-8",
-       "fecha": "2026-12-30",
-       "hora": "10:30",
-       "lugar": "CENTRO DEPORTIVO MUNICIPAL VALDELUZ",
-       "pista": "3",
-       "localId": 0,
-       "visitanteId": 0,
-       "local": "1º grupo 3 (puestos 7-12)",
-       "visitante": "1º grupo 4 (puestos 7-12)",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "local"
-      }
-     ]
-    },
-    {
-     "pos": 2,
-     "fase": "PUESTOS FINALES",
-     "grupo": "PUESTOS 9-10",
-     "partidos": [
-      {
-       "id": 7282,
-       "fase": "PUESTOS FINALES",
-       "grupo": "PUESTOS 9-10",
-       "fecha": "2026-12-30",
-       "hora": "09:00",
-       "lugar": "CENTRO DEPORTIVO MUNICIPAL VALDELUZ",
-       "pista": "3",
-       "localId": 0,
-       "visitanteId": 0,
-       "local": "2º grupo 3 (puestos 7-12)",
-       "visitante": "2º grupo 4 (puestos 7-12)",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "local"
-      }
-     ]
-    },
-    {
-     "pos": 3,
-     "fase": "PUESTOS FINALES",
-     "grupo": "PUESTOS 11-12",
-     "partidos": [
-      {
-       "id": 7281,
-       "fase": "PUESTOS FINALES",
-       "grupo": "PUESTOS 11-12",
-       "fecha": "2026-12-30",
-       "hora": "13:30",
-       "lugar": "CENTRO DEPORTIVO MUNICIPAL VALDELUZ",
-       "pista": "2",
-       "localId": 0,
-       "visitanteId": 0,
-       "local": "3º grupo 3 (puestos 7-12)",
-       "visitante": "3º grupo 4 (puestos 7-12)",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "local"
-      }
-     ]
+     "fecha": "2026-12-30",
+     "hora": "10:30",
+     "lugar": "CENTRO DEPORTIVO MUNICIPAL VALDELUZ",
+     "pista": "3",
+     "localId": 78754,
+     "visitanteId": 78786,
+     "local": "Las Flores Giralda",
+     "visitante": "VP MADRID AMARILLO A C.E.",
+     "resultado": "",
+     "sets": "",
+     "aplazado": false
     }
    ],
+   "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-29T17:21:01.412Z"
+   "visto": "2026-12-29T18:20:55.713Z"
   }
  ]
 }
