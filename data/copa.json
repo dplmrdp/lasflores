@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T11:21:23.325Z",
+ "actualizado": "2026-12-29T12:21:15.203Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -280,7 +280,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T11:21:23.325Z"
+   "visto": "2026-12-29T12:21:15.203Z"
   },
   {
    "fuente": "copa",
@@ -541,7 +541,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T11:21:23.325Z"
+   "visto": "2026-12-29T12:21:15.203Z"
   },
   {
    "fuente": "copa",
@@ -613,28 +613,28 @@
        "pos": 1,
        "nombre": "CV DAYA NUEVA",
        "nuestro": false,
-       "pts": 0,
-       "pj": 0,
-       "pg": 0,
+       "pts": 2,
+       "pj": 1,
+       "pg": 1,
        "pp": 0,
-       "sf": 0,
-       "sc": 0
+       "sf": 2,
+       "sc": 1
       },
       {
        "pos": 2,
-       "nombre": "Las Flores Real Alcázar",
-       "nuestro": true,
-       "pts": 0,
-       "pj": 0,
+       "nombre": "CV X-ELIO VILLENA",
+       "nuestro": false,
+       "pts": 1,
+       "pj": 1,
        "pg": 0,
-       "pp": 0,
-       "sf": 0,
-       "sc": 0
+       "pp": 1,
+       "sf": 1,
+       "sc": 2
       },
       {
        "pos": 3,
-       "nombre": "CV X-ELIO VILLENA",
-       "nuestro": false,
+       "nombre": "Las Flores Real Alcázar",
+       "nuestro": true,
        "pts": 0,
        "pj": 0,
        "pg": 0,
@@ -802,7 +802,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T11:21:23.325Z"
+   "visto": "2026-12-29T12:21:15.203Z"
   },
   {
    "fuente": "copa",
@@ -870,6 +870,11 @@
      "fase": "PUESTOS 9-16",
      "grupo": "29",
      "clasificacion": []
+    },
+    {
+     "fase": "PUESTOS 9-12",
+     "grupo": "37",
+     "clasificacion": []
     }
    ],
    "partidos": [
@@ -933,6 +938,22 @@
      "visitanteId": 78334,
      "local": "Las Flores Alameda de Hércules",
      "visitante": "VP MADRID BLANCO C C.E.",
+     "resultado": "2-0",
+     "sets": "27-25, 25-20",
+     "aplazado": false
+    },
+    {
+     "id": 4636,
+     "fase": "PUESTOS 9-12",
+     "grupo": "37",
+     "fecha": "2026-12-29",
+     "hora": "17:30",
+     "lugar": "POLIDEPORTIVO BARRIO DE LAS DELICIAS",
+     "pista": "1",
+     "localId": 78745,
+     "visitanteId": 0,
+     "local": "Las Flores Alameda de Hércules",
+     "visitante": "1º grupo 32 (puestos 9-16)",
      "resultado": "",
      "sets": "",
      "aplazado": false
@@ -941,21 +962,21 @@
    "posibles": [
     {
      "pos": 1,
-     "fase": "PUESTOS 9-12",
-     "grupo": "37",
+     "fase": "PUESTOS FINALES",
+     "grupo": "PUESTOS 09-10",
      "partidos": [
       {
-       "id": 4636,
-       "fase": "PUESTOS 9-12",
-       "grupo": "37",
-       "fecha": "2026-12-29",
-       "hora": "17:30",
-       "lugar": "POLIDEPORTIVO BARRIO DE LAS DELICIAS",
-       "pista": "1",
+       "id": 4643,
+       "fase": "PUESTOS FINALES",
+       "grupo": "PUESTOS 09-10",
+       "fecha": "2026-12-30",
+       "hora": "11:30",
+       "lugar": "RONDILLA",
+       "pista": "2",
        "localId": 0,
        "visitanteId": 0,
-       "local": "1º grupo 29 (puestos 9-16)",
-       "visitante": "1º grupo 32 (puestos 9-16)",
+       "local": "1º grupo 37 (puestos 9-12)",
+       "visitante": "1º grupo 38 (puestos 9-12)",
        "resultado": "",
        "sets": "",
        "aplazado": false,
@@ -965,21 +986,21 @@
     },
     {
      "pos": 2,
-     "fase": "PUESTOS 13-16",
-     "grupo": "39",
+     "fase": "PUESTOS FINALES",
+     "grupo": "PUESTOS 11-12",
      "partidos": [
       {
-       "id": 4638,
-       "fase": "PUESTOS 13-16",
-       "grupo": "39",
-       "fecha": "2026-12-29",
-       "hora": "19:00",
-       "lugar": "POLIDEPORTIVO BARRIO DE LAS DELICIAS",
+       "id": 4642,
+       "fase": "PUESTOS FINALES",
+       "grupo": "PUESTOS 11-12",
+       "fecha": "2026-12-30",
+       "hora": "11:30",
+       "lugar": "RONDILLA",
        "pista": "1",
        "localId": 0,
        "visitanteId": 0,
-       "local": "2º grupo 29 (puestos 9-16)",
-       "visitante": "2º grupo 32 (puestos 9-16)",
+       "local": "2º grupo 37 (puestos 9-12)",
+       "visitante": "2º grupo 38 (puestos 9-12)",
        "resultado": "",
        "sets": "",
        "aplazado": false,
@@ -989,7 +1010,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T11:21:23.325Z"
+   "visto": "2026-12-29T12:21:15.203Z"
   },
   {
    "fuente": "copa",
@@ -1197,7 +1218,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T11:21:23.325Z"
+   "visto": "2026-12-29T12:21:15.203Z"
   },
   {
    "fuente": "copa",
@@ -1372,7 +1393,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-29T11:21:23.325Z"
+   "visto": "2026-12-29T12:21:15.203Z"
   },
   {
    "fuente": "copa",
@@ -1599,7 +1620,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T11:21:23.325Z"
+   "visto": "2026-12-29T12:21:15.203Z"
   },
   {
    "fuente": "copa",
@@ -1730,8 +1751,8 @@
      "visitanteId": 78497,
      "local": "Las Flores Giralda",
      "visitante": "CV BULLDOGS A",
-     "resultado": "",
-     "sets": "",
+     "resultado": "2-0",
+     "sets": "27-25, 25-23",
      "aplazado": false
     },
     {
@@ -1826,7 +1847,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T11:21:23.325Z"
+   "visto": "2026-12-29T12:21:15.203Z"
   }
  ]
 }
