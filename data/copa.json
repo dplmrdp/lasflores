@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T15:21:10.445Z",
+ "actualizado": "2026-12-29T15:28:57.454Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -280,7 +280,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T15:21:10.445Z"
+   "visto": "2026-12-29T15:28:57.454Z"
   },
   {
    "fuente": "copa",
@@ -541,7 +541,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T15:21:10.445Z"
+   "visto": "2026-12-29T15:28:57.454Z"
   },
   {
    "fuente": "copa",
@@ -802,7 +802,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T15:21:10.445Z"
+   "visto": "2026-12-29T15:28:57.454Z"
   },
   {
    "fuente": "copa",
@@ -1010,7 +1010,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T15:21:10.445Z"
+   "visto": "2026-12-29T15:28:57.454Z"
   },
   {
    "fuente": "copa",
@@ -1190,7 +1190,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-29T15:21:10.445Z"
+   "visto": "2026-12-29T15:28:57.454Z"
   },
   {
    "fuente": "copa",
@@ -1365,7 +1365,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-29T15:21:10.445Z"
+   "visto": "2026-12-29T15:28:57.454Z"
   },
   {
    "fuente": "copa",
@@ -1592,7 +1592,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T15:21:10.445Z"
+   "visto": "2026-12-29T15:28:57.454Z"
   },
   {
    "fuente": "copa",
@@ -1739,8 +1739,8 @@
      "visitanteId": 78097,
      "local": "Las Flores Giralda",
      "visitante": "CV Madre de Dios",
-     "resultado": "",
-     "sets": "",
+     "resultado": "2-1",
+     "sets": "32-34, 25-15, 15-10",
      "aplazado": false
     }
    ],
@@ -1819,7 +1819,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T15:21:10.445Z"
+   "visto": "2026-12-29T15:28:57.454Z"
   }
  ]
 }
