@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T14:21:12.048Z",
+ "actualizado": "2026-12-29T15:21:10.445Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -280,7 +280,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T14:21:12.048Z"
+   "visto": "2026-12-29T15:21:10.445Z"
   },
   {
    "fuente": "copa",
@@ -541,7 +541,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T14:21:12.048Z"
+   "visto": "2026-12-29T15:21:10.445Z"
   },
   {
    "fuente": "copa",
@@ -611,6 +611,17 @@
      "clasificacion": [
       {
        "pos": 1,
+       "nombre": "CV X-ELIO VILLENA",
+       "nuestro": false,
+       "pts": 3,
+       "pj": 2,
+       "pg": 1,
+       "pp": 1,
+       "sf": 3,
+       "sc": 2
+      },
+      {
+       "pos": 2,
        "nombre": "CV DAYA NUEVA",
        "nuestro": false,
        "pts": 2,
@@ -621,26 +632,15 @@
        "sc": 1
       },
       {
-       "pos": 2,
-       "nombre": "CV X-ELIO VILLENA",
-       "nuestro": false,
+       "pos": 3,
+       "nombre": "Las Flores Real Alcázar",
+       "nuestro": true,
        "pts": 1,
        "pj": 1,
        "pg": 0,
        "pp": 1,
-       "sf": 1,
-       "sc": 2
-      },
-      {
-       "pos": 3,
-       "nombre": "Las Flores Real Alcázar",
-       "nuestro": true,
-       "pts": 0,
-       "pj": 0,
-       "pg": 0,
-       "pp": 0,
        "sf": 0,
-       "sc": 0
+       "sc": 2
       }
      ]
     }
@@ -706,8 +706,8 @@
      "visitanteId": 78119,
      "local": "Las Flores Real Alcázar",
      "visitante": "CV X-ELIO VILLENA",
-     "resultado": "",
-     "sets": "",
+     "resultado": "0-2",
+     "sets": "21-25, 22-25",
      "aplazado": false
     },
     {
@@ -802,7 +802,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T14:21:12.048Z"
+   "visto": "2026-12-29T15:21:10.445Z"
   },
   {
    "fuente": "copa",
@@ -1010,7 +1010,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T14:21:12.048Z"
+   "visto": "2026-12-29T15:21:10.445Z"
   },
   {
    "fuente": "copa",
@@ -1082,6 +1082,11 @@
     {
      "fase": "PUESTOS 1-4",
      "grupo": "66",
+     "clasificacion": []
+    },
+    {
+     "fase": "PUESTOS FINALES",
+     "grupo": "PUESTOS 03-04",
      "clasificacion": []
     }
    ],
@@ -1162,63 +1167,30 @@
      "visitanteId": 78250,
      "local": "Las Flores Plaza de España",
      "visitante": "CLUB VOLEIBOL ALICANTE 2000 AZUL",
+     "resultado": "0-2",
+     "sets": "20-25, 25-27",
+     "aplazado": false
+    },
+    {
+     "id": 5235,
+     "fase": "PUESTOS FINALES",
+     "grupo": "PUESTOS 03-04",
+     "fecha": "2026-12-30",
+     "hora": "10:00",
+     "lugar": "PABELLÓN DE DEPORTES INFANTA CRISTINA",
+     "pista": "3",
+     "localId": 78726,
+     "visitanteId": 78749,
+     "local": "CDC ESCOLAPIOS GRANADA",
+     "visitante": "Las Flores Plaza de España",
      "resultado": "",
      "sets": "",
      "aplazado": false
     }
    ],
-   "posibles": [
-    {
-     "pos": 1,
-     "fase": "FINAL",
-     "grupo": "FINAL",
-     "partidos": [
-      {
-       "id": 5236,
-       "fase": "FINAL",
-       "grupo": "FINAL",
-       "fecha": "2026-12-30",
-       "hora": "11:30",
-       "lugar": "PABELLÓN DE DEPORTES INFANTA CRISTINA",
-       "pista": "3",
-       "localId": 0,
-       "visitanteId": 0,
-       "local": "1º grupo 65 (puestos 1-4)",
-       "visitante": "1º grupo 66 (puestos 1-4)",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "visitante"
-      }
-     ]
-    },
-    {
-     "pos": 2,
-     "fase": "PUESTOS FINALES",
-     "grupo": "PUESTOS 03-04",
-     "partidos": [
-      {
-       "id": 5235,
-       "fase": "PUESTOS FINALES",
-       "grupo": "PUESTOS 03-04",
-       "fecha": "2026-12-30",
-       "hora": "10:00",
-       "lugar": "PABELLÓN DE DEPORTES INFANTA CRISTINA",
-       "pista": "3",
-       "localId": 0,
-       "visitanteId": 0,
-       "local": "2º grupo 65 (puestos 1-4)",
-       "visitante": "2º grupo 66 (puestos 1-4)",
-       "resultado": "",
-       "sets": "",
-       "aplazado": false,
-       "nosotros": "visitante"
-      }
-     ]
-    }
-   ],
+   "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-29T14:21:12.048Z"
+   "visto": "2026-12-29T15:21:10.445Z"
   },
   {
    "fuente": "copa",
@@ -1393,7 +1365,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-29T14:21:12.048Z"
+   "visto": "2026-12-29T15:21:10.445Z"
   },
   {
    "fuente": "copa",
@@ -1559,9 +1531,9 @@
        "hora": "12:00",
        "lugar": "DAVID SANTAMARÍA",
        "pista": "2",
-       "localId": 0,
+       "localId": 78538,
        "visitanteId": 0,
-       "local": "1º grupo 3 (puestos 7-12)",
+       "local": "VOLEI VILASSAR",
        "visitante": "1º grupo 4 (puestos 7-12)",
        "resultado": "",
        "sets": "",
@@ -1583,9 +1555,9 @@
        "hora": "10:30",
        "lugar": "DAVID SANTAMARÍA",
        "pista": "2",
-       "localId": 0,
+       "localId": 78851,
        "visitanteId": 0,
-       "local": "2º grupo 3 (puestos 7-12)",
+       "local": "Vallbona Protegim Juvenil A",
        "visitante": "2º grupo 4 (puestos 7-12)",
        "resultado": "",
        "sets": "",
@@ -1607,9 +1579,9 @@
        "hora": "13:30",
        "lugar": "DAVID SANTAMARÍA",
        "pista": "3",
-       "localId": 0,
+       "localId": 78733,
        "visitanteId": 0,
-       "local": "3º grupo 3 (puestos 7-12)",
+       "local": "CVB Barça A",
        "visitante": "3º grupo 4 (puestos 7-12)",
        "resultado": "",
        "sets": "",
@@ -1620,7 +1592,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T14:21:12.048Z"
+   "visto": "2026-12-29T15:21:10.445Z"
   },
   {
    "fuente": "copa",
@@ -1847,7 +1819,7 @@
     }
    ],
    "puestoFinal": null,
-   "visto": "2026-12-29T14:21:12.048Z"
+   "visto": "2026-12-29T15:21:10.445Z"
   }
  ]
 }
