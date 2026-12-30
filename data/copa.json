@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T13:20:57.068Z",
+ "actualizado": "2026-12-30T14:21:27.577Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -228,7 +228,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T13:20:57.068Z"
+   "visto": "2026-12-30T14:21:27.577Z"
   },
   {
    "fuente": "copa",
@@ -437,7 +437,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T13:20:57.068Z"
+   "visto": "2026-12-30T14:21:27.577Z"
   },
   {
    "fuente": "copa",
@@ -646,7 +646,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T13:20:57.068Z"
+   "visto": "2026-12-30T14:21:27.577Z"
   },
   {
    "fuente": "copa",
@@ -826,7 +826,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T13:20:57.068Z"
+   "visto": "2026-12-30T14:21:27.577Z"
   },
   {
    "fuente": "copa",
@@ -1006,7 +1006,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T13:20:57.068Z"
+   "visto": "2026-12-30T14:21:27.577Z"
   },
   {
    "fuente": "copa",
@@ -1181,7 +1181,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T13:20:57.068Z"
+   "visto": "2026-12-30T14:21:27.577Z"
   },
   {
    "fuente": "copa",
@@ -1349,14 +1349,14 @@
      "visitanteId": 78751,
      "local": "CVB Barça A",
      "visitante": "Las Flores Arco de la Macarena",
-     "resultado": "",
-     "sets": "",
+     "resultado": "2-1",
+     "sets": "25-23, 27-29, 15-13",
      "aplazado": false
     }
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T13:20:57.068Z"
+   "visto": "2026-12-30T14:21:27.577Z"
   },
   {
    "fuente": "copa",
@@ -1531,7 +1531,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T13:20:57.068Z"
+   "visto": "2026-12-30T14:21:27.577Z"
   }
  ]
 }
