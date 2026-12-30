@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T11:21:19.807Z",
+ "actualizado": "2026-12-30T12:21:04.847Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -228,7 +228,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T11:21:19.807Z"
+   "visto": "2026-12-30T12:21:04.846Z"
   },
   {
    "fuente": "copa",
@@ -430,14 +430,14 @@
      "visitanteId": 78036,
      "local": "Las Flores Archivo de Indias",
      "visitante": "INTERVOLEY FUENLABRADA",
-     "resultado": "",
-     "sets": "",
+     "resultado": "1-2",
+     "sets": "16-25, 25-14, 5-15",
      "aplazado": false
     }
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T11:21:19.807Z"
+   "visto": "2026-12-30T12:21:04.846Z"
   },
   {
    "fuente": "copa",
@@ -646,7 +646,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T11:21:19.807Z"
+   "visto": "2026-12-30T12:21:04.846Z"
   },
   {
    "fuente": "copa",
@@ -819,14 +819,14 @@
      "visitanteId": 78514,
      "local": "Las Flores Alameda de Hércules",
      "visitante": "VOLEIBOL A7",
-     "resultado": "",
-     "sets": "",
+     "resultado": "0-2",
+     "sets": "23-25, 22-25",
      "aplazado": false
     }
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T11:21:19.807Z"
+   "visto": "2026-12-30T12:21:04.846Z"
   },
   {
    "fuente": "copa",
@@ -1006,7 +1006,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T11:21:19.807Z"
+   "visto": "2026-12-30T12:21:04.846Z"
   },
   {
    "fuente": "copa",
@@ -1181,7 +1181,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T11:21:19.807Z"
+   "visto": "2026-12-30T12:21:04.846Z"
   },
   {
    "fuente": "copa",
@@ -1356,7 +1356,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T11:21:19.807Z"
+   "visto": "2026-12-30T12:21:04.846Z"
   },
   {
    "fuente": "copa",
@@ -1531,7 +1531,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T11:21:19.807Z"
+   "visto": "2026-12-30T12:21:04.846Z"
   }
  ]
 }
