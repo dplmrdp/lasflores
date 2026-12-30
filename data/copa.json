@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T09:21:01.674Z",
+ "actualizado": "2026-12-30T10:21:03.697Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -221,14 +221,14 @@
      "visitanteId": 76814,
      "local": "Las Flores Torre del Oro",
      "visitante": "Arenal Emevé IF",
-     "resultado": "",
-     "sets": "",
+     "resultado": "2-1",
+     "sets": "25-12, 21-25, 15-10",
      "aplazado": false
     }
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T09:21:01.674Z"
+   "visto": "2026-12-30T10:21:03.697Z"
   },
   {
    "fuente": "copa",
@@ -437,7 +437,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T09:21:01.674Z"
+   "visto": "2026-12-30T10:21:03.697Z"
   },
   {
    "fuente": "copa",
@@ -646,7 +646,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T09:21:01.674Z"
+   "visto": "2026-12-30T10:21:03.697Z"
   },
   {
    "fuente": "copa",
@@ -826,7 +826,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T09:21:01.674Z"
+   "visto": "2026-12-30T10:21:03.697Z"
   },
   {
    "fuente": "copa",
@@ -1006,7 +1006,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T09:21:01.674Z"
+   "visto": "2026-12-30T10:21:03.697Z"
   },
   {
    "fuente": "copa",
@@ -1181,7 +1181,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T09:21:01.674Z"
+   "visto": "2026-12-30T10:21:03.697Z"
   },
   {
    "fuente": "copa",
@@ -1356,7 +1356,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T09:21:01.674Z"
+   "visto": "2026-12-30T10:21:03.697Z"
   },
   {
    "fuente": "copa",
@@ -1531,7 +1531,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T09:21:01.674Z"
+   "visto": "2026-12-30T10:21:03.697Z"
   }
  ]
 }
