@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T10:21:03.697Z",
+ "actualizado": "2026-12-30T11:21:19.807Z",
  "sedes": [
   {
    "nombre": "Valladolid",
@@ -228,7 +228,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T10:21:03.697Z"
+   "visto": "2026-12-30T11:21:19.807Z"
   },
   {
    "fuente": "copa",
@@ -437,7 +437,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T10:21:03.697Z"
+   "visto": "2026-12-30T11:21:19.807Z"
   },
   {
    "fuente": "copa",
@@ -639,14 +639,14 @@
      "visitanteId": 78743,
      "local": "Agustinas Valladolid",
      "visitante": "Las Flores Real Alcázar",
-     "resultado": "",
-     "sets": "",
+     "resultado": "0-2",
+     "sets": "21-25, 18-25",
      "aplazado": false
     }
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T10:21:03.697Z"
+   "visto": "2026-12-30T11:21:19.807Z"
   },
   {
    "fuente": "copa",
@@ -826,7 +826,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T10:21:03.697Z"
+   "visto": "2026-12-30T11:21:19.807Z"
   },
   {
    "fuente": "copa",
@@ -999,14 +999,14 @@
      "visitanteId": 78749,
      "local": "CDC ESCOLAPIOS GRANADA",
      "visitante": "Las Flores Plaza de España",
-     "resultado": "",
-     "sets": "",
+     "resultado": "2-1",
+     "sets": "25-23, 16-25, 15-8",
      "aplazado": false
     }
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T10:21:03.697Z"
+   "visto": "2026-12-30T11:21:19.807Z"
   },
   {
    "fuente": "copa",
@@ -1174,14 +1174,14 @@
      "visitanteId": 78750,
      "local": "CLUB VOLEIBOL 9X18 LLANES",
      "visitante": "Las Flores Puente de Triana",
-     "resultado": "",
-     "sets": "",
+     "resultado": "2-0",
+     "sets": "25-11, 25-19",
      "aplazado": false
     }
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T10:21:03.697Z"
+   "visto": "2026-12-30T11:21:19.807Z"
   },
   {
    "fuente": "copa",
@@ -1356,7 +1356,7 @@
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T10:21:03.697Z"
+   "visto": "2026-12-30T11:21:19.807Z"
   },
   {
    "fuente": "copa",
@@ -1524,14 +1524,14 @@
      "visitanteId": 78786,
      "local": "Las Flores Giralda",
      "visitante": "VP MADRID AMARILLO A C.E.",
-     "resultado": "",
-     "sets": "",
+     "resultado": "1-2",
+     "sets": "25-18, 22-25, 13-15",
      "aplazado": false
     }
    ],
    "posibles": [],
    "puestoFinal": null,
-   "visto": "2026-12-30T10:21:03.697Z"
+   "visto": "2026-12-30T11:21:19.807Z"
   }
  ]
 }
