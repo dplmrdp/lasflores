@@ -170,12 +170,12 @@
       "desde": "2027-01-23",
       "hasta": "2027-01-24"
      },
-     "fecha": "",
-     "hora": "",
-     "local": "CLUB VOLEIBOL UTRERA",
-     "visitante": "LAS FLORES SEVILLA",
+     "fecha": "2027-01-24",
+     "hora": "12:20",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "CD COLEGIO CLARET",
      "resultado": "",
-     "lugar": ""
+     "lugar": "CENTRO DEPORTIVO VISTALEGRE – P1 (Utrera)"
     },
     {
      "jornada": 3,
@@ -183,12 +183,12 @@
       "desde": "2027-01-23",
       "hasta": "2027-01-24"
      },
-     "fecha": "",
-     "hora": "",
-     "local": "LAS FLORES SEVILLA",
-     "visitante": "CD COLEGIO CLARET",
+     "fecha": "2027-01-24",
+     "hora": "13:15",
+     "local": "CLUB VOLEIBOL UTRERA",
+     "visitante": "LAS FLORES SEVILLA",
      "resultado": "",
-     "lugar": ""
+     "lugar": "CENTRO DEPORTIVO VISTALEGRE – P1 (Utrera)"
     },
     {
      "jornada": 4,
@@ -276,12 +276,12 @@
       "desde": "2027-01-23",
       "hasta": "2027-01-24"
      },
-     "fecha": "",
-     "hora": "",
-     "local": "CLUB VOLEIBOL UTRERA",
-     "visitante": "LAS FLORES SEVILLA",
+     "fecha": "2027-01-24",
+     "hora": "12:20",
+     "local": "LAS FLORES SEVILLA",
+     "visitante": "CD COLEGIO CLARET",
      "resultado": "",
-     "lugar": ""
+     "lugar": "CENTRO DEPORTIVO VISTALEGRE – P1 (Utrera)"
     },
     {
      "jornada": 3,
@@ -289,12 +289,12 @@
       "desde": "2027-01-23",
       "hasta": "2027-01-24"
      },
-     "fecha": "",
-     "hora": "",
-     "local": "LAS FLORES SEVILLA",
-     "visitante": "CD COLEGIO CLARET",
+     "fecha": "2027-01-24",
+     "hora": "13:15",
+     "local": "CLUB VOLEIBOL UTRERA",
+     "visitante": "LAS FLORES SEVILLA",
      "resultado": "",
-     "lugar": ""
+     "lugar": "CENTRO DEPORTIVO VISTALEGRE – P1 (Utrera)"
     },
     {
      "jornada": 4,
@@ -340,7 +340,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1274&vista=clasificacion&grupo=183&fase=261",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1274&vista=calendario&grupo=183&fase=261",
-   "visto": "2026-12-30T06:51:04.970Z"
+   "visto": "2026-12-30T12:50:47.257Z"
   },
   {
    "fuente": "federado",
@@ -770,7 +770,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1260&vista=clasificacion&grupo=154&fase=229",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1260&vista=calendario&grupo=154&fase=229",
-   "visto": "2026-12-30T06:51:04.970Z"
+   "visto": "2026-12-30T12:50:47.257Z"
   },
   {
    "fuente": "federado",
@@ -1200,7 +1200,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=clasificacion&grupo=24&fase=25",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=25",
-   "visto": "2026-12-30T06:51:04.970Z"
+   "visto": "2026-12-30T12:50:47.257Z"
   },
   {
    "fuente": "federado",
@@ -1630,7 +1630,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=clasificacion&grupo=24&fase=68",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=68",
-   "visto": "2026-12-30T06:51:04.970Z"
+   "visto": "2026-12-30T12:50:47.257Z"
   },
   {
    "fuente": "federado",
@@ -2016,7 +2016,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=clasificacion&grupo=118&fase=162",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=118&fase=162",
-   "visto": "2026-12-30T06:51:04.970Z"
+   "visto": "2026-12-30T12:50:47.257Z"
   },
   {
    "fuente": "federado",
@@ -2446,7 +2446,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=clasificacion&grupo=51&fase=55",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=55",
-   "visto": "2026-12-30T06:51:04.970Z"
+   "visto": "2026-12-30T12:50:47.257Z"
   },
   {
    "fuente": "federado",
@@ -2920,7 +2920,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=clasificacion&grupo=52&fase=57",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=52&fase=57",
-   "visto": "2026-12-30T06:51:04.970Z"
+   "visto": "2026-12-30T12:50:47.257Z"
   },
   {
    "fuente": "federado",
@@ -3306,7 +3306,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1329&vista=clasificacion&grupo=19&fase=20",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1329&vista=calendario&grupo=19&fase=20",
-   "visto": "2026-12-30T06:51:04.970Z"
+   "visto": "2026-12-30T12:50:47.257Z"
   },
   {
    "fuente": "federado",
@@ -3692,7 +3692,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1338&vista=clasificacion&grupo=18&fase=19",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1338&vista=calendario&grupo=18&fase=19",
-   "visto": "2026-12-30T06:51:04.970Z"
+   "visto": "2026-12-30T12:50:47.257Z"
   },
   {
    "fuente": "federado",
@@ -4254,7 +4254,7 @@
    ],
    "enlace": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=clasificacion&grupo=13&fase=14",
    "enlaceCalendario": "https://favoley.net/publico/seccion.php?seccion=competicion&id=1&vista=calendario&grupo=13&fase=14",
-   "visto": "2026-12-30T06:51:04.970Z"
+   "visto": "2026-12-30T12:50:47.257Z"
   },
   {
    "fuente": "federado",
@@ -4684,7 +4684,7 @@
    ],
    "enlace": "https://favoley.net/publico/competicion_imprimir.php?id_competicion=1366&modo=clasificacion",
    "enlaceCalendario": "https://favoley.net/publico/competicion_imprimir.php?id_competicion=1366&modo=calendario",
-   "visto": "2026-12-30T06:51:04.970Z"
+   "visto": "2026-12-30T12:50:47.257Z"
   }
  ],
  "pabellones": {
@@ -4993,7 +4993,10 @@
   "1338|INMUV FORMACION. DESCUBRE FTES|CLUB VOLEIBOL LA UNION|8|2026-12-19|12:30": "GIMNASIO CEIP SANTA TERESA (Fuentes de Andalucía)",
   "1338|LAS FLORES SEVILLA|FUNDACION CAJASOL ANDALUCIA|8|2026-12-19|16:00": "CENTRO DEPORTIVO SAN JERONIMO - SEVILLA (Sevilla)",
   "1338|MAIRENA VOLEY CLUB|C.V. HPR LOS PALACIOS|8|2027-01-30|16:00": "PABELLÓN CUBIERTO MARINA ALABAU- CAVALERI – P3 (Mairena del Aljarafe)",
-  "1300|LA PARAITA|LAS FLORES SEVILLA AMARILLO|10|2027-01-09|11:30": "PABELLON MUNICIPAL DE VILLAVERDE DEL RIO – Central (Villaverde del Río)"
+  "1300|LA PARAITA|LAS FLORES SEVILLA AMARILLO|10|2027-01-09|11:30": "PABELLON MUNICIPAL DE VILLAVERDE DEL RIO – Central (Villaverde del Río)",
+  "1274|CD COLEGIO CLARET|CLUB VOLEIBOL UTRERA|3|2027-01-24|11:30": "CENTRO DEPORTIVO VISTALEGRE – P1 (Utrera)",
+  "1274|LAS FLORES SEVILLA|CD COLEGIO CLARET|3|2027-01-24|12:20": "CENTRO DEPORTIVO VISTALEGRE – P1 (Utrera)",
+  "1274|CLUB VOLEIBOL UTRERA|LAS FLORES SEVILLA|3|2027-01-24|13:15": "CENTRO DEPORTIVO VISTALEGRE – P1 (Utrera)"
  },
  "gruposIds": {
   "1": {
@@ -5167,7 +5170,8 @@
  },
  "consultadas": {
   "https://favoley.net/publico/seccion.php?seccion=competicion&id=1306&vista=calendario&grupo=51&fase=55&jornada=8": "2026-12-28T17:15:59.764Z",
-  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=68&jornada=10": "2026-12-26T18:51:34.541Z"
+  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1300&vista=calendario&grupo=24&fase=68&jornada=10": "2026-12-26T18:51:34.541Z",
+  "https://favoley.net/publico/seccion.php?seccion=competicion&id=1274&vista=calendario&grupo=183&fase=261&jornada=3": "2026-12-30T12:50:47.255Z"
  },
- "actualizado": "2026-12-29T22:12:50.470Z"
+ "actualizado": "2026-12-30T12:50:47.257Z"
 }
